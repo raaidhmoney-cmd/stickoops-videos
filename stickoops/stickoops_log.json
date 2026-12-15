@@ -1,0 +1,126 @@
+{
+ "rules": [
+  "StickOops only. NEVER touch IFVERSE: YouTube UCrkdj430EWdkbA30TrVff8Q (youtube_lemon-puya), FB page ifverse0o0 1488719327660200, Instagram ifverse_0o0 connections (instagram_hamlet-nou, _nam-bardie, _unsown-toga).",
+  "Accounts: YouTube youtube_frow-patmos (must be channel UCVgDha1zVu4-6JZp7YwADIA StickOops_0o0); Instagram instagram_mines-limner (stickoops_0o0); Facebook facebook_relock-hasty -> page 1520846821119903 (stickoops0o0) only.",
+  "One episode per day on all 3 platforms at 7 PM New York (00:00 UTC = 05:30 Colombo next day). Make the next episode the day before.",
+  "Style asked by the user (Dec 15): 18+ adult dark comedy - cheating, secret affairs, husband-wife secrets, double meaning, shocking family twists; hook in first 5 s, savage middle, unexpected punchline in last 3-5 s. Keep it PG-13 (never explicit, so YouTube does not age-restrict); adult characters only in adult jokes; the boy character never in sexual jokes.",
+  "Talk to the user in Tamil (colloquial-respectful). Never ask for passwords/tokens. Free tools only (Composio wallet is empty): voices from openbmb/VoxCPM-Demo, ASR check k2-fsa/automatic-speech-recognition.",
+  "Media hosting: git repo raaidhmoney-cmd/stickoops-videos (public) cloned at /home/claude/stickoops-videos; raw URLs https://raw.githubusercontent.com/raaidhmoney-cmd/stickoops-videos/main/<path>.",
+  "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt)."
+ ],
+ "queue": [
+  "THE DIVORCE LAWYER",
+  "THE HOTEL BILL",
+  "THE OPEN MARRIAGE",
+  "THE SECRET LOVER",
+  "THE FINAL SECRET",
+  "THE NEIGHBOUR'S SECRET",
+  "THE PREGNANCY TEST (rework punchline)",
+  "THE WRONG NAME (rework, keep non-explicit)",
+  "THE BACHELOR PARTY (rework)",
+  "THE WEDDING NIGHT (rework)"
+ ],
+ "scripts": {
+  "THE DIVORCE LAWYER": [
+   "Lawyer: Why do you want a divorce?",
+   "Wife: My husband cheats.",
+   "Lawyer: Do you have proof?",
+   "Wife: Yes. Three children.",
+   "Lawyer: How does that prove cheating?",
+   "Wife: We don't have any children together."
+  ],
+  "THE HOTEL BILL": [
+   "Wife: Where were you last night?",
+   "Husband: Business meeting.",
+   "Wife: Then why is there a hotel bill?",
+   "Husband: The meeting went late.",
+   "Wife: And why are there two breakfast charges?",
+   "Husband: My boss was hungry.",
+   "Wife: Your boss is a woman named Jessica?",
+   "Husband: She's very hungry."
+  ],
+  "THE OPEN MARRIAGE": [
+   "Wife: I think we should try an open marriage.",
+   "Husband: Really? You mean we're both free to date other people?",
+   "Wife: Yes!",
+   "Husband: Amazing!",
+   "Wife: Wait... why are you already dressed?",
+   "Husband: I've been waiting for this update for three years."
+  ],
+  "THE SECRET LOVER": [
+   "Husband: Who were you talking to?",
+   "Wife: Nobody.",
+   "Husband: I heard you say, 'I want you tonight.'",
+   "Wife: It was a movie.",
+   "Husband: Then why did someone reply, 'I'm outside'?",
+   "Wife: It's a very interactive movie."
+  ],
+  "THE FINAL SECRET": [
+   "Son: Dad, why do you sleep in the guest room?",
+   "Dad: Your mother snores.",
+   "Son: But Uncle sleeps in your bedroom.",
+   "Dad: He's helping your mother.",
+   "Son: With what?",
+   "Dad: Marriage problems.",
+   "Son: Then why did Uncle tell me to call him Dad?",
+   "Dad: Son... we're all having a difficult marriage."
+  ],
+  "THE NEIGHBOUR'S SECRET": [
+   "Husband: Why does the neighbour keep smiling at me?",
+   "Wife: He's a friendly man.",
+   "Husband: He said we're practically family.",
+   "Wife: That's sweet.",
+   "Husband: He also said he hopes the baby looks like him.",
+   "Wife: Well... he's very optimistic."
+  ],
+  "THE PREGNANCY TEST (rework punchline)": [
+   "Wife: Honey, I'm pregnant!",
+   "Husband: That's impossible!",
+   "Wife: Why?",
+   "Husband: We haven't been together for six months!",
+   "Wife: I know.",
+   "Husband: Then whose baby is it?",
+   "Wife: That's what I wanted YOU to explain!"
+  ],
+  "THE WRONG NAME (rework, keep non-explicit)": [
+   "Wife: Say my name!",
+   "Husband: Sarah!",
+   "Wife: That's my sister's name!",
+   "Husband: Sorry, sweetheart!",
+   "Wife: That's my mother's name!",
+   "Husband: Sorry, darling!",
+   "Wife: WHO ARE YOU TALKING TO?!",
+   "Husband: Honestly, I don't know anymore."
+  ],
+  "THE BACHELOR PARTY (rework)": [
+   "Friend: How was your bachelor party?",
+   "Groom: Amazing!",
+   "Friend: Any regrets?",
+   "Groom: Just one.",
+   "Friend: What?",
+   "Groom: My wife was there.",
+   "Friend: WHAT?!",
+   "Groom: She's the one who organized it."
+  ],
+  "THE WEDDING NIGHT (rework)": [
+   "Wife: Darling, are you excited about our wedding night?",
+   "Husband: Of course!",
+   "Wife: You're my first, right?",
+   "Husband: Absolutely.",
+   "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
+   "Husband: She's just jealous."
+  ]
+ },
+ "episodes": [
+  {
+   "ep": 2,
+   "title": "Why I Can't Date Anyone",
+   "file": "ep02/stickoops_ep02.mp4",
+   "cover": "ep02/cover.jpg",
+   "publish_utc": "2026-12-16T00:00:00Z",
+   "youtube": "pending: 13:35 Dec 15 run uploads it with publishAt",
+   "facebook": "scheduled, video_id 4619850381627248",
+   "instagram": "pending: daily 05:28 Colombo run publishes it"
+  }
+ ]
+}
