@@ -26,13 +26,20 @@
   "queue": [
     "THE HOTEL BILL",
     "THE OPEN MARRIAGE",
-    "THE SECRET LOVER",
-    "THE FINAL SECRET",
-    "THE NEIGHBOUR'S SECRET",
-    "THE PREGNANCY TEST (rework punchline)",
     "THE WRONG NAME (rework, keep non-explicit)",
+    "THE NEIGHBOUR'S SECRET",
+    "THE SECRET LOVER",
+    "THE LIE DETECTOR (new)",
     "THE BACHELOR PARTY (rework)",
-    "THE WEDDING NIGHT (rework)"
+    "THE PREGNANCY TEST (rework punchline)",
+    "THE CHRISTMAS GIFT (new)",
+    "THE DNA TEST (new)",
+    "THE MARRIAGE COUNSELOR (new)",
+    "THE FINAL SECRET",
+    "THE WILL (new)",
+    "THE WEDDING NIGHT (rework)",
+    "THE GPS (new)",
+    "THE RESOLUTION (new)"
   ],
   "scripts": {
     "THE DIVORCE LAWYER": [
@@ -123,6 +130,67 @@
       "Husband: Absolutely.",
       "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
       "Husband: She's just jealous."
+    ],
+    "THE LIE DETECTOR (new)": [
+      "Wife: Lie detector. Did you cheat on me?",
+      "Husband: Never.",
+      "[machine: TRUTH - ding]",
+      "Wife: ...Fine.",
+      "Husband: My turn.",
+      "Husband: Where were you last Friday?",
+      "Wife: ...Book club.",
+      "[machine explodes]"
+    ],
+    "THE CHRISTMAS GIFT (new)": [
+      "Wife: Merry Christmas! Your gift is in the garage.",
+      "Husband: A new CAR?!",
+      "Wife: Even better.",
+      "[garage door opens: the Ep3 lawyer with a red bow]",
+      "Lawyer: Ho ho ho. I'm her lawyer.",
+      "Husband: ...Can I return it?",
+      "Lawyer: No receipt."
+    ],
+    "THE DNA TEST (new)": [
+      "Grandma: Merry Christmas! DNA tests for everyone!",
+      "Dad: Results! We're all family!",
+      "Son (adult): Except Grandma. Zero percent.",
+      "Dad: MOM?!",
+      "Grandma: I came for dinner in 1987.",
+      "Grandma: Nobody asked me to leave."
+    ],
+    "THE MARRIAGE COUNSELOR (new)": [
+      "Counselor: Any secrets you want to share?",
+      "Husband: I'm seeing someone.",
+      "Wife: So am I!",
+      "Counselor: Great progress! Who?",
+      "[both point at the counselor]",
+      "Counselor: ...Session's over."
+    ],
+    "THE WILL (new)": [
+      "Lawyer: 'To my wife... my apologies.'",
+      "Wife: APOLOGIES?!",
+      "Lawyer: 'To my son, my debts.'",
+      "Lawyer: 'To my best friend Steve... my wife.'",
+      "Steve: Finally. It's official.",
+      "Wife: Steve! Not HERE!"
+    ],
+    "THE GPS (new)": [
+      "Wife: Car, take us home.",
+      "GPS: Going home... to Jessica's.",
+      "Husband: Glitch! It's broken!",
+      "GPS: Welcome back, babe. Usual spot?",
+      "Wife: JESSICA again?!",
+      "GPS: Jessica says hi."
+    ],
+    "THE RESOLUTION (new)": [
+      "Wife: New year. No more secrets.",
+      "Husband: Deal. I lost the house. Poker.",
+      "Wife: It's fine. I sold your car.",
+      "Husband: WHY?!",
+      "Wife: To buy the house back.",
+      "Husband: From who?",
+      "Wife: My boyfriend won it.",
+      "[3... 2... 1... Happy New Year!]"
     ]
   },
   "episodes": [
@@ -209,6 +277,124 @@
         "ep": 3,
         "slot_colombo": "05:30 Dec 16",
         "note": "first slot"
+      }
+    ]
+  },
+  "plan_to_jan1": {
+    "made": "15 Dec 2026 14:10 (user asked for the list up to 1 Jan)",
+    "rules": "One per day at the slot (Colombo date; 05:30 Colombo = 7 PM New York the evening before). Same premise frame, new jokes every time. If one clearly beats the channel median after 2 days, its Part 2 / follow-up takes the next slot and the rest shift by a day. Paternity twists at least 4 days apart. Every script still goes through yt-script (8 hooks, hook gate, lint) before rendering.",
+    "days": [
+      {
+        "colombo_date": "2026-12-17",
+        "ep": 4,
+        "title": "THE HOTEL BILL",
+        "source": "user",
+        "note": "two breakfasts on a 'business trip'; Jessica is introduced (GPS callback on 31 Dec)"
+      },
+      {
+        "colombo_date": "2026-12-18",
+        "ep": 5,
+        "title": "THE OPEN MARRIAGE",
+        "source": "user",
+        "note": "he is already dressed"
+      },
+      {
+        "colombo_date": "2026-12-19",
+        "ep": 6,
+        "title": "THE WRONG NAME (rework, keep non-explicit)",
+        "source": "user",
+        "note": "rework: at the wedding altar - the groom says the sister's, then the mother's name; they wave from the front row"
+      },
+      {
+        "colombo_date": "2026-12-20",
+        "ep": 7,
+        "title": "THE NEIGHBOUR'S SECRET",
+        "source": "user",
+        "note": "paternity joke 1 of 3 - keep them 4 days apart"
+      },
+      {
+        "colombo_date": "2026-12-21",
+        "ep": 8,
+        "title": "THE SECRET LOVER",
+        "source": "user",
+        "note": "'it's a very interactive movie'"
+      },
+      {
+        "colombo_date": "2026-12-22",
+        "ep": 9,
+        "title": "THE LIE DETECTOR (new)",
+        "source": "new",
+        "note": "role reversal; machine explodes"
+      },
+      {
+        "colombo_date": "2026-12-23",
+        "ep": 10,
+        "title": "THE BACHELOR PARTY (rework)",
+        "source": "user",
+        "note": "the wife organized it"
+      },
+      {
+        "colombo_date": "2026-12-24",
+        "ep": 11,
+        "title": "THE PREGNANCY TEST (rework punchline)",
+        "source": "user",
+        "note": "paternity joke 2 of 3; rework the punchline"
+      },
+      {
+        "colombo_date": "2026-12-25",
+        "ep": 12,
+        "title": "THE CHRISTMAS GIFT (new)",
+        "source": "new",
+        "note": "lands on US Christmas Eve evening; the Ep3 lawyer comes back with a bow"
+      },
+      {
+        "colombo_date": "2026-12-26",
+        "ep": 13,
+        "title": "THE DNA TEST (new)",
+        "source": "new",
+        "note": "lands on US Christmas Day evening (DNA kits as gifts); twist is not paternity: grandma is a stranger who stayed since 1987"
+      },
+      {
+        "colombo_date": "2026-12-27",
+        "ep": 14,
+        "title": "THE MARRIAGE COUNSELOR (new)",
+        "source": "new",
+        "note": "both are seeing the counselor"
+      },
+      {
+        "colombo_date": "2026-12-28",
+        "ep": 15,
+        "title": "THE FINAL SECRET",
+        "source": "user",
+        "note": "paternity joke 3 of 3; the son is an ADULT home from college (no kids in affair jokes)"
+      },
+      {
+        "colombo_date": "2026-12-29",
+        "ep": 16,
+        "title": "THE WILL (new)",
+        "source": "new",
+        "note": "he leaves his wife to his best friend Steve"
+      },
+      {
+        "colombo_date": "2026-12-30",
+        "ep": 17,
+        "title": "THE WEDDING NIGHT (rework)",
+        "source": "user",
+        "note": "rework ending: a second ex texts 'Same.'"
+      },
+      {
+        "colombo_date": "2026-12-31",
+        "ep": 18,
+        "title": "THE GPS (new)",
+        "source": "new",
+        "note": "Jessica from the Hotel Bill comes back"
+      },
+      {
+        "colombo_date": "2027-01-01",
+        "ep": 19,
+        "title": "THE RESOLUTION (new)",
+        "source": "new",
+        "note": "lands on US New Year's Eve evening; ends on the countdown"
       }
     ]
   }
