@@ -51,146 +51,147 @@
       "Wife: We don't have any children together."
     ],
     "THE HOTEL BILL": [
-      "Wife: Where were you last night?",
-      "Husband: Business meeting.",
-      "Wife: Then why is there a hotel bill?",
-      "Husband: The meeting went late.",
-      "Wife: And why are there two breakfast charges?",
-      "Husband: My boss was hungry.",
-      "Wife: Your boss is a woman named Jessica?",
-      "Husband: She's very hungry."
+      "WIFE: Why is there a HOTEL bill?",
+      "HUSBAND: Business meeting. It ran late.",
+      "WIFE: Then why TWO breakfasts?",
+      "HUSBAND: My boss was hungry.",
+      "WIFE: Your boss is a woman named Jessica?",
+      "HUSBAND: She's... VERY hungry.",
+      "[his phone buzzes: 'Jessica: Breakfast tomorrow?']"
     ],
     "THE OPEN MARRIAGE": [
-      "Wife: I think we should try an open marriage.",
-      "Husband: Really? You mean we're both free to date other people?",
-      "Wife: Yes!",
-      "Husband: Amazing!",
-      "Wife: Wait... why are you already dressed?",
-      "Husband: I've been waiting for this update for three years."
+      "WIFE: Honey... let's try an OPEN marriage.",
+      "HUSBAND: We can BOTH date other people?",
+      "WIFE: Yes!",
+      "HUSBAND: Amazing!",
+      "WIFE: Wait. Why are you already dressed?",
+      "HUSBAND: I've waited THREE years for this!",
+      "[car horn outside]",
+      "WIFE: Good. Mine's waited FOUR."
     ],
     "THE SECRET LOVER": [
-      "Husband: Who were you talking to?",
-      "Wife: Nobody.",
-      "Husband: I heard you say, 'I want you tonight.'",
-      "Wife: It was a movie.",
-      "Husband: Then why did someone reply, 'I'm outside'?",
-      "Wife: It's a very interactive movie."
+      "HUSBAND: Who were you WHISPERING to?",
+      "WIFE: Nobody. A movie.",
+      "HUSBAND: I heard 'I want you tonight.'",
+      "WIFE: It's a romantic movie.",
+      "HUSBAND: Then why did it text 'I'm outside'?",
+      "WIFE: It's a very... interactive movie.",
+      "[doorbell rings]"
     ],
     "THE FINAL SECRET": [
-      "Son: Dad, why do you sleep in the guest room?",
-      "Dad: Your mother snores.",
-      "Son: But Uncle sleeps in your bedroom.",
-      "Dad: He's helping your mother.",
-      "Son: With what?",
-      "Dad: Marriage problems.",
-      "Son: Then why did Uncle tell me to call him Dad?",
-      "Dad: Son... we're all having a difficult marriage."
+      "SON (adult, home from college): Dad, why do you sleep in the GUEST room?",
+      "DAD: Your mother snores.",
+      "SON: Then why does Uncle sleep in YOUR room?",
+      "DAD: He's... helping your mother.",
+      "SON: With what?",
+      "DAD: Marriage problems.",
+      "SON: Then why did he tell me to call him DAD?",
+      "DAD: Son... we ALL have marriage problems."
     ],
     "THE NEIGHBOUR'S SECRET": [
-      "Husband: Why does the neighbour keep smiling at me?",
-      "Wife: He's a friendly man.",
-      "Husband: He said we're practically family.",
-      "Wife: That's sweet.",
-      "Husband: He also said he hopes the baby looks like him.",
-      "Wife: Well... he's very optimistic."
+      "HUSBAND: Why does the neighbour keep SMILING at me?",
+      "WIFE: He's just friendly.",
+      "HUSBAND: He said we're 'practically family.'",
+      "WIFE: That's sweet.",
+      "HUSBAND: He hopes the baby looks like HIM.",
+      "WIFE: ...He's very optimistic.",
+      "[the neighbour waves through the window with a baby-name book]"
     ],
     "THE PREGNANCY TEST (rework punchline)": [
-      "Wife: Honey, I'm pregnant!",
-      "Husband: That's impossible!",
-      "Wife: Why?",
-      "Husband: We haven't been together for six months!",
-      "Wife: I know.",
-      "Husband: Then whose baby is it?",
-      "Wife: That's what I wanted YOU to explain!"
+      "WIFE: Honey... I'm PREGNANT!",
+      "HUSBAND: Impossible!",
+      "HUSBAND: We haven't been together in SIX months!",
+      "WIFE: I know. That's why I'm telling you first.",
+      "HUSBAND: First?!",
+      "WIFE: Before I tell your BROTHER."
     ],
     "THE WRONG NAME (rework, keep non-explicit)": [
-      "Wife: Say my name!",
-      "Husband: Sarah!",
-      "Wife: That's my sister's name!",
-      "Husband: Sorry, sweetheart!",
-      "Wife: That's my mother's name!",
-      "Husband: Sorry, darling!",
-      "Wife: WHO ARE YOU TALKING TO?!",
-      "Husband: Honestly, I don't know anymore."
+      "PRIEST: Repeat after me: 'I take you, Emma.'",
+      "GROOM: I take you... Sarah.",
+      "BRIDE: That's my SISTER!",
+      "GROOM: Sorry! I take you, Linda.",
+      "BRIDE: That's my MOTHER!",
+      "GROOM: Honestly... I don't know anymore.",
+      "[sister and mother both wave from the front row]"
     ],
     "THE BACHELOR PARTY (rework)": [
-      "Friend: How was your bachelor party?",
-      "Groom: Amazing!",
-      "Friend: Any regrets?",
-      "Groom: Just one.",
-      "Friend: What?",
-      "Groom: My wife was there.",
-      "Friend: WHAT?!",
-      "Groom: She's the one who organized it."
+      "FRIEND: How was the bachelor party?",
+      "GROOM: Amazing!",
+      "FRIEND: Any regrets?",
+      "GROOM: Just one. My WIFE was there.",
+      "FRIEND: You're not married yet!",
+      "GROOM: ...Not to THIS one."
     ],
     "THE WEDDING NIGHT (rework)": [
-      "Wife: Darling, are you excited about our wedding night?",
-      "Husband: Of course!",
-      "Wife: You're my first, right?",
-      "Husband: Absolutely.",
-      "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
-      "Husband: She's just jealous."
+      "WIFE: Our wedding night! I'm your first, right?",
+      "HUSBAND: Absolutely.",
+      "WIFE: Then why did your ex text 'Good luck'?",
+      "HUSBAND: She's just jealous.",
+      "[phone buzzes again]",
+      "WIFE: Your OTHER ex says 'Same.'",
+      "[buzz buzz buzz]",
+      "HUSBAND: ...It's a group chat."
     ],
     "THE LIE DETECTOR (new)": [
-      "Wife: Lie detector. Did you cheat on me?",
-      "Husband: Never.",
+      "WIFE: Lie detector. Did you CHEAT?",
+      "HUSBAND: Never.",
       "[machine: TRUTH - ding]",
-      "Wife: ...Fine.",
-      "Husband: My turn.",
-      "Husband: Where were you last Friday?",
-      "Wife: ...Book club.",
-      "[machine explodes]"
+      "WIFE: ...Fine. You're clean.",
+      "HUSBAND: My turn.",
+      "HUSBAND: Where were you last Friday?",
+      "WIFE: ...Book club.",
+      "[the machine EXPLODES]"
     ],
     "THE CHRISTMAS GIFT (new)": [
-      "Wife: Merry Christmas! Your gift is in the garage.",
-      "Husband: A new CAR?!",
-      "Wife: Even better.",
-      "[garage door opens: the Ep3 lawyer with a red bow]",
-      "Lawyer: Ho ho ho. I'm her lawyer.",
-      "Husband: ...Can I return it?",
-      "Lawyer: No receipt."
+      "WIFE: Merry Christmas! Your gift's in the GARAGE.",
+      "HUSBAND: A new CAR?!",
+      "WIFE: Even better.",
+      "[garage opens: the Divorce Lawyer with a big red bow]",
+      "LAWYER: Ho ho ho. I'm her lawyer.",
+      "HUSBAND: Can I return it?",
+      "LAWYER: No receipt."
     ],
     "THE DNA TEST (new)": [
-      "Grandma: Merry Christmas! DNA tests for everyone!",
-      "Dad: Results! We're all family!",
-      "Son (adult): Except Grandma. Zero percent.",
-      "Dad: MOM?!",
-      "Grandma: I came for dinner in 1987.",
-      "Grandma: Nobody asked me to leave."
+      "GRANDMA: Merry Christmas! DNA tests for EVERYONE!",
+      "DAD: Results are in... we're all family!",
+      "SON (adult): Except Grandma. Zero percent.",
+      "DAD: MOM?!",
+      "GRANDMA: I came for dinner in 1987.",
+      "GRANDMA: Nobody asked me to leave."
     ],
     "THE MARRIAGE COUNSELOR (new)": [
-      "Counselor: Any secrets you want to share?",
-      "Husband: I'm seeing someone.",
-      "Wife: So am I!",
-      "Counselor: Great progress! Who?",
+      "COUNSELOR: Any secrets you want to share?",
+      "HUSBAND: I'm seeing someone.",
+      "WIFE: So am I!",
+      "COUNSELOR: That's progress! Who?",
       "[both point at the counselor]",
-      "Counselor: ...Session's over."
+      "COUNSELOR: ...Same time next week?"
     ],
     "THE WILL (new)": [
-      "Lawyer: 'To my wife... my apologies.'",
-      "Wife: APOLOGIES?!",
-      "Lawyer: 'To my son, my debts.'",
-      "Lawyer: 'To my best friend Steve... my wife.'",
-      "Steve: Finally. It's official.",
-      "Wife: Steve! Not HERE!"
+      "LAWYER: The will. 'To my wife... my APOLOGIES.'",
+      "WIFE: Apologies?!",
+      "LAWYER: 'To my son... my debts.'",
+      "LAWYER: 'To my best friend Steve... my wife.'",
+      "STEVE: Finally. It's OFFICIAL.",
+      "WIFE: Steve! Not HERE!"
     ],
     "THE GPS (new)": [
-      "Wife: Car, take us home.",
+      "WIFE: Car, take us HOME.",
       "GPS: Going home... to Jessica's.",
-      "Husband: Glitch! It's broken!",
+      "HUSBAND: Glitch! It's broken!",
       "GPS: Welcome back, babe. Usual spot?",
-      "Wife: JESSICA again?!",
+      "WIFE: JESSICA again?!",
       "GPS: Jessica says hi."
     ],
     "THE RESOLUTION (new)": [
-      "Wife: New year. No more secrets.",
-      "Husband: Deal. I lost the house. Poker.",
-      "Wife: It's fine. I sold your car.",
-      "Husband: WHY?!",
-      "Wife: To buy the house back.",
-      "Husband: From who?",
-      "Wife: My boyfriend won it.",
-      "[3... 2... 1... Happy New Year!]"
+      "WIFE: New year. No more SECRETS.",
+      "HUSBAND: Deal. I lost the house. Poker.",
+      "WIFE: It's fine. I sold your car.",
+      "HUSBAND: WHY?!",
+      "WIFE: To buy the house back.",
+      "HUSBAND: From who?",
+      "WIFE: My boyfriend won it.",
+      "[3... 2... 1... HAPPY NEW YEAR!]"
     ]
   },
   "episodes": [
@@ -397,5 +398,97 @@
         "note": "lands on US New Year's Eve evening; ends on the countdown"
       }
     ]
-  }
+  },
+  "scripts_original_user": {
+    "THE DIVORCE LAWYER": [
+      "Lawyer: Why do you want a divorce?",
+      "Wife: My husband cheats.",
+      "Lawyer: Do you have proof?",
+      "Wife: Yes. Three children.",
+      "Lawyer: How does that prove cheating?",
+      "Wife: We don't have any children together."
+    ],
+    "THE HOTEL BILL": [
+      "Wife: Where were you last night?",
+      "Husband: Business meeting.",
+      "Wife: Then why is there a hotel bill?",
+      "Husband: The meeting went late.",
+      "Wife: And why are there two breakfast charges?",
+      "Husband: My boss was hungry.",
+      "Wife: Your boss is a woman named Jessica?",
+      "Husband: She's very hungry."
+    ],
+    "THE OPEN MARRIAGE": [
+      "Wife: I think we should try an open marriage.",
+      "Husband: Really? You mean we're both free to date other people?",
+      "Wife: Yes!",
+      "Husband: Amazing!",
+      "Wife: Wait... why are you already dressed?",
+      "Husband: I've been waiting for this update for three years."
+    ],
+    "THE SECRET LOVER": [
+      "Husband: Who were you talking to?",
+      "Wife: Nobody.",
+      "Husband: I heard you say, 'I want you tonight.'",
+      "Wife: It was a movie.",
+      "Husband: Then why did someone reply, 'I'm outside'?",
+      "Wife: It's a very interactive movie."
+    ],
+    "THE FINAL SECRET": [
+      "Son: Dad, why do you sleep in the guest room?",
+      "Dad: Your mother snores.",
+      "Son: But Uncle sleeps in your bedroom.",
+      "Dad: He's helping your mother.",
+      "Son: With what?",
+      "Dad: Marriage problems.",
+      "Son: Then why did Uncle tell me to call him Dad?",
+      "Dad: Son... we're all having a difficult marriage."
+    ],
+    "THE NEIGHBOUR'S SECRET": [
+      "Husband: Why does the neighbour keep smiling at me?",
+      "Wife: He's a friendly man.",
+      "Husband: He said we're practically family.",
+      "Wife: That's sweet.",
+      "Husband: He also said he hopes the baby looks like him.",
+      "Wife: Well... he's very optimistic."
+    ],
+    "THE PREGNANCY TEST (rework punchline)": [
+      "Wife: Honey, I'm pregnant!",
+      "Husband: That's impossible!",
+      "Wife: Why?",
+      "Husband: We haven't been together for six months!",
+      "Wife: I know.",
+      "Husband: Then whose baby is it?",
+      "Wife: That's what I wanted YOU to explain!"
+    ],
+    "THE WRONG NAME (rework, keep non-explicit)": [
+      "Wife: Say my name!",
+      "Husband: Sarah!",
+      "Wife: That's my sister's name!",
+      "Husband: Sorry, sweetheart!",
+      "Wife: That's my mother's name!",
+      "Husband: Sorry, darling!",
+      "Wife: WHO ARE YOU TALKING TO?!",
+      "Husband: Honestly, I don't know anymore."
+    ],
+    "THE BACHELOR PARTY (rework)": [
+      "Friend: How was your bachelor party?",
+      "Groom: Amazing!",
+      "Friend: Any regrets?",
+      "Groom: Just one.",
+      "Friend: What?",
+      "Groom: My wife was there.",
+      "Friend: WHAT?!",
+      "Groom: She's the one who organized it."
+    ],
+    "THE WEDDING NIGHT (rework)": [
+      "Wife: Darling, are you excited about our wedding night?",
+      "Husband: Of course!",
+      "Wife: You're my first, right?",
+      "Husband: Absolutely.",
+      "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
+      "Husband: She's just jealous."
+    ]
+  },
+  "scripts_note": "v2 (15 Dec 14:40): the polished versions shown to the user for the plan up to 1 Jan. Each still goes through yt-script (8 hooks scored, hook gate, lint) before rendering; small wording changes are fine, keep the twist."
 }
