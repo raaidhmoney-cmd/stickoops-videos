@@ -20,7 +20,8 @@
     "User Dec 15 ~13:35: YouTube = the connected channel @stickoops-0o0-x (UCXHIuTQVuYRxW3shnrk-Syg, account youtube_frow-patmos). @stickoops-g9h is not used - never touch it.",
     "User Dec 15 13:43: no 4K - upload the 1080p HQ file (CRF 14 from the 4K master) on all 3 platforms. (YouTube showed 'Upload failed: Can't process file'; the real cause was Composio's upload tool, but the rule stands.)",
     "User Dec 15 13:47: do everything myself without asking - check every name on all 3 platforms, write the bio, upload, high quality, ONE video per day only. Analyse the views; if a video does not take off, change the time and the hook and fix the problems in the next upload. Tags and the whole channel are mine to run.",
-    "YouTube uploads: NEVER YOUTUBE_UPLOAD_VIDEO (broke 3 uploads on Dec 15). Use stickoops/yt_upload.py in the workbench (resumable upload through the account-pinned proxy, publishAt in the metadata) and wait_processed() must say processed."
+    "YouTube uploads: NEVER YOUTUBE_UPLOAD_VIDEO (broke 3 uploads on Dec 15). Use stickoops/yt_upload.py in the workbench (resumable upload through the account-pinned proxy, publishAt in the metadata) and wait_processed() must say processed.",
+    "User Dec 15 14:01: the user cannot change the YouTube name now (YouTube allows 2 name changes per 14 days) - I change it to StickOops_0o0 later myself: the daily run retries channels.update (title) quietly, tells the user once when it works, and once on 30 Dec if it never did."
   ],
   "queue": [
     "THE HOTEL BILL",
@@ -192,7 +193,7 @@
   "branding": {
     "facebook": "about + picture set; cover set 13:12 Dec 15 via the page token (branding/fb_cover_1640x624.jpg); page name/username stickoops0o0 (the Graph API cannot rename a Page); 2 followers on 15 Dec",
     "instagram": "bio \"Dark comedy in 20 seconds 💀😂 New short every day\" + profile picture set by the user (API cannot change them); @stickoops_0o0, name StickOops_0o0, 2 followers on 15 Dec",
-    "youtube": "15 Dec ~14:00: banner (branding/banner_2560x1440.jpg), description (bio + Instagram/Facebook links) and keywords set via channels.update. The API ignores name changes: the name shows 'Stijiiijj' until the user renames it StickOops_0o0 in the app (asked 15 Dec). Handle @stickoops-0o0-x; picture set by the user."
+    "youtube": "15 Dec ~14:00: banner (branding/banner_2560x1440.jpg), description (bio + Instagram/Facebook links) and keywords set via channels.update. The API ignores name changes: the name shows 'Stijiiijj' - the user hit YouTube's limit (2 name changes per 14 days) and asked me at 14:01 Dec 15 to change it later; the daily run retries the title via channels.update until it takes (latest by ~29 Dec). Handle @stickoops-0o0-x; picture set by the user."
   },
   "slot": {
     "current_colombo": "05:30",
