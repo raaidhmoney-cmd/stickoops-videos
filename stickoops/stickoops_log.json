@@ -16,7 +16,7 @@
   "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big.",
   "User Dec 15 12:25: check the hook like this for EVERY video on all 3 platforms - a pre-publish hook gate (frame 0 mid-action, first word by 0.3 s, <=4-word hook text, a visible change by 1.5 s, hook score >=60) and, the day after, each platform's 3-second hold (Facebook 3-second views / views, Instagram 100 - reels_skip_rate, YouTube viewed vs swiped away) plus the retention drop-off second; fix the next video and report in Tamil.",
   "User Dec 15 13:10: don't ask - analyse the whole channel on all 3 platforms every day, upload everything (banners too), fix everything myself, keep going until the user says stop; report in Tamil.",
-  "User Dec 15 13:12: we need more views - if they don't come, change the posting time. Slot test: 7 PM ET (Ep3), 12 PM ET, 9 PM ET, 9 AM ET, then lock the best by 24-hour views and keep re-testing when views drop."
+  "User Dec 15 13:14 (replaces the 4-slot test): keep the posting time that brings views; if views do not come, move it 1 hour later (5 -> 6 -> 7 ...) until a time works, then stay. Compare each episode's views in its first ~9 hours (all 3 platforms) with the previous episode's."
  ],
  "queue": [
   "THE HOTEL BILL",
@@ -173,23 +173,20 @@
   "instagram": "bio \"Dark comedy in 20 seconds 💀😂 New short every day\" + profile picture set by the user (API cannot change them)",
   "youtube": "picture, name, handle @StickOops_0o0 and description set by the user; banner + keywords by the 13:35 Dec 15 run"
  },
- "slot_test": {
-  "plan": [
-   "7 PM ET = 00:00 UTC = 05:30 Colombo next day",
-   "12 PM ET = 17:00 UTC = 22:30 Colombo",
-   "9 PM ET = 02:00 UTC = 07:30 Colombo next day",
-   "9 AM ET = 14:00 UTC = 19:30 Colombo"
-  ],
-  "results": [
+ "slot": {
+  "current_colombo": "05:30",
+  "current_utc": "00:00",
+  "new_york": "7 PM",
+  "history": [
    {
     "ep": 2,
-    "slot": "off-slot 00:57 AM ET (posted early on request)",
-    "note": "exclude from comparison"
+    "posted_colombo": "11:27 Dec 15 (early, on request)",
+    "note": "baseline: views_9h recorded at 20:30 Dec 15"
    },
    {
     "ep": 3,
-    "slot": "7 PM ET",
-    "publish_utc": "2026-12-16T00:00:00Z"
+    "slot_colombo": "05:30 Dec 16",
+    "note": "first slot"
    }
   ]
  }
