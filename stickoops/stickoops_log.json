@@ -13,7 +13,8 @@
   "User Dec 15 11:23: \"post it now on all 3\" -> Ep2 went live immediately instead of 7 PM New York. Later episodes keep the 7 PM New York slot unless the user says otherwise.",
   "User Dec 15 11:35: make and upload one video EVERY day on all 3 platforms until the user says stop (no end date), in high quality - native 4K render for YouTube (render4k.sh), 1080p high-bitrate copy for Instagram/Facebook (Instagram max 1920 px wide).",
   "User Dec 15 11:36: scripts must be better (rewrite with the yt-script skill: hooks scored, two punches, final twist, loop), every character its own look and its own Hugging Face (VoxCPM) voice, better editing.",
-  "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big."
+  "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big.",
+  "User Dec 15 12:25: check the hook like this for EVERY video on all 3 platforms - a pre-publish hook gate (frame 0 mid-action, first word by 0.3 s, <=4-word hook text, a visible change by 1.5 s, hook score >=60) and, the day after, each platform's 3-second hold (Facebook 3-second views / views, Instagram 100 - reels_skip_rate, YouTube viewed vs swiped away) plus the retention drop-off second; fix the next video and report in Tamil."
  ],
  "queue": [
   "THE HOTEL BILL",
@@ -162,6 +163,7 @@
   }
  ],
  "lessons": [
-  "Ep2 (15 Dec, 20 min after posting): IG 3 views, reach 0, 1 like; FB reel 0 plays; IG account 1 follower, FB page 0 followers. Posted at 1 AM New York. Too early to judge retention."
+  "Ep2 (15 Dec, 20 min after posting): IG 3 views, reach 0, 1 like; FB reel 0 plays; IG account 1 follower, FB page 0 followers. Posted at 1 AM New York. Too early to judge retention.",
+  "Dec 15 12:24, the user's Facebook screenshot of a 58 s reel (5 h old, not StickOops): 265 views but only 128 three-second views (half swiped in the first 3 s); retention 100% -> ~63% by 0:10 -> ~49% by 0:20, then ~40-33% held to the end; views jumped ~50 -> ~250 at 2 h (Facebook test batch) then flat (3 engagements, 0 follows, no shares). Lessons: the first 3 s decide everything; no slow set-up after the hook; keep Shorts ~15-25 s; give people a reason to share/comment so the next test batch comes."
  ]
 }
