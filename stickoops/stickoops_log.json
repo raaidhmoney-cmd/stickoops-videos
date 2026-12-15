@@ -7,7 +7,9 @@
   "Talk to the user in Tamil (colloquial-respectful). Never ask for passwords/tokens. Free tools only (Composio wallet is empty): voices from openbmb/VoxCPM-Demo, ASR check k2-fsa/automatic-speech-recognition.",
   "Media hosting: git repo raaidhmoney-cmd/stickoops-videos (public) cloned at /home/claude/stickoops-videos; raw URLs https://raw.githubusercontent.com/raaidhmoney-cmd/stickoops-videos/main/<path>.",
   "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt).",
-  "Daily performance review (user, Dec 15): check hook, retention curve and the exact second viewers skip on every post; write lessons here and apply them to the next episode; report numbers + changes to the user in Tamil."
+  "Daily performance review (user, Dec 15): check hook, retention curve and the exact second viewers skip on every post; write lessons here and apply them to the next episode; report numbers + changes to the user in Tamil.",
+  "Posting time (user, Dec 15): find the time that brings the most views. Start at 7 PM New York (00:00 UTC); after 3-4 posts compare 24 h views/retention per slot (try 12 PM and 9 PM New York too), use Instagram online_followers once there are followers, and move to the best slot.",
+  "User (Dec 15, 05:50): no new video on Dec 15; production restarts Dec 16 afternoon. Every video must open with a strong hook on frame 1 (talking immediately + bold hook text). Titles/text/thumbnails/covers must be done properly on all 3 platforms."
  ],
  "queue": [
   "THE DIVORCE LAWYER",
@@ -120,8 +122,9 @@
    "cover": "ep02/cover.jpg",
    "publish_utc": "2026-12-16T00:00:00Z",
    "youtube": "pending: 13:35 Dec 15 run uploads it with publishAt",
-   "facebook": "scheduled, video_id 4619850381627248",
-   "instagram": "pending: daily 05:28 Colombo run publishes it"
+   "facebook": "scheduled (improved cut), video_id 2227832994437937, post 1520846821119903_122096794827587779; old schedule 122096785203587779 deleted 05:55 Dec 15",
+   "instagram": "pending: daily 05:28 Colombo run publishes it",
+   "notes": "Re-cut 05:50 Dec 15: talks from frame 1 (no dead air), hook banner + \"wait for mom...\" from frame 0, no caption overlap. 24.9 s, -14 LUFS."
   }
  ],
  "lessons": []
