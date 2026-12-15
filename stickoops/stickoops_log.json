@@ -22,7 +22,8 @@
     "User Dec 15 13:47: do everything myself without asking - check every name on all 3 platforms, write the bio, upload, high quality, ONE video per day only. Analyse the views; if a video does not take off, change the time and the hook and fix the problems in the next upload. Tags and the whole channel are mine to run.",
     "YouTube uploads: NEVER YOUTUBE_UPLOAD_VIDEO (broke 3 uploads on Dec 15). Use stickoops/yt_upload.py in the workbench (resumable upload through the account-pinned proxy, publishAt in the metadata) and wait_processed() must say processed.",
     "User Dec 15 14:01: the user cannot change the YouTube name now (YouTube allows 2 name changes per 14 days) - I change it to StickOops_0o0 later myself: the daily run retries channels.update (title) quietly, tells the user once when it works, and once on 30 Dec if it never did.",
-    "User Dec 15 14:39: '18 plus dark comedies' - make every episode an 18+ dark comedy (dark twists: death, insurance, betrayal, affairs), adult characters only, innuendo but nothing explicit (keeps it out of age-restriction)."
+    "User Dec 15 14:39: '18 plus dark comedies' - make every episode an 18+ dark comedy (dark twists: death, insurance, betrayal, affairs), adult characters only, innuendo but nothing explicit (keeps it out of age-restriction).",
+    "User Dec 15 15:53: 'no views on YouTube, Instagram stopped, Facebook no views - do it properly, boost the views and the algorithm, and check everything carefully before every upload from now on.'"
   ],
   "queue": [
     "THE HOTEL BILL",
@@ -217,7 +218,36 @@
       "instagram": "PUBLISHED 2026-12-15T05:57:55Z: https://www.instagram.com/reel/Dg9VHhqhwEm/ (media 18134065285833706, stickoops_0o0)",
       "notes": "Re-cut 05:50 Dec 15: talks from frame 1 (no dead air), hook banner + \"wait for mom...\" from frame 0, no caption overlap. 24.9 s, -14 LUFS. Posted off-slot (00:57 New York) because the user wanted it live at once: exclude Ep2 from posting-time comparisons.",
       "file_4k": "ep02/stickoops_ep02_4k.mp4",
-      "file_yt": "ep02/stickoops_ep02_hq1080.mp4"
+      "file_yt": "ep02/stickoops_ep02_hq1080.mp4",
+      "views_4h": {
+        "at": "2026-12-15T10:25Z (~4.5 h after FB/IG, ~2 h after YouTube)",
+        "instagram": {
+          "views": 1978,
+          "reach": 1408,
+          "skip_rate": 28,
+          "avg_watch_s": 15.2,
+          "likes": 28,
+          "shares": 7,
+          "saves": 2,
+          "comments": 0
+        },
+        "facebook": {
+          "plays": 225,
+          "first_plays": 163,
+          "replays": 62,
+          "avg_watch_s": 15.6,
+          "new_followers": 1
+        },
+        "youtube": {
+          "views": 1,
+          "likes": 1
+        },
+        "followers": {
+          "instagram": 2,
+          "facebook": 2,
+          "youtube": 0
+        }
+      }
     },
     {
       "ep": 3,
@@ -242,8 +272,8 @@
         "animation"
       ],
       "fb_title": "She caught her husband cheating... the proof? 3 kids",
-      "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
-      "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
+      "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow @stickoops_0o0 for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
+      "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
       "youtube": {
         "status": "scheduled",
         "video_id": "ZdrQa4apOFY",
@@ -252,7 +282,7 @@
         "file": "ep03/stickoops_ep03.mp4",
         "processed": true
       },
-      "facebook": "scheduled 2026-12-16T00:00:00Z: video_id 1845912013167227, post 1520846821119903_122096999463587779, https://www.facebook.com/reel/1845912013167227/ (1080p file; processing complete, no copyright match)",
+      "facebook": "scheduled 2026-12-16T00:00:00Z: video_id 1845912013167227, post 1520846821119903_122096999463587779, https://www.facebook.com/reel/1845912013167227/ (1080p file; processing complete, no copyright match) | caption updated 15 Dec ~16:00 (comment question + follow line), schedule checked",
       "instagram": "pending: daily 05:20 Colombo run publishes it (file_ig, ig_caption)",
       "notes": "Made Dec 15 (user asked to fill the 16th). Script rewritten with yt-script (hook 63/100, lint 0 FIX); 3 VoxCPM voices (wife ~250 Hz, lawyer ~140 Hz, husband ~230 Hz); native 4K render; 18.7 s.",
       "file_yt": "ep03/stickoops_ep03.mp4"
@@ -261,7 +291,9 @@
   "lessons": [
     "Ep2 (15 Dec, 20 min after posting): IG 3 views, reach 0, 1 like; FB reel 0 plays; IG account 1 follower, FB page 0 followers. Posted at 1 AM New York. Too early to judge retention.",
     "Dec 15 12:24, the user's Facebook screenshot of a 58 s reel (5 h old, not StickOops): 265 views but only 128 three-second views (half swiped in the first 3 s); retention 100% -> ~63% by 0:10 -> ~49% by 0:20, then ~40-33% held to the end; views jumped ~50 -> ~250 at 2 h (Facebook test batch) then flat (3 engagements, 0 follows, no shares). Lessons: the first 3 s decide everything; no slow set-up after the hook; keep Shorts ~15-25 s; give people a reason to share/comment so the next test batch comes.",
-    "Dec 15: Composio YOUTUBE_UPLOAD_VIDEO broke 3 uploads (2 x 4K, 1 x 1080p): 'Upload failed: Can't process file', though the files were standard MP4s and the S3 copy byte-identical. YouTube's resumable upload (stickoops/yt_upload.py) worked first time and processed in ~30 s. Failed uploads cannot be deleted through the API (404) - only in the app."
+    "Dec 15: Composio YOUTUBE_UPLOAD_VIDEO broke 3 uploads (2 x 4K, 1 x 1080p): 'Upload failed: Can't process file', though the files were standard MP4s and the S3 copy byte-identical. YouTube's resumable upload (stickoops/yt_upload.py) worked first time and processed in ~30 s. Failed uploads cannot be deleted through the API (404) - only in the app.",
+    "Dec 15 ~16:00, Ep2 after ~4.5 h: Instagram 1,978 views (reach 1,408, skip rate 28%, avg 15.2 of 24.9 s, 28 likes, 7 shares, 2 saves, 0 comments, followers still 2); Facebook 225 plays (62 replays, avg 15.6 s, +1 follower); YouTube 1 view (it went up 14:00 Colombo = 3:30 AM New York on a brand-new channel). The user felt 'no views': people do watch on IG/FB, but nobody follows or comments, and YouTube has not started. From Ep3: a comment question + follow line in every caption (done for Ep3 FB and IG); from Ep4: a 'FOLLOW for tomorrow's twist' end card, 15-20 s, YouTube only at the US-evening slot.",
+    "Dec 15 ~15:50: Composio's DEFAULT YouTube connection changed to youtube_untied-chippy ('BLOODLINE channel', NYXORA, UCdObVuUpfT0ZtGPYdhXsIEw - not ours, never touch). The proxy ignores any account field, so yt_upload.upload() only works while StickOops is the default; otherwise use upload_via_tool() + make_public() at the slot (check it processes), and if that breaks too, send the user the file to upload by hand."
   ],
   "branding": {
     "facebook": "about + picture set; cover set 13:12 Dec 15 via the page token (branding/fb_cover_1640x624.jpg); page name/username stickoops0o0 (the Graph API cannot rename a Page); 2 followers on 15 Dec",
