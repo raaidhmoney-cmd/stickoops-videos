@@ -6,7 +6,8 @@
   "Style asked by the user (Dec 15): 18+ adult dark comedy - cheating, secret affairs, husband-wife secrets, double meaning, shocking family twists; hook in first 5 s, savage middle, unexpected punchline in last 3-5 s. Keep it PG-13 (never explicit, so YouTube does not age-restrict); adult characters only in adult jokes; the boy character never in sexual jokes.",
   "Talk to the user in Tamil (colloquial-respectful). Never ask for passwords/tokens. Free tools only (Composio wallet is empty): voices from openbmb/VoxCPM-Demo, ASR check k2-fsa/automatic-speech-recognition.",
   "Media hosting: git repo raaidhmoney-cmd/stickoops-videos (public) cloned at /home/claude/stickoops-videos; raw URLs https://raw.githubusercontent.com/raaidhmoney-cmd/stickoops-videos/main/<path>.",
-  "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt)."
+  "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt).",
+  "Daily performance review (user, Dec 15): check hook, retention curve and the exact second viewers skip on every post; write lessons here and apply them to the next episode; report numbers + changes to the user in Tamil."
  ],
  "queue": [
   "THE DIVORCE LAWYER",
@@ -122,5 +123,6 @@
    "facebook": "scheduled, video_id 4619850381627248",
    "instagram": "pending: daily 05:28 Colombo run publishes it"
   }
- ]
+ ],
+ "lessons": []
 }
