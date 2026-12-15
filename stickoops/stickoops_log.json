@@ -24,7 +24,8 @@
     "User Dec 15 14:01: the user cannot change the YouTube name now (YouTube allows 2 name changes per 14 days) - I change it to StickOops_0o0 later myself: the daily run retries channels.update (title) quietly, tells the user once when it works, and once on 30 Dec if it never did.",
     "User Dec 15 14:39: '18 plus dark comedies' - make every episode an 18+ dark comedy (dark twists: death, insurance, betrayal, affairs), adult characters only, innuendo but nothing explicit (keeps it out of age-restriction).",
     "User Dec 15 15:53: 'no views on YouTube, Instagram stopped, Facebook no views - do it properly, boost the views and the algorithm, and check everything carefully before every upload from now on.'",
-    "User Dec 15 16:54: people watch only ~15 s of the reels - make the next ones better (shorter, tighter)."
+    "User Dec 15 16:54: people watch only ~15 s of the reels - make the next ones better (shorter, tighter).",
+    "User Dec 15 19:53: STOP - do nothing until the user says so. All 3 StickOops scheduled tasks disabled (daily episode, Instagram daily post, Ep2 9-hour snapshot). 19:55 'Yes stop': Ep3's scheduled Facebook reel deleted (nothing scheduled on the page); YouTube Ep3 (ZdrQa4apOFY) could not be unscheduled - YouTube quota exceeded until 13:30 Colombo, after its 05:30 publishAt - so the user was asked to set it Private in the app."
   ],
   "queue": [
     "THE HOTEL BILL",
@@ -289,10 +290,11 @@
         "url": "https://youtube.com/shorts/ZdrQa4apOFY",
         "publishAt": "2026-12-16T00:00:00Z",
         "file": "ep03/stickoops_ep03.mp4",
-        "processed": true
+        "processed": true,
+        "note": "user asked to stop; API quota exceeded so it could not be unscheduled - user to set Private in the app"
       },
-      "facebook": "scheduled 2026-12-16T00:00:00Z: video_id 1845912013167227, post 1520846821119903_122096999463587779, https://www.facebook.com/reel/1845912013167227/ (1080p file; processing complete, no copyright match) | caption updated 15 Dec ~16:00 (comment question + follow line), schedule checked",
-      "instagram": "pending: daily 05:20 Colombo run publishes it (file_ig, ig_caption)",
+      "facebook": "cancelled 15 Dec 19:56 (scheduled post deleted at the user's request; re-upload ep03/stickoops_ep03.mp4 when they say go)",
+      "instagram": "not posted (stopped by the user 15 Dec 19:53)",
       "notes": "Made Dec 15 (user asked to fill the 16th). Script rewritten with yt-script (hook 63/100, lint 0 FIX); 3 VoxCPM voices (wife ~250 Hz, lawyer ~140 Hz, husband ~230 Hz); native 4K render; 18.7 s.",
       "file_yt": "ep03/stickoops_ep03.mp4"
     }
