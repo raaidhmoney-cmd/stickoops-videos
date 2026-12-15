@@ -16,7 +16,6 @@
   "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big."
  ],
  "queue": [
-  "THE DIVORCE LAWYER",
   "THE HOTEL BILL",
   "THE OPEN MARRIAGE",
   "THE SECRET LOVER",
@@ -130,6 +129,36 @@
    "instagram": "PUBLISHED 2026-12-15T05:57:55Z: https://www.instagram.com/reel/Dg9VHhqhwEm/ (media 18134065285833706, stickoops_0o0)",
    "notes": "Re-cut 05:50 Dec 15: talks from frame 1 (no dead air), hook banner + \"wait for mom...\" from frame 0, no caption overlap. 24.9 s, -14 LUFS. Posted off-slot (00:57 New York) because the user wanted it live at once: exclude Ep2 from posting-time comparisons.",
    "file_4k": "ep02/stickoops_ep02_4k.mp4"
+  },
+  {
+   "ep": 3,
+   "title": "The Divorce Lawyer",
+   "file": "ep03/stickoops_ep03.mp4",
+   "file_ig": "ep03/stickoops_ep03.mp4",
+   "file_4k": "ep03/stickoops_ep03_4k.mp4",
+   "cover": "ep03/cover.jpg",
+   "publish_utc": "2026-12-16T00:00:00Z",
+   "yt_title": "She Caught Her Husband Cheating… The Proof? 3 Kids 💀 #shorts",
+   "yt_description": "Her divorce lawyer did NOT see this coming 💀\nWait for the lawyer's face...\n\nNew dark comedy short every day. Follow so you don't miss the next twist!\n\n#darkcomedy #animation #funny",
+   "yt_tags": [
+    "dark comedy",
+    "cheating husband",
+    "divorce lawyer",
+    "animated short",
+    "plot twist",
+    "funny cartoon",
+    "stick figure animation",
+    "comedy shorts",
+    "family secret",
+    "animation"
+   ],
+   "fb_title": "She caught her husband cheating... the proof? 3 kids",
+   "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
+   "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
+   "youtube": "pending: the 13:35 Dec 15 run uploads the 4K file private with publishAt 2026-12-16T00:00:00Z",
+   "facebook": "pending",
+   "instagram": "pending: daily 05:20 Colombo run publishes it (file_ig, ig_caption)",
+   "notes": "Made Dec 15 (user asked to fill the 16th). Script rewritten with yt-script (hook 63/100, lint 0 FIX); 3 VoxCPM voices (wife ~250 Hz, lawyer ~140 Hz, husband ~230 Hz); native 4K render; 18.7 s."
   }
  ],
  "lessons": [

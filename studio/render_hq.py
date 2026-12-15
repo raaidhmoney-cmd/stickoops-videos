@@ -46,7 +46,7 @@ def encoder(out, PW, PH):
             '-i', '-', '-an', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
             '-c:v', 'libx264', '-preset', os.environ.get('PRESET', 'medium'), '-tune', 'animation', '-crf', crf,
             '-maxrate', mr, '-bufsize', buf, '-profile:v', 'high', '-level', level,
-            '-g', str(2 * FPS), '-keyint_min', str(FPS),
+            '-g', str(2 * FPS), '-keyint_min', str(FPS), '-x264-params', 'rc-lookahead=20:ref=4', '-threads', '3',
             '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', out]
 
 
