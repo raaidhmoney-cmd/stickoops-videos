@@ -1,193 +1,214 @@
 {
- "rules": [
-  "StickOops only. NEVER touch IFVERSE: YouTube UCrkdj430EWdkbA30TrVff8Q (youtube_lemon-puya), FB page ifverse0o0 1488719327660200, Instagram ifverse_0o0 connections (instagram_hamlet-nou, _nam-bardie, _unsown-toga).",
-  "Accounts: YouTube youtube_frow-patmos (must be channel UCVgDha1zVu4-6JZp7YwADIA StickOops_0o0); Instagram instagram_mines-limner (stickoops_0o0); Facebook facebook_relock-hasty -> page 1520846821119903 (stickoops0o0) only.",
-  "One episode per day on all 3 platforms at 7 PM New York (00:00 UTC = 05:30 Colombo next day). Make the next episode the day before.",
-  "Style asked by the user (Dec 15): 18+ adult dark comedy - cheating, secret affairs, husband-wife secrets, double meaning, shocking family twists; hook in first 5 s, savage middle, unexpected punchline in last 3-5 s. Keep it PG-13 (never explicit, so YouTube does not age-restrict); adult characters only in adult jokes; the boy character never in sexual jokes.",
-  "Talk to the user in Tamil (colloquial-respectful). Never ask for passwords/tokens. Free tools only (Composio wallet is empty): voices from openbmb/VoxCPM-Demo, ASR check k2-fsa/automatic-speech-recognition.",
-  "Media hosting: git repo raaidhmoney-cmd/stickoops-videos (public) cloned at /home/claude/stickoops-videos; raw URLs https://raw.githubusercontent.com/raaidhmoney-cmd/stickoops-videos/main/<path>.",
-  "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt).",
-  "Daily performance review (user, Dec 15): check hook, retention curve and the exact second viewers skip on every post; write lessons here and apply them to the next episode; report numbers + changes to the user in Tamil.",
-  "Posting time (user, Dec 15): find the time that brings the most views. Start at 7 PM New York (00:00 UTC); after 3-4 posts compare 24 h views/retention per slot (try 12 PM and 9 PM New York too), use Instagram online_followers once there are followers, and move to the best slot.",
-  "User (Dec 15, 05:50): no new video on Dec 15; production restarts Dec 16 afternoon. Every video must open with a strong hook on frame 1 (talking immediately + bold hook text). Titles/text/thumbnails/covers must be done properly on all 3 platforms.",
-  "User Dec 15 11:23: \"post it now on all 3\" -> Ep2 went live immediately instead of 7 PM New York. Later episodes keep the 7 PM New York slot unless the user says otherwise.",
-  "User Dec 15 11:35: make and upload one video EVERY day on all 3 platforms until the user says stop (no end date), in high quality - native 4K render for YouTube (render4k.sh), 1080p high-bitrate copy for Instagram/Facebook (Instagram max 1920 px wide).",
-  "User Dec 15 11:36: scripts must be better (rewrite with the yt-script skill: hooks scored, two punches, final twist, loop), every character its own look and its own Hugging Face (VoxCPM) voice, better editing.",
-  "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big.",
-  "User Dec 15 12:25: check the hook like this for EVERY video on all 3 platforms - a pre-publish hook gate (frame 0 mid-action, first word by 0.3 s, <=4-word hook text, a visible change by 1.5 s, hook score >=60) and, the day after, each platform's 3-second hold (Facebook 3-second views / views, Instagram 100 - reels_skip_rate, YouTube viewed vs swiped away) plus the retention drop-off second; fix the next video and report in Tamil.",
-  "User Dec 15 13:10: don't ask - analyse the whole channel on all 3 platforms every day, upload everything (banners too), fix everything myself, keep going until the user says stop; report in Tamil.",
-  "User Dec 15 13:14 (replaces the 4-slot test): keep the posting time that brings views; if views do not come, move it 1 hour later (5 -> 6 -> 7 ...) until a time works, then stay. Compare each episode's views in its first ~9 hours (all 3 platforms) with the previous episode's."
- ],
- "queue": [
-  "THE HOTEL BILL",
-  "THE OPEN MARRIAGE",
-  "THE SECRET LOVER",
-  "THE FINAL SECRET",
-  "THE NEIGHBOUR'S SECRET",
-  "THE PREGNANCY TEST (rework punchline)",
-  "THE WRONG NAME (rework, keep non-explicit)",
-  "THE BACHELOR PARTY (rework)",
-  "THE WEDDING NIGHT (rework)"
- ],
- "scripts": {
-  "THE DIVORCE LAWYER": [
-   "Lawyer: Why do you want a divorce?",
-   "Wife: My husband cheats.",
-   "Lawyer: Do you have proof?",
-   "Wife: Yes. Three children.",
-   "Lawyer: How does that prove cheating?",
-   "Wife: We don't have any children together."
+  "rules": [
+    "StickOops only. NEVER touch IFVERSE: YouTube UCrkdj430EWdkbA30TrVff8Q (youtube_lemon-puya), FB page ifverse0o0 1488719327660200, Instagram ifverse_0o0 connections (instagram_hamlet-nou, _nam-bardie, _unsown-toga).",
+    "Accounts: YouTube youtube_frow-patmos (must be channel UCXHIuTQVuYRxW3shnrk-Syg (@stickoops-0o0-x) StickOops_0o0); Instagram instagram_mines-limner (stickoops_0o0); Facebook facebook_relock-hasty -> page 1520846821119903 (stickoops0o0) only.",
+    "One episode per day on all 3 platforms at 7 PM New York (00:00 UTC = 05:30 Colombo next day). Make the next episode the day before.",
+    "Style asked by the user (Dec 15): 18+ adult dark comedy - cheating, secret affairs, husband-wife secrets, double meaning, shocking family twists; hook in first 5 s, savage middle, unexpected punchline in last 3-5 s. Keep it PG-13 (never explicit, so YouTube does not age-restrict); adult characters only in adult jokes; the boy character never in sexual jokes.",
+    "Talk to the user in Tamil (colloquial-respectful). Never ask for passwords/tokens. Free tools only (Composio wallet is empty): voices from openbmb/VoxCPM-Demo, ASR check k2-fsa/automatic-speech-recognition.",
+    "Media hosting: git repo raaidhmoney-cmd/stickoops-videos (public) cloned at /home/claude/stickoops-videos; raw URLs https://raw.githubusercontent.com/raaidhmoney-cmd/stickoops-videos/main/<path>.",
+    "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt).",
+    "Daily performance review (user, Dec 15): check hook, retention curve and the exact second viewers skip on every post; write lessons here and apply them to the next episode; report numbers + changes to the user in Tamil.",
+    "Posting time (user, Dec 15): find the time that brings the most views. Start at 7 PM New York (00:00 UTC); after 3-4 posts compare 24 h views/retention per slot (try 12 PM and 9 PM New York too), use Instagram online_followers once there are followers, and move to the best slot.",
+    "User (Dec 15, 05:50): no new video on Dec 15; production restarts Dec 16 afternoon. Every video must open with a strong hook on frame 1 (talking immediately + bold hook text). Titles/text/thumbnails/covers must be done properly on all 3 platforms.",
+    "User Dec 15 11:23: \"post it now on all 3\" -> Ep2 went live immediately instead of 7 PM New York. Later episodes keep the 7 PM New York slot unless the user says otherwise.",
+    "User Dec 15 11:35: make and upload one video EVERY day on all 3 platforms until the user says stop (no end date), in high quality - native 4K render for YouTube (render4k.sh), 1080p high-bitrate copy for Instagram/Facebook (Instagram max 1920 px wide).",
+    "User Dec 15 11:36: scripts must be better (rewrite with the yt-script skill: hooks scored, two punches, final twist, loop), every character its own look and its own Hugging Face (VoxCPM) voice, better editing.",
+    "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big.",
+    "User Dec 15 12:25: check the hook like this for EVERY video on all 3 platforms - a pre-publish hook gate (frame 0 mid-action, first word by 0.3 s, <=4-word hook text, a visible change by 1.5 s, hook score >=60) and, the day after, each platform's 3-second hold (Facebook 3-second views / views, Instagram 100 - reels_skip_rate, YouTube viewed vs swiped away) plus the retention drop-off second; fix the next video and report in Tamil.",
+    "User Dec 15 13:10: don't ask - analyse the whole channel on all 3 platforms every day, upload everything (banners too), fix everything myself, keep going until the user says stop; report in Tamil.",
+    "User Dec 15 13:14 (replaces the 4-slot test): keep the posting time that brings views; if views do not come, move it 1 hour later (5 -> 6 -> 7 ...) until a time works, then stay. Compare each episode's views in its first ~9 hours (all 3 platforms) with the previous episode's.",
+    "User Dec 15 ~13:35: YouTube = the connected channel @stickoops-0o0-x (UCXHIuTQVuYRxW3shnrk-Syg, account youtube_frow-patmos). @stickoops-g9h is not used - never touch it.",
+    "User Dec 15 13:43: no 4K - upload the 1080p HQ file (CRF 14 from the 4K master) on all 3 platforms. (YouTube showed 'Upload failed: Can't process file'; the real cause was Composio's upload tool, but the rule stands.)",
+    "User Dec 15 13:47: do everything myself without asking - check every name on all 3 platforms, write the bio, upload, high quality, ONE video per day only. Analyse the views; if a video does not take off, change the time and the hook and fix the problems in the next upload. Tags and the whole channel are mine to run.",
+    "YouTube uploads: NEVER YOUTUBE_UPLOAD_VIDEO (broke 3 uploads on Dec 15). Use stickoops/yt_upload.py in the workbench (resumable upload through the account-pinned proxy, publishAt in the metadata) and wait_processed() must say processed."
   ],
-  "THE HOTEL BILL": [
-   "Wife: Where were you last night?",
-   "Husband: Business meeting.",
-   "Wife: Then why is there a hotel bill?",
-   "Husband: The meeting went late.",
-   "Wife: And why are there two breakfast charges?",
-   "Husband: My boss was hungry.",
-   "Wife: Your boss is a woman named Jessica?",
-   "Husband: She's very hungry."
+  "queue": [
+    "THE HOTEL BILL",
+    "THE OPEN MARRIAGE",
+    "THE SECRET LOVER",
+    "THE FINAL SECRET",
+    "THE NEIGHBOUR'S SECRET",
+    "THE PREGNANCY TEST (rework punchline)",
+    "THE WRONG NAME (rework, keep non-explicit)",
+    "THE BACHELOR PARTY (rework)",
+    "THE WEDDING NIGHT (rework)"
   ],
-  "THE OPEN MARRIAGE": [
-   "Wife: I think we should try an open marriage.",
-   "Husband: Really? You mean we're both free to date other people?",
-   "Wife: Yes!",
-   "Husband: Amazing!",
-   "Wife: Wait... why are you already dressed?",
-   "Husband: I've been waiting for this update for three years."
-  ],
-  "THE SECRET LOVER": [
-   "Husband: Who were you talking to?",
-   "Wife: Nobody.",
-   "Husband: I heard you say, 'I want you tonight.'",
-   "Wife: It was a movie.",
-   "Husband: Then why did someone reply, 'I'm outside'?",
-   "Wife: It's a very interactive movie."
-  ],
-  "THE FINAL SECRET": [
-   "Son: Dad, why do you sleep in the guest room?",
-   "Dad: Your mother snores.",
-   "Son: But Uncle sleeps in your bedroom.",
-   "Dad: He's helping your mother.",
-   "Son: With what?",
-   "Dad: Marriage problems.",
-   "Son: Then why did Uncle tell me to call him Dad?",
-   "Dad: Son... we're all having a difficult marriage."
-  ],
-  "THE NEIGHBOUR'S SECRET": [
-   "Husband: Why does the neighbour keep smiling at me?",
-   "Wife: He's a friendly man.",
-   "Husband: He said we're practically family.",
-   "Wife: That's sweet.",
-   "Husband: He also said he hopes the baby looks like him.",
-   "Wife: Well... he's very optimistic."
-  ],
-  "THE PREGNANCY TEST (rework punchline)": [
-   "Wife: Honey, I'm pregnant!",
-   "Husband: That's impossible!",
-   "Wife: Why?",
-   "Husband: We haven't been together for six months!",
-   "Wife: I know.",
-   "Husband: Then whose baby is it?",
-   "Wife: That's what I wanted YOU to explain!"
-  ],
-  "THE WRONG NAME (rework, keep non-explicit)": [
-   "Wife: Say my name!",
-   "Husband: Sarah!",
-   "Wife: That's my sister's name!",
-   "Husband: Sorry, sweetheart!",
-   "Wife: That's my mother's name!",
-   "Husband: Sorry, darling!",
-   "Wife: WHO ARE YOU TALKING TO?!",
-   "Husband: Honestly, I don't know anymore."
-  ],
-  "THE BACHELOR PARTY (rework)": [
-   "Friend: How was your bachelor party?",
-   "Groom: Amazing!",
-   "Friend: Any regrets?",
-   "Groom: Just one.",
-   "Friend: What?",
-   "Groom: My wife was there.",
-   "Friend: WHAT?!",
-   "Groom: She's the one who organized it."
-  ],
-  "THE WEDDING NIGHT (rework)": [
-   "Wife: Darling, are you excited about our wedding night?",
-   "Husband: Of course!",
-   "Wife: You're my first, right?",
-   "Husband: Absolutely.",
-   "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
-   "Husband: She's just jealous."
-  ]
- },
- "episodes": [
-  {
-   "ep": 2,
-   "title": "Why I Can't Date Anyone",
-   "file": "ep02/stickoops_ep02.mp4",
-   "cover": "ep02/cover.jpg",
-   "publish_utc": "2026-12-15T05:57:38Z",
-   "youtube": "pending: user asked to post now, but the YouTube quota is blocked until 13:30 Colombo; the 13:35 Dec 15 run uploads it PUBLIC immediately (no publishAt). The user also got the mp4 to upload by hand if they want - check the uploads list before uploading.",
-   "facebook": "PUBLISHED 2026-12-15T05:57:38Z (user asked at 11:23 Colombo to post now; the scheduled post was published early): https://www.facebook.com/reel/2227832994437937/ (video_id 2227832994437937, post 1520846821119903_122096794827587779). No scheduled FB posts remain.",
-   "instagram": "PUBLISHED 2026-12-15T05:57:55Z: https://www.instagram.com/reel/Dg9VHhqhwEm/ (media 18134065285833706, stickoops_0o0)",
-   "notes": "Re-cut 05:50 Dec 15: talks from frame 1 (no dead air), hook banner + \"wait for mom...\" from frame 0, no caption overlap. 24.9 s, -14 LUFS. Posted off-slot (00:57 New York) because the user wanted it live at once: exclude Ep2 from posting-time comparisons.",
-   "file_4k": "ep02/stickoops_ep02_4k.mp4"
+  "scripts": {
+    "THE DIVORCE LAWYER": [
+      "Lawyer: Why do you want a divorce?",
+      "Wife: My husband cheats.",
+      "Lawyer: Do you have proof?",
+      "Wife: Yes. Three children.",
+      "Lawyer: How does that prove cheating?",
+      "Wife: We don't have any children together."
+    ],
+    "THE HOTEL BILL": [
+      "Wife: Where were you last night?",
+      "Husband: Business meeting.",
+      "Wife: Then why is there a hotel bill?",
+      "Husband: The meeting went late.",
+      "Wife: And why are there two breakfast charges?",
+      "Husband: My boss was hungry.",
+      "Wife: Your boss is a woman named Jessica?",
+      "Husband: She's very hungry."
+    ],
+    "THE OPEN MARRIAGE": [
+      "Wife: I think we should try an open marriage.",
+      "Husband: Really? You mean we're both free to date other people?",
+      "Wife: Yes!",
+      "Husband: Amazing!",
+      "Wife: Wait... why are you already dressed?",
+      "Husband: I've been waiting for this update for three years."
+    ],
+    "THE SECRET LOVER": [
+      "Husband: Who were you talking to?",
+      "Wife: Nobody.",
+      "Husband: I heard you say, 'I want you tonight.'",
+      "Wife: It was a movie.",
+      "Husband: Then why did someone reply, 'I'm outside'?",
+      "Wife: It's a very interactive movie."
+    ],
+    "THE FINAL SECRET": [
+      "Son: Dad, why do you sleep in the guest room?",
+      "Dad: Your mother snores.",
+      "Son: But Uncle sleeps in your bedroom.",
+      "Dad: He's helping your mother.",
+      "Son: With what?",
+      "Dad: Marriage problems.",
+      "Son: Then why did Uncle tell me to call him Dad?",
+      "Dad: Son... we're all having a difficult marriage."
+    ],
+    "THE NEIGHBOUR'S SECRET": [
+      "Husband: Why does the neighbour keep smiling at me?",
+      "Wife: He's a friendly man.",
+      "Husband: He said we're practically family.",
+      "Wife: That's sweet.",
+      "Husband: He also said he hopes the baby looks like him.",
+      "Wife: Well... he's very optimistic."
+    ],
+    "THE PREGNANCY TEST (rework punchline)": [
+      "Wife: Honey, I'm pregnant!",
+      "Husband: That's impossible!",
+      "Wife: Why?",
+      "Husband: We haven't been together for six months!",
+      "Wife: I know.",
+      "Husband: Then whose baby is it?",
+      "Wife: That's what I wanted YOU to explain!"
+    ],
+    "THE WRONG NAME (rework, keep non-explicit)": [
+      "Wife: Say my name!",
+      "Husband: Sarah!",
+      "Wife: That's my sister's name!",
+      "Husband: Sorry, sweetheart!",
+      "Wife: That's my mother's name!",
+      "Husband: Sorry, darling!",
+      "Wife: WHO ARE YOU TALKING TO?!",
+      "Husband: Honestly, I don't know anymore."
+    ],
+    "THE BACHELOR PARTY (rework)": [
+      "Friend: How was your bachelor party?",
+      "Groom: Amazing!",
+      "Friend: Any regrets?",
+      "Groom: Just one.",
+      "Friend: What?",
+      "Groom: My wife was there.",
+      "Friend: WHAT?!",
+      "Groom: She's the one who organized it."
+    ],
+    "THE WEDDING NIGHT (rework)": [
+      "Wife: Darling, are you excited about our wedding night?",
+      "Husband: Of course!",
+      "Wife: You're my first, right?",
+      "Husband: Absolutely.",
+      "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
+      "Husband: She's just jealous."
+    ]
   },
-  {
-   "ep": 3,
-   "title": "The Divorce Lawyer",
-   "file": "ep03/stickoops_ep03.mp4",
-   "file_ig": "ep03/stickoops_ep03.mp4",
-   "file_4k": "ep03/stickoops_ep03_4k.mp4",
-   "cover": "ep03/cover.jpg",
-   "publish_utc": "2026-12-16T00:00:00Z",
-   "yt_title": "She Caught Her Husband Cheating… The Proof? 3 Kids 💀 #shorts",
-   "yt_description": "Her divorce lawyer did NOT see this coming 💀\nWait for the lawyer's face...\n\nNew dark comedy short every day. Follow so you don't miss the next twist!\n\n#darkcomedy #animation #funny",
-   "yt_tags": [
-    "dark comedy",
-    "cheating husband",
-    "divorce lawyer",
-    "animated short",
-    "plot twist",
-    "funny cartoon",
-    "stick figure animation",
-    "comedy shorts",
-    "family secret",
-    "animation"
-   ],
-   "fb_title": "She caught her husband cheating... the proof? 3 kids",
-   "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
-   "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
-   "youtube": "pending: the 13:35 Dec 15 run uploads the 4K file private with publishAt 2026-12-16T00:00:00Z",
-   "facebook": "scheduled 2026-12-16T00:00:00Z: video_id 1845912013167227, post 1520846821119903_122096999463587779, https://www.facebook.com/reel/1845912013167227/ (1080p file; processing complete, no copyright match)",
-   "instagram": "pending: daily 05:20 Colombo run publishes it (file_ig, ig_caption)",
-   "notes": "Made Dec 15 (user asked to fill the 16th). Script rewritten with yt-script (hook 63/100, lint 0 FIX); 3 VoxCPM voices (wife ~250 Hz, lawyer ~140 Hz, husband ~230 Hz); native 4K render; 18.7 s."
+  "episodes": [
+    {
+      "ep": 2,
+      "title": "Why I Can't Date Anyone",
+      "file": "ep02/stickoops_ep02.mp4",
+      "cover": "ep02/cover.jpg",
+      "publish_utc": "2026-12-15T05:57:38Z",
+      "youtube": {
+        "status": "published",
+        "video_id": "lApbbHUudGY",
+        "url": "https://youtube.com/shorts/lApbbHUudGY",
+        "published_utc": "2026-12-15T08:27Z",
+        "file": "ep02/stickoops_ep02_hq1080.mp4",
+        "note": "first 3 tries via YOUTUBE_UPLOAD_VIDEO failed (Can't process file); resumable upload worked, processed in 29 s"
+      },
+      "facebook": "PUBLISHED 2026-12-15T05:57:38Z (user asked at 11:23 Colombo to post now; the scheduled post was published early): https://www.facebook.com/reel/2227832994437937/ (video_id 2227832994437937, post 1520846821119903_122096794827587779). No scheduled FB posts remain.",
+      "instagram": "PUBLISHED 2026-12-15T05:57:55Z: https://www.instagram.com/reel/Dg9VHhqhwEm/ (media 18134065285833706, stickoops_0o0)",
+      "notes": "Re-cut 05:50 Dec 15: talks from frame 1 (no dead air), hook banner + \"wait for mom...\" from frame 0, no caption overlap. 24.9 s, -14 LUFS. Posted off-slot (00:57 New York) because the user wanted it live at once: exclude Ep2 from posting-time comparisons.",
+      "file_4k": "ep02/stickoops_ep02_4k.mp4",
+      "file_yt": "ep02/stickoops_ep02_hq1080.mp4"
+    },
+    {
+      "ep": 3,
+      "title": "The Divorce Lawyer",
+      "file": "ep03/stickoops_ep03.mp4",
+      "file_ig": "ep03/stickoops_ep03.mp4",
+      "file_4k": "ep03/stickoops_ep03_4k.mp4",
+      "cover": "ep03/cover.jpg",
+      "publish_utc": "2026-12-16T00:00:00Z",
+      "yt_title": "She Caught Her Husband Cheating… The Proof? 3 Kids 💀 #shorts",
+      "yt_description": "Her divorce lawyer did NOT see this coming 💀\nWait for the lawyer's face...\n\nNew dark comedy short every day. Follow so you don't miss the next twist!\n\n#darkcomedy #animation #funny",
+      "yt_tags": [
+        "dark comedy",
+        "cheating husband",
+        "divorce lawyer",
+        "animated short",
+        "plot twist",
+        "funny cartoon",
+        "stick figure animation",
+        "comedy shorts",
+        "family secret",
+        "animation"
+      ],
+      "fb_title": "She caught her husband cheating... the proof? 3 kids",
+      "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
+      "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer.\n\nSend this to someone who needs a good lawyer 😂\n\n#darkcomedy #animation #funny #cartoon #plottwist",
+      "youtube": {
+        "status": "scheduled",
+        "video_id": "ZdrQa4apOFY",
+        "url": "https://youtube.com/shorts/ZdrQa4apOFY",
+        "publishAt": "2026-12-16T00:00:00Z",
+        "file": "ep03/stickoops_ep03.mp4",
+        "processed": true
+      },
+      "facebook": "scheduled 2026-12-16T00:00:00Z: video_id 1845912013167227, post 1520846821119903_122096999463587779, https://www.facebook.com/reel/1845912013167227/ (1080p file; processing complete, no copyright match)",
+      "instagram": "pending: daily 05:20 Colombo run publishes it (file_ig, ig_caption)",
+      "notes": "Made Dec 15 (user asked to fill the 16th). Script rewritten with yt-script (hook 63/100, lint 0 FIX); 3 VoxCPM voices (wife ~250 Hz, lawyer ~140 Hz, husband ~230 Hz); native 4K render; 18.7 s.",
+      "file_yt": "ep03/stickoops_ep03.mp4"
+    }
+  ],
+  "lessons": [
+    "Ep2 (15 Dec, 20 min after posting): IG 3 views, reach 0, 1 like; FB reel 0 plays; IG account 1 follower, FB page 0 followers. Posted at 1 AM New York. Too early to judge retention.",
+    "Dec 15 12:24, the user's Facebook screenshot of a 58 s reel (5 h old, not StickOops): 265 views but only 128 three-second views (half swiped in the first 3 s); retention 100% -> ~63% by 0:10 -> ~49% by 0:20, then ~40-33% held to the end; views jumped ~50 -> ~250 at 2 h (Facebook test batch) then flat (3 engagements, 0 follows, no shares). Lessons: the first 3 s decide everything; no slow set-up after the hook; keep Shorts ~15-25 s; give people a reason to share/comment so the next test batch comes.",
+    "Dec 15: Composio YOUTUBE_UPLOAD_VIDEO broke 3 uploads (2 x 4K, 1 x 1080p): 'Upload failed: Can't process file', though the files were standard MP4s and the S3 copy byte-identical. YouTube's resumable upload (stickoops/yt_upload.py) worked first time and processed in ~30 s. Failed uploads cannot be deleted through the API (404) - only in the app."
+  ],
+  "branding": {
+    "facebook": "about + picture set; cover set 13:12 Dec 15 via the page token (branding/fb_cover_1640x624.jpg); page name/username stickoops0o0 (the Graph API cannot rename a Page); 2 followers on 15 Dec",
+    "instagram": "bio \"Dark comedy in 20 seconds 💀😂 New short every day\" + profile picture set by the user (API cannot change them); @stickoops_0o0, name StickOops_0o0, 2 followers on 15 Dec",
+    "youtube": "15 Dec ~14:00: banner (branding/banner_2560x1440.jpg), description (bio + Instagram/Facebook links) and keywords set via channels.update. The API ignores name changes: the name shows 'Stijiiijj' until the user renames it StickOops_0o0 in the app (asked 15 Dec). Handle @stickoops-0o0-x; picture set by the user."
+  },
+  "slot": {
+    "current_colombo": "05:30",
+    "current_utc": "00:00",
+    "new_york": "7 PM",
+    "history": [
+      {
+        "ep": 2,
+        "posted_colombo": "11:27 Dec 15 (early, on request)",
+        "note": "baseline: views_9h recorded at 20:30 Dec 15"
+      },
+      {
+        "ep": 3,
+        "slot_colombo": "05:30 Dec 16",
+        "note": "first slot"
+      }
+    ]
   }
- ],
- "lessons": [
-  "Ep2 (15 Dec, 20 min after posting): IG 3 views, reach 0, 1 like; FB reel 0 plays; IG account 1 follower, FB page 0 followers. Posted at 1 AM New York. Too early to judge retention.",
-  "Dec 15 12:24, the user's Facebook screenshot of a 58 s reel (5 h old, not StickOops): 265 views but only 128 three-second views (half swiped in the first 3 s); retention 100% -> ~63% by 0:10 -> ~49% by 0:20, then ~40-33% held to the end; views jumped ~50 -> ~250 at 2 h (Facebook test batch) then flat (3 engagements, 0 follows, no shares). Lessons: the first 3 s decide everything; no slow set-up after the hook; keep Shorts ~15-25 s; give people a reason to share/comment so the next test batch comes."
- ],
- "branding": {
-  "facebook": "about + picture set; cover set 13:12 Dec 15 via the page token (branding/fb_cover_1640x624.jpg)",
-  "instagram": "bio \"Dark comedy in 20 seconds 💀😂 New short every day\" + profile picture set by the user (API cannot change them)",
-  "youtube": "picture, name, handle @StickOops_0o0 and description set by the user; banner + keywords by the 13:35 Dec 15 run"
- },
- "slot": {
-  "current_colombo": "05:30",
-  "current_utc": "00:00",
-  "new_york": "7 PM",
-  "history": [
-   {
-    "ep": 2,
-    "posted_colombo": "11:27 Dec 15 (early, on request)",
-    "note": "baseline: views_9h recorded at 20:30 Dec 15"
-   },
-   {
-    "ep": 3,
-    "slot_colombo": "05:30 Dec 16",
-    "note": "first slot"
-   }
-  ]
- }
 }

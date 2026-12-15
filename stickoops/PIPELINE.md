@@ -11,7 +11,7 @@
 5. Render: ep2/render_all.sh pattern (2 parallel halves + sound mix + concat), check ffprobe 1080x1920 30fps, -14 LUFS, no black frames, contact sheet of the final.
 6. Cover: ep2/cover.py pattern (frame + 2-line title). Copy video+cover to /home/claude/stickoops-videos/epNN/, commit, push.
 7. Publish for next 7 PM New York (00:00 UTC):
-   - YouTube (youtube_frow-patmos, verify channel UCVgDha1zVu4-6JZp7YwADIA): workbench download raw URL -> upload_local_file -> YOUTUBE_UPLOAD_VIDEO private -> PUT videos status.publishAt, en-US, madeForKids false, categoryId 23.
+   - YouTube (account youtube_frow-patmos = StickOops_0o0, @stickoops-0o0-x, channel UCXHIuTQVuYRxW3shnrk-Syg): NEVER YOUTUBE_UPLOAD_VIDEO (it broke 3 uploads on 15 Dec: "Can't process file"). Paste stickoops/yt_upload.py into the workbench: upload() the 1080p HQ file with full metadata (publish_at schedules it), then wait_processed() must say processed. categoryId 23, en, madeForKids false.
    - Facebook: FACEBOOK_PUBLISH_PAGE_REEL page 1520846821119903, file_url, video_state SCHEDULED, scheduled_publish_time.
    - Instagram: the daily 05:28 Colombo routine publishes (IG API cannot schedule): container with video_url + cover_url, poll FINISHED, media_publish. Max 5 hashtags.
 8. Record everything in stickoops_log.json "episodes"; send the user the video + a short Tamil status.
@@ -22,5 +22,5 @@
 - Voices: design a new VoxCPM reference per new character (vox_ref.py), then 2 takes per line (vox_lines.py); pick by ASR (asr_check.py) and pitch (librosa pyin). Rate limits: each new gradio Client counts against the HF API limit (429 after ~12 quick clients) and one Client runs only one generation at a time - use at most 6 clients in parallel, spaced out.
 - Clean takes and caption timings: epN/proc_vox3.py (phrases must match the real pauses of each take).
 - Stills review (render_hq.py <module> still t1,t2,... dir 0.5) -> contact sheet -> fix framing, hands in frame, no overlapping heads.
-- Render: ./render4k.sh <module> <mix.wav> <out_4k.mp4> <out_1080.mp4> (native 2160x3840 for YouTube, 1080p CRF 14 copy for Instagram/Facebook). Run ONE render at a time (two at once ran out of memory).
+- Render: ./render4k.sh <module> <mix.wav> <out_4k.mp4> <out_1080.mp4> (the 4K file is only an internal master: upload ONLY the 1080p CRF 14 copy, on all 3 platforms - user 15 Dec 13:43: no 4K). Run ONE render at a time (two at once ran out of memory).
 - Cover: epN/cover.py (strong reaction frame + 2-line title, 1080x1920).
