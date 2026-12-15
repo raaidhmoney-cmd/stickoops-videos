@@ -21,7 +21,8 @@
     "User Dec 15 13:43: no 4K - upload the 1080p HQ file (CRF 14 from the 4K master) on all 3 platforms. (YouTube showed 'Upload failed: Can't process file'; the real cause was Composio's upload tool, but the rule stands.)",
     "User Dec 15 13:47: do everything myself without asking - check every name on all 3 platforms, write the bio, upload, high quality, ONE video per day only. Analyse the views; if a video does not take off, change the time and the hook and fix the problems in the next upload. Tags and the whole channel are mine to run.",
     "YouTube uploads: NEVER YOUTUBE_UPLOAD_VIDEO (broke 3 uploads on Dec 15). Use stickoops/yt_upload.py in the workbench (resumable upload through the account-pinned proxy, publishAt in the metadata) and wait_processed() must say processed.",
-    "User Dec 15 14:01: the user cannot change the YouTube name now (YouTube allows 2 name changes per 14 days) - I change it to StickOops_0o0 later myself: the daily run retries channels.update (title) quietly, tells the user once when it works, and once on 30 Dec if it never did."
+    "User Dec 15 14:01: the user cannot change the YouTube name now (YouTube allows 2 name changes per 14 days) - I change it to StickOops_0o0 later myself: the daily run retries channels.update (title) quietly, tells the user once when it works, and once on 30 Dec if it never did.",
+    "User Dec 15 14:39: '18 plus dark comedies' - make every episode an 18+ dark comedy (dark twists: death, insurance, betrayal, affairs), adult characters only, innuendo but nothing explicit (keeps it out of age-restriction)."
   ],
   "queue": [
     "THE HOTEL BILL",
@@ -57,7 +58,8 @@
       "HUSBAND: My boss was hungry.",
       "WIFE: Your boss is a woman named Jessica?",
       "HUSBAND: She's... VERY hungry.",
-      "[his phone buzzes: 'Jessica: Breakfast tomorrow?']"
+      "WIFE: Cute. I just DOUBLED your life insurance.",
+      "[she slides him a coffee, smiling]"
     ],
     "THE OPEN MARRIAGE": [
       "WIFE: Honey... let's try an OPEN marriage.",
@@ -67,7 +69,7 @@
       "WIFE: Wait. Why are you already dressed?",
       "HUSBAND: I've waited THREE years for this!",
       "[car horn outside]",
-      "WIFE: Good. Mine's waited FOUR."
+      "WIFE: Perfect. Mine's your BOSS."
     ],
     "THE SECRET LOVER": [
       "HUSBAND: Who were you WHISPERING to?",
@@ -76,7 +78,8 @@
       "WIFE: It's a romantic movie.",
       "HUSBAND: Then why did it text 'I'm outside'?",
       "WIFE: It's a very... interactive movie.",
-      "[doorbell rings]"
+      "[he opens the door: it's his DAD]",
+      "DAD: ...Wrong house."
     ],
     "THE FINAL SECRET": [
       "SON (adult, home from college): Dad, why do you sleep in the GUEST room?",
@@ -95,7 +98,7 @@
       "WIFE: That's sweet.",
       "HUSBAND: He hopes the baby looks like HIM.",
       "WIFE: ...He's very optimistic.",
-      "[the neighbour waves through the window with a baby-name book]"
+      "HUSBAND: Me too. I'm seeing HIS wife."
     ],
     "THE PREGNANCY TEST (rework punchline)": [
       "WIFE: Honey... I'm PREGNANT!",
@@ -111,8 +114,9 @@
       "BRIDE: That's my SISTER!",
       "GROOM: Sorry! I take you, Linda.",
       "BRIDE: That's my MOTHER!",
-      "GROOM: Honestly... I don't know anymore.",
-      "[sister and mother both wave from the front row]"
+      "[sister and mother both wave]",
+      "BRIDE: Father... can I change MY answer?",
+      "[the best man winks]"
     ],
     "THE BACHELOR PARTY (rework)": [
       "FRIEND: How was the bachelor party?",
@@ -134,13 +138,11 @@
     ],
     "THE LIE DETECTOR (new)": [
       "WIFE: Lie detector. Did you CHEAT?",
-      "HUSBAND: Never.",
-      "[machine: TRUTH - ding]",
+      "HUSBAND: Never. [TRUTH - ding]",
       "WIFE: ...Fine. You're clean.",
-      "HUSBAND: My turn.",
-      "HUSBAND: Where were you last Friday?",
-      "WIFE: ...Book club.",
-      "[the machine EXPLODES]"
+      "HUSBAND: My turn. Did you poison my coffee?",
+      "WIFE: ...No.",
+      "[the machine EXPLODES; he stares at his coffee]"
     ],
     "THE CHRISTMAS GIFT (new)": [
       "WIFE: Merry Christmas! Your gift's in the GARAGE.",
@@ -149,7 +151,7 @@
       "[garage opens: the Divorce Lawyer with a big red bow]",
       "LAWYER: Ho ho ho. I'm her lawyer.",
       "HUSBAND: Can I return it?",
-      "LAWYER: No receipt."
+      "LAWYER: No. But she's keeping the HOUSE."
     ],
     "THE DNA TEST (new)": [
       "GRANDMA: Merry Christmas! DNA tests for EVERYONE!",
@@ -157,7 +159,7 @@
       "SON (adult): Except Grandma. Zero percent.",
       "DAD: MOM?!",
       "GRANDMA: I came for dinner in 1987.",
-      "GRANDMA: Nobody asked me to leave."
+      "GRANDMA: Your REAL mom is in the garden."
     ],
     "THE MARRIAGE COUNSELOR (new)": [
       "COUNSELOR: Any secrets you want to share?",
@@ -168,12 +170,13 @@
       "COUNSELOR: ...Same time next week?"
     ],
     "THE WILL (new)": [
-      "LAWYER: The will. 'To my wife... my APOLOGIES.'",
+      "LAWYER: 'To my wife... my APOLOGIES.'",
       "WIFE: Apologies?!",
       "LAWYER: 'To my son... my debts.'",
       "LAWYER: 'To my best friend Steve... my wife.'",
       "STEVE: Finally. It's OFFICIAL.",
-      "WIFE: Steve! Not HERE!"
+      "[the coffin lid opens]",
+      "HUSBAND: I KNEW it."
     ],
     "THE GPS (new)": [
       "WIFE: Car, take us HOME.",
@@ -181,7 +184,8 @@
       "HUSBAND: Glitch! It's broken!",
       "GPS: Welcome back, babe. Usual spot?",
       "WIFE: JESSICA again?!",
-      "GPS: Jessica says hi."
+      "GPS: Warning: Jessica's HUSBAND is behind you.",
+      "[headlights and a horn behind them]"
     ],
     "THE RESOLUTION (new)": [
       "WIFE: New year. No more SECRETS.",
@@ -490,5 +494,5 @@
       "Husband: She's just jealous."
     ]
   },
-  "scripts_note": "v2 (15 Dec 14:40): the polished versions shown to the user for the plan up to 1 Jan. Each still goes through yt-script (8 hooks scored, hook gate, lint) before rendering; small wording changes are fine, keep the twist."
+  "scripts_note": "v3 (15 Dec 14:45): user asked for 18+ dark comedy - darker twists (death, life insurance, poison hint, betrayal, bigamy) with innuendo only; no nudity, sex scenes or swearing, because YouTube age-restricts that (no under-18 or signed-out viewers, limited ads) and Instagram/Facebook limit it too. Every script still goes through yt-script before rendering."
 }
