@@ -200,7 +200,7 @@ def pop_scale(age):
 def captions(c, t, groups, y=1470, size=104):
     for i, g in enumerate(groups):
         nxt = groups[i + 1]['t0'] if i + 1 < len(groups) else 1e9
-        end = min(nxt, g['t1'] + 0.45)
+        end = min(nxt - 0.02, g['t1'] + 0.45)          # never two captions on screen at once
         if g['t0'] - 0.02 <= t < end:
             s = pop_scale(t - g['t0'] + 0.02)
             font = skia.Font(TF, size)

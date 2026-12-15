@@ -8,7 +8,8 @@ import sound_lib as S
 
 VDIR = 'ep2/voice/vox'
 LINES = json.load(open(f'{VDIR}/lines.json'))
-START = {'L1': 0.30, 'L2': 3.40, 'L3': 7.30, 'L4': 10.20, 'L5': 11.98, 'L6': 13.75, 'L7': 15.35}
+SHIFT = 0.25
+START = {k: round(v - SHIFT, 3) for k, v in {'L1': 0.31, 'L2': 3.40, 'L3': 7.30, 'L4': 10.20, 'L5': 11.98, 'L6': 13.75, 'L7': 15.35}.items()}
 END = {l: START[l] + LINES[l]['dur'] for l in START}
 
 
@@ -24,7 +25,7 @@ T_SIS1 = wt('L2', 'sister'); T_WHAT = START['L3'] + 0.07; T_OKAY = wt('L3', 'oka
 T_SIS2 = wt('L4', 'sister'); T_SOPHIE = START['L5'] + 0.07; T_SIS3 = START['L6'] + 0.07
 T_SWEET_END = wt('L7', 'sweetie', 'e'); T_HES = wt('L7', "he's"); T_FATHER = wt('L7', 'father')
 
-C_DAD1 = 3.30
+C_DAD1 = START['L2'] - 0.10
 C_KID1 = END['L2'] + 0.04
 C_DAD2 = START['L4'] - 0.10
 C_KID2 = START['L5'] - 0.08
@@ -62,7 +63,7 @@ def wp(pt, X, Y, Sc, F=1):
 
 # ------------------------------------------------------------------ camera
 K_C = 322; D_C = 768
-cam = Tr((548, 1100, 1430))
+cam = Tr((548, 1092, 1380))
 cam.to(0.0, (548, 1085, 1340), C_DAD1 - 0.05, 'io')
 cam.to(C_DAD1, (D_C, 1045, 900), 0.0)
 cam.to(C_DAD1 + 0.02, (D_C, 1030, 790), C_KID1 - C_DAD1 - 0.1, 'io')
@@ -377,10 +378,10 @@ def dark_and_flash(c, t):
     grade(c, t, dark, focus, red, flash)
 
 
-def hook(c, t, text, t0=0.10, t1=2.85):
+def hook(c, t, text, t0=0.0, t1=2.75, sub=None):
     if t < t0 or t > t1 + 0.35: return
     age = t - t0
-    s = 1.0 if age > 0.3 else ease(age / 0.3, 'back')
+    s = 1.0 + 0.18 * (1 - ease(min(1.0, age / 0.22), 'out'))
     dy = -260 * ease((t - t1) / 0.35, 'in') if t > t1 else 0.0
     size = 74; font = skia.Font(TF, size); tw = font.measureText(text)
     if tw > 880: size = 74 * 880 / tw; font = skia.Font(TF, size); tw = font.measureText(text)
@@ -391,6 +392,9 @@ def hook(c, t, text, t0=0.10, t1=2.85):
     c.drawRRect(r, fillp(C('#ff3b5c'))); c.drawRRect(r, strokep(7))
     blob = skia.TextBlob.MakeFromString(text, font)
     c.drawTextBlob(blob, -tw / 2, 0, strokep(10, INK, join='round')); c.drawTextBlob(blob, -tw / 2, 0, fillp(WHITE))
+    if sub:
+        f2 = skia.Font(TF, 52); w2 = f2.measureText(sub); b2 = skia.TextBlob.MakeFromString(sub, f2)
+        c.drawTextBlob(b2, -w2 / 2, 96, strokep(11, INK, join='round')); c.drawTextBlob(b2, -w2 / 2, 96, fillp(C('#ffd54a')))
     c.restore()
 
 
@@ -439,7 +443,7 @@ def draw_frame(c, t):
     c.restore()
     dark_and_flash(c, t)
     vignette(c, 0.22)
-    hook(c, t, "WHY I CAN'T DATE ANYONE")
+    hook(c, t, "WHY I CAN'T DATE ANYONE", sub='wait for mom...')
     captions(c, t, groups)
     if t > T_SUB: subscribe_pop(c, t, T_SUB, 1660)
 
@@ -480,7 +484,7 @@ def render_range(i0, i1, out):
 
 def sound(out_wav):
     voices = [(START[l], f'{VDIR}/{l}.wav') for l in START]
-    ev = [(0.08, 'whoosh', -17, 0.3), (0.32, 'pop', -16, 0),
+    ev = [(0.0, 'boom', -16, 0), (0.02, 'pop', -15, 0),
           (T_LOVE, 'heart_pop', -15, -0.3), (T_LOVE + 0.12, 'heart_pop', -17, 0.3), (T_LILY + 0.1, 'twinkle', -17, 0.2),
           (T_DAUGHTER - 0.05, 'swish', -12, 0.3), (END['L1'] + 0.05, 'gulp', -11, 0.3),
           (T_SIS1, 'vine_boom', -6, 0), (C_KID1, 'scratch', -9, 0), (T_WHAT, 'boing', -15, 0),
