@@ -15,3 +15,12 @@
    - Facebook: FACEBOOK_PUBLISH_PAGE_REEL page 1520846821119903, file_url, video_state SCHEDULED, scheduled_publish_time.
    - Instagram: the daily 05:28 Colombo routine publishes (IG API cannot schedule): container with video_url + cover_url, poll FINISHED, media_publish. Max 5 hashtags.
 8. Record everything in stickoops_log.json "episodes"; send the user the video + a short Tamil status.
+
+## Quality upgrade (Dec 15, user: "high quality, 4K, better scripts, separate voices and characters, better editing")
+- Template episode: ep03.py (+ chars3.py: Lawyer/Wife/Husband/PhotoKid with BigHands arms and suit sleeves; scene3.py: lawyer's office). Copy it to epNN.py and change the cast, set, timeline and shots.
+- Script: anthropic-skills:yt-script - 8 hooks scored with hookscore.py --mode short, beat sheet in epN/script.txt, scriptlint.py --voice stickoops/voice.md --series stickoops/series.md. Send the user the script in Tamil (scene by scene, what each line means) before animating.
+- Voices: design a new VoxCPM reference per new character (vox_ref.py), then 2 takes per line (vox_lines.py); pick by ASR (asr_check.py) and pitch (librosa pyin). Rate limits: each new gradio Client counts against the HF API limit (429 after ~12 quick clients) and one Client runs only one generation at a time - use at most 6 clients in parallel, spaced out.
+- Clean takes and caption timings: epN/proc_vox3.py (phrases must match the real pauses of each take).
+- Stills review (render_hq.py <module> still t1,t2,... dir 0.5) -> contact sheet -> fix framing, hands in frame, no overlapping heads.
+- Render: ./render4k.sh <module> <mix.wav> <out_4k.mp4> <out_1080.mp4> (native 2160x3840 for YouTube, 1080p CRF 14 copy for Instagram/Facebook). Run ONE render at a time (two at once ran out of memory).
+- Cover: epN/cover.py (strong reaction frame + 2-line title, 1080x1920).
