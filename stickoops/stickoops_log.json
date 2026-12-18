@@ -25,7 +25,8 @@
     "User Dec 15 14:39: '18 plus dark comedies' - make every episode an 18+ dark comedy (dark twists: death, insurance, betrayal, affairs), adult characters only, innuendo but nothing explicit (keeps it out of age-restriction).",
     "User Dec 15 15:53: 'no views on YouTube, Instagram stopped, Facebook no views - do it properly, boost the views and the algorithm, and check everything carefully before every upload from now on.'",
     "User Dec 15 16:54: people watch only ~15 s of the reels - make the next ones better (shorter, tighter).",
-    "User Dec 15 19:53: STOP - do nothing until the user says so. All 3 StickOops scheduled tasks disabled (daily episode, Instagram daily post, Ep2 9-hour snapshot). 19:55 'Yes stop': Ep3's scheduled Facebook reel deleted (nothing scheduled on the page); YouTube Ep3 (ZdrQa4apOFY) could not be unscheduled - YouTube quota exceeded until 13:30 Colombo, after its 05:30 publishAt - so the user was asked to set it Private in the app."
+    "User Dec 15 19:53: STOP - do nothing until the user says so. All 3 StickOops scheduled tasks disabled (daily episode, Instagram daily post, Ep2 9-hour snapshot). 19:55 'Yes stop': Ep3's scheduled Facebook reel deleted (nothing scheduled on the page); YouTube Ep3 (ZdrQa4apOFY) could not be unscheduled - YouTube quota exceeded until 13:30 Colombo, after its 05:30 publishAt - so the user was asked to set it Private in the app.",
+    "User Dec 18 12:10 (restart plan, replaces the 15 Dec stop): Sunday 20 Dec 11 PM Colombo - first send the report, then make all the week's videos that night; 21-27 Dec every day at 1:30 PM Colombo (08:00 UTC, right after YouTube's daily limit resets) on all three platforms at the same time; whatever is not finished that night gets finished the next night."
   ],
   "queue": [
     "THE HOTEL BILL",
@@ -285,7 +286,7 @@
       "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow @stickoops_0o0 for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
       "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
       "youtube": {
-        "status": "scheduled",
+        "status": "public since 2026-12-16 00:00Z (the scheduled publish went ahead; oEmbed check 18 Dec)",
         "video_id": "ZdrQa4apOFY",
         "url": "https://youtube.com/shorts/ZdrQa4apOFY",
         "publishAt": "2026-12-16T00:00:00Z",
@@ -539,5 +540,54 @@
       "Husband: She's just jealous."
     ]
   },
-  "scripts_note": "v3 (15 Dec 14:45): user asked for 18+ dark comedy - darker twists (death, life insurance, poison hint, betrayal, bigamy) with innuendo only; no nudity, sex scenes or swearing, because YouTube age-restricts that (no under-18 or signed-out viewers, limited ads) and Instagram/Facebook limit it too. Every script still goes through yt-script before rendering."
+  "scripts_note": "v3 (15 Dec 14:45): user asked for 18+ dark comedy - darker twists (death, life insurance, poison hint, betrayal, bigamy) with innuendo only; no nudity, sex scenes or swearing, because YouTube age-restricts that (no under-18 or signed-out viewers, limited ads) and Instagram/Facebook limit it too. Every script still goes through yt-script before rendering.",
+  "week_plan_dec21_27": {
+    "made": "18 Dec 12:15 from the user's restart plan",
+    "post_time": "13:30 Colombo = 08:00 UTC every day; Facebook pre-scheduled, Instagram and YouTube posted by the daily 13:31 task",
+    "days": [
+      {
+        "date": "2026-12-21",
+        "ep": 3,
+        "title": "The Divorce Lawyer",
+        "platforms": "Facebook + Instagram only (YouTube has had it since 16 Dec), so all three keep the same order",
+        "file": "ep03/stickoops_ep03.mp4"
+      },
+      {
+        "date": "2026-12-22",
+        "ep": 4,
+        "title": "THE HOTEL BILL",
+        "platforms": "all three"
+      },
+      {
+        "date": "2026-12-23",
+        "ep": 5,
+        "title": "THE OPEN MARRIAGE",
+        "platforms": "all three"
+      },
+      {
+        "date": "2026-12-24",
+        "ep": 6,
+        "title": "THE WRONG NAME (rework, keep non-explicit)",
+        "platforms": "all three"
+      },
+      {
+        "date": "2026-12-25",
+        "ep": 7,
+        "title": "THE NEIGHBOUR'S SECRET",
+        "platforms": "all three"
+      },
+      {
+        "date": "2026-12-26",
+        "ep": 8,
+        "title": "THE SECRET LOVER",
+        "platforms": "all three"
+      },
+      {
+        "date": "2026-12-27",
+        "ep": 9,
+        "title": "THE LIE DETECTOR (new)",
+        "platforms": "all three"
+      }
+    ]
+  }
 }
