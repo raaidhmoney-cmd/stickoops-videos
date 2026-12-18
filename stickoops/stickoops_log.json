@@ -588,6 +588,17 @@
         "title": "THE LIE DETECTOR (new)",
         "platforms": "all three"
       }
-    ]
+    ],
+    "scheduled_tasks": {
+      "2026-12-20 23:00 report + production": "trig_01UGqzx7JCKWZxPhcHGzvUMM",
+      "2026-12-21 13:31 post (Ep3 FB+IG)": "trig_01VNVHQdrX9bHF9wQTgqVNaY",
+      "2026-12-22 13:31 post": "trig_01TUi1NbfyiFq8GpTfE3eDmQ",
+      "2026-12-23 13:31 post": "trig_01TMZxWy5Q2EQMsYvp2SgWk8",
+      "2026-12-24 13:31 post": "trig_01S76ZJzQvvvkgTQmy2j9uHk",
+      "2026-12-25 13:31 post": "trig_01Epe4rL1rqd9MUKjSftorHw",
+      "2026-12-26 13:31 post": "trig_01TBEg4GJTJCLjHjqgj6fugD",
+      "2026-12-27 13:31 post": "trig_019pGVMxdk9acX2wdbr9Am58",
+      "note": "all bound to this session; if the user says stop, disable every one of these (update_trigger enabled false)"
+    }
   }
 }
