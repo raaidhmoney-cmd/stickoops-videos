@@ -601,6 +601,6 @@
       "2026-12-27 13:31 post": "trig_019pGVMxdk9acX2wdbr9Am58",
       "note": "all bound to this session; if the user says stop, disable every one of these (update_trigger enabled false)"
     },
-    "approval": "pending - ask on Sunday 20 Dec 23:00; posting tasks disabled until the user says yes"
+    "approval": "pending - the check-in task asks the user on Sunday night 12 (2026-12-21 00:00 Colombo, user 20 Dec 00:04); posting tasks disabled until the user says yes"
   }
 }
