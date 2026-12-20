@@ -1,613 +1,616 @@
 {
-  "rules": [
-    "StickOops only. NEVER touch IFVERSE: YouTube UCrkdj430EWdkbA30TrVff8Q (youtube_lemon-puya), FB page ifverse0o0 1488719327660200, Instagram ifverse_0o0 connections (instagram_hamlet-nou, _nam-bardie, _unsown-toga).",
-    "Accounts: YouTube youtube_frow-patmos (must be channel UCXHIuTQVuYRxW3shnrk-Syg (@stickoops-0o0-x) StickOops_0o0); Instagram instagram_mines-limner (stickoops_0o0); Facebook facebook_relock-hasty -> page 1520846821119903 (stickoops0o0) only.",
-    "One episode per day on all 3 platforms at 7 PM New York (00:00 UTC = 05:30 Colombo next day). Make the next episode the day before.",
-    "Style asked by the user (Dec 15): 18+ adult dark comedy - cheating, secret affairs, husband-wife secrets, double meaning, shocking family twists; hook in first 5 s, savage middle, unexpected punchline in last 3-5 s. Keep it PG-13 (never explicit, so YouTube does not age-restrict); adult characters only in adult jokes; the boy character never in sexual jokes.",
-    "Talk to the user in Tamil (colloquial-respectful). Never ask for passwords/tokens. Free tools only (Composio wallet is empty): voices from openbmb/VoxCPM-Demo, ASR check k2-fsa/automatic-speech-recognition.",
-    "Media hosting: git repo raaidhmoney-cmd/stickoops-videos (public) cloned at /home/claude/stickoops-videos; raw URLs https://raw.githubusercontent.com/raaidhmoney-cmd/stickoops-videos/main/<path>.",
-    "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt).",
-    "Daily performance review (user, Dec 15): check hook, retention curve and the exact second viewers skip on every post; write lessons here and apply them to the next episode; report numbers + changes to the user in Tamil.",
-    "Posting time (user, Dec 15): find the time that brings the most views. Start at 7 PM New York (00:00 UTC); after 3-4 posts compare 24 h views/retention per slot (try 12 PM and 9 PM New York too), use Instagram online_followers once there are followers, and move to the best slot.",
-    "User (Dec 15, 05:50): no new video on Dec 15; production restarts Dec 16 afternoon. Every video must open with a strong hook on frame 1 (talking immediately + bold hook text). Titles/text/thumbnails/covers must be done properly on all 3 platforms.",
-    "User Dec 15 11:23: \"post it now on all 3\" -> Ep2 went live immediately instead of 7 PM New York. Later episodes keep the 7 PM New York slot unless the user says otherwise.",
-    "User Dec 15 11:35: make and upload one video EVERY day on all 3 platforms until the user says stop (no end date), in high quality - native 4K render for YouTube (render4k.sh), 1080p high-bitrate copy for Instagram/Facebook (Instagram max 1920 px wide).",
-    "User Dec 15 11:36: scripts must be better (rewrite with the yt-script skill: hooks scored, two punches, final twist, loop), every character its own look and its own Hugging Face (VoxCPM) voice, better editing.",
-    "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big.",
-    "User Dec 15 12:25: check the hook like this for EVERY video on all 3 platforms - a pre-publish hook gate (frame 0 mid-action, first word by 0.3 s, <=4-word hook text, a visible change by 1.5 s, hook score >=60) and, the day after, each platform's 3-second hold (Facebook 3-second views / views, Instagram 100 - reels_skip_rate, YouTube viewed vs swiped away) plus the retention drop-off second; fix the next video and report in Tamil.",
-    "User Dec 15 13:10: don't ask - analyse the whole channel on all 3 platforms every day, upload everything (banners too), fix everything myself, keep going until the user says stop; report in Tamil.",
-    "User Dec 15 13:14 (replaces the 4-slot test): keep the posting time that brings views; if views do not come, move it 1 hour later (5 -> 6 -> 7 ...) until a time works, then stay. Compare each episode's views in its first ~9 hours (all 3 platforms) with the previous episode's.",
-    "User Dec 15 ~13:35: YouTube = the connected channel @stickoops-0o0-x (UCXHIuTQVuYRxW3shnrk-Syg, account youtube_frow-patmos). @stickoops-g9h is not used - never touch it.",
-    "User Dec 15 13:43: no 4K - upload the 1080p HQ file (CRF 14 from the 4K master) on all 3 platforms. (YouTube showed 'Upload failed: Can't process file'; the real cause was Composio's upload tool, but the rule stands.)",
-    "User Dec 15 13:47: do everything myself without asking - check every name on all 3 platforms, write the bio, upload, high quality, ONE video per day only. Analyse the views; if a video does not take off, change the time and the hook and fix the problems in the next upload. Tags and the whole channel are mine to run.",
-    "YouTube uploads: NEVER YOUTUBE_UPLOAD_VIDEO (broke 3 uploads on Dec 15). Use stickoops/yt_upload.py in the workbench (resumable upload through the account-pinned proxy, publishAt in the metadata) and wait_processed() must say processed.",
-    "User Dec 15 14:01: the user cannot change the YouTube name now (YouTube allows 2 name changes per 14 days) - I change it to StickOops_0o0 later myself: the daily run retries channels.update (title) quietly, tells the user once when it works, and once on 30 Dec if it never did.",
-    "User Dec 15 14:39: '18 plus dark comedies' - make every episode an 18+ dark comedy (dark twists: death, insurance, betrayal, affairs), adult characters only, innuendo but nothing explicit (keeps it out of age-restriction).",
-    "User Dec 15 15:53: 'no views on YouTube, Instagram stopped, Facebook no views - do it properly, boost the views and the algorithm, and check everything carefully before every upload from now on.'",
-    "User Dec 15 16:54: people watch only ~15 s of the reels - make the next ones better (shorter, tighter).",
-    "User Dec 15 19:53: STOP - do nothing until the user says so. All 3 StickOops scheduled tasks disabled (daily episode, Instagram daily post, Ep2 9-hour snapshot). 19:55 'Yes stop': Ep3's scheduled Facebook reel deleted (nothing scheduled on the page); YouTube Ep3 (ZdrQa4apOFY) could not be unscheduled - YouTube quota exceeded until 13:30 Colombo, after its 05:30 publishAt - so the user was asked to set it Private in the app.",
-    "User Dec 18 12:10 (restart plan, replaces the 15 Dec stop): Sunday 20 Dec 11 PM Colombo - first send the report, then make all the week's videos that night; 21-27 Dec every day at 1:30 PM Colombo (08:00 UTC, right after YouTube's daily limit resets) on all three platforms at the same time; whatever is not finished that night gets finished the next night.",
-    "User Dec 20 00:02: analyse the comments on all 3 platforms, plan replies to them and hooks (incl. 'reply to comment' ideas), see why people skip, and ask the user on Sunday 20 Dec at about 11-12 (night) - make the videos ONLY after the user gives permission. The Sunday 23:00 task (trig_01UGqzx7JCKWZxPhcHGzvUMM) now reports and asks; the 7 posting tasks are disabled until the user says yes (then re-enable them).",
-    "User Dec 20 00:06: no plain text replies to comments. For what a commenter asked, make a reel the way they asked (proper hook, interesting), post it, and reply under their comment with that reel. The user will give all instructions at the Sunday-night-12 check-in; until then the work stays stopped.",
-    "User Dec 20 01:36: at the Sunday-night check-in, analyse the FULL channel: trends, hooks, why and at which second people skip, hashtags, tags, thumbnails - check everything, then the user decides. Do nothing before that.",
-    "User Dec 20 14:30: views stopped at ~2,000 because the videos don't match the viewers' own lives - people watch properly only when it matches their own life. Find out why they skip / why it stopped at 2,000 and make the next videos relatable (everyday situations) - but only when the user says.",
-    "User Dec 20 19:10 shared a study of 3,098 AI animation Shorts: the idea and a repeatable format decide ~77% of views; posting time/day, 3 posts a day, breaks and forcing 35-60 s barely matter; views stall near ~1,000 or 20-50K; hits come in streaks - after a hit (3x the channel median) make ~5 similar; don't judge a format before 20-30 Shorts. Apply: keep the 'Mike & Linda - Married. Barely.' format for at least 20-30 episodes, keep 14-16 s, keep a fixed post time (no more time-shifting), track the median of the last 20 and flag 3x hits, follow every hit with 5 similar episodes, each episode a new joke (no template copies). The video also claims YouTube Partner Program changes on 1 Feb 2027 - not verified yet; check official YouTube sources before relying on it.",
-    "User Dec 20 19:12: until (the start of) January, Shorts only; after that, long videos are added alongside the Shorts.",
-    "User Dec 20 19:13: Shorts only until 1 January. Long videos must NOT be Shorts stretched out (people won't watch) - they need their own new idea made for long form. On 1 Jan we analyse the whole channel together, then decide on long videos.",
-    "User Dec 20 20:35 shared a review of 100+ small channels. Apply per video: ~20 min audience research (what our viewers fight about / search), ~15 min title + cover ideas (speak to the viewer's problem or desire, not the plot), ~20 min improving the content, ~5 min reading the last video's analytics and fixing the drop-off point. Never buy views/subs, never use movie clips, no off-niche content for watch hours; be patient - growth is long-term."
+ "rules": [
+  "StickOops only. NEVER touch IFVERSE: YouTube UCrkdj430EWdkbA30TrVff8Q (youtube_lemon-puya), FB page ifverse0o0 1488719327660200, Instagram ifverse_0o0 connections (instagram_hamlet-nou, _nam-bardie, _unsown-toga).",
+  "Accounts: YouTube youtube_frow-patmos (must be channel UCXHIuTQVuYRxW3shnrk-Syg (@stickoops-0o0-x) StickOops_0o0); Instagram instagram_mines-limner (stickoops_0o0); Facebook facebook_relock-hasty -> page 1520846821119903 (stickoops0o0) only.",
+  "One episode per day on all 3 platforms at 7 PM New York (00:00 UTC = 05:30 Colombo next day). Make the next episode the day before.",
+  "Style asked by the user (Dec 15): 18+ adult dark comedy - cheating, secret affairs, husband-wife secrets, double meaning, shocking family twists; hook in first 5 s, savage middle, unexpected punchline in last 3-5 s. Keep it PG-13 (never explicit, so YouTube does not age-restrict); adult characters only in adult jokes; the boy character never in sexual jokes.",
+  "Talk to the user in Tamil (colloquial-respectful). Never ask for passwords/tokens. Free tools only (Composio wallet is empty): voices from openbmb/VoxCPM-Demo, ASR check k2-fsa/automatic-speech-recognition.",
+  "Media hosting: git repo raaidhmoney-cmd/stickoops-videos (public) cloned at /home/claude/stickoops-videos; raw URLs https://raw.githubusercontent.com/raaidhmoney-cmd/stickoops-videos/main/<path>.",
+  "Goal set by the user: 1000 subscribers + 1M views by Jan 1 (not guaranteed; track daily and adapt).",
+  "Daily performance review (user, Dec 15): check hook, retention curve and the exact second viewers skip on every post; write lessons here and apply them to the next episode; report numbers + changes to the user in Tamil.",
+  "Posting time (user, Dec 15): find the time that brings the most views. Start at 7 PM New York (00:00 UTC); after 3-4 posts compare 24 h views/retention per slot (try 12 PM and 9 PM New York too), use Instagram online_followers once there are followers, and move to the best slot.",
+  "User (Dec 15, 05:50): no new video on Dec 15; production restarts Dec 16 afternoon. Every video must open with a strong hook on frame 1 (talking immediately + bold hook text). Titles/text/thumbnails/covers must be done properly on all 3 platforms.",
+  "User Dec 15 11:23: \"post it now on all 3\" -> Ep2 went live immediately instead of 7 PM New York. Later episodes keep the 7 PM New York slot unless the user says otherwise.",
+  "User Dec 15 11:35: make and upload one video EVERY day on all 3 platforms until the user says stop (no end date), in high quality - native 4K render for YouTube (render4k.sh), 1080p high-bitrate copy for Instagram/Facebook (Instagram max 1920 px wide).",
+  "User Dec 15 11:36: scripts must be better (rewrite with the yt-script skill: hooks scored, two punches, final twist, loop), every character its own look and its own Hugging Face (VoxCPM) voice, better editing.",
+  "User Dec 15 11:44: check why people skip, why it is not suggested, why the algorithm does not push it - review numbers daily and fix. Instagram first serves a 720p baseline encode (checked Ep2 media_url: C3.720.dash_baseline), so keep lines thick and text big.",
+  "User Dec 15 12:25: check the hook like this for EVERY video on all 3 platforms - a pre-publish hook gate (frame 0 mid-action, first word by 0.3 s, <=4-word hook text, a visible change by 1.5 s, hook score >=60) and, the day after, each platform's 3-second hold (Facebook 3-second views / views, Instagram 100 - reels_skip_rate, YouTube viewed vs swiped away) plus the retention drop-off second; fix the next video and report in Tamil.",
+  "User Dec 15 13:10: don't ask - analyse the whole channel on all 3 platforms every day, upload everything (banners too), fix everything myself, keep going until the user says stop; report in Tamil.",
+  "User Dec 15 13:14 (replaces the 4-slot test): keep the posting time that brings views; if views do not come, move it 1 hour later (5 -> 6 -> 7 ...) until a time works, then stay. Compare each episode's views in its first ~9 hours (all 3 platforms) with the previous episode's.",
+  "User Dec 15 ~13:35: YouTube = the connected channel @stickoops-0o0-x (UCXHIuTQVuYRxW3shnrk-Syg, account youtube_frow-patmos). @stickoops-g9h is not used - never touch it.",
+  "User Dec 15 13:43: no 4K - upload the 1080p HQ file (CRF 14 from the 4K master) on all 3 platforms. (YouTube showed 'Upload failed: Can't process file'; the real cause was Composio's upload tool, but the rule stands.)",
+  "User Dec 15 13:47: do everything myself without asking - check every name on all 3 platforms, write the bio, upload, high quality, ONE video per day only. Analyse the views; if a video does not take off, change the time and the hook and fix the problems in the next upload. Tags and the whole channel are mine to run.",
+  "YouTube uploads: NEVER YOUTUBE_UPLOAD_VIDEO (broke 3 uploads on Dec 15). Use stickoops/yt_upload.py in the workbench (resumable upload through the account-pinned proxy, publishAt in the metadata) and wait_processed() must say processed.",
+  "User Dec 15 14:01: the user cannot change the YouTube name now (YouTube allows 2 name changes per 14 days) - I change it to StickOops_0o0 later myself: the daily run retries channels.update (title) quietly, tells the user once when it works, and once on 30 Dec if it never did.",
+  "User Dec 15 14:39: '18 plus dark comedies' - make every episode an 18+ dark comedy (dark twists: death, insurance, betrayal, affairs), adult characters only, innuendo but nothing explicit (keeps it out of age-restriction).",
+  "User Dec 15 15:53: 'no views on YouTube, Instagram stopped, Facebook no views - do it properly, boost the views and the algorithm, and check everything carefully before every upload from now on.'",
+  "User Dec 15 16:54: people watch only ~15 s of the reels - make the next ones better (shorter, tighter).",
+  "User Dec 15 19:53: STOP - do nothing until the user says so. All 3 StickOops scheduled tasks disabled (daily episode, Instagram daily post, Ep2 9-hour snapshot). 19:55 'Yes stop': Ep3's scheduled Facebook reel deleted (nothing scheduled on the page); YouTube Ep3 (ZdrQa4apOFY) could not be unscheduled - YouTube quota exceeded until 13:30 Colombo, after its 05:30 publishAt - so the user was asked to set it Private in the app.",
+  "User Dec 18 12:10 (restart plan, replaces the 15 Dec stop): Sunday 20 Dec 11 PM Colombo - first send the report, then make all the week's videos that night; 21-27 Dec every day at 1:30 PM Colombo (08:00 UTC, right after YouTube's daily limit resets) on all three platforms at the same time; whatever is not finished that night gets finished the next night.",
+  "User Dec 20 00:02: analyse the comments on all 3 platforms, plan replies to them and hooks (incl. 'reply to comment' ideas), see why people skip, and ask the user on Sunday 20 Dec at about 11-12 (night) - make the videos ONLY after the user gives permission. The Sunday 23:00 task (trig_01UGqzx7JCKWZxPhcHGzvUMM) now reports and asks; the 7 posting tasks are disabled until the user says yes (then re-enable them).",
+  "User Dec 20 00:06: no plain text replies to comments. For what a commenter asked, make a reel the way they asked (proper hook, interesting), post it, and reply under their comment with that reel. The user will give all instructions at the Sunday-night-12 check-in; until then the work stays stopped.",
+  "User Dec 20 01:36: at the Sunday-night check-in, analyse the FULL channel: trends, hooks, why and at which second people skip, hashtags, tags, thumbnails - check everything, then the user decides. Do nothing before that.",
+  "User Dec 20 14:30: views stopped at ~2,000 because the videos don't match the viewers' own lives - people watch properly only when it matches their own life. Find out why they skip / why it stopped at 2,000 and make the next videos relatable (everyday situations) - but only when the user says.",
+  "User Dec 20 19:10 shared a study of 3,098 AI animation Shorts: the idea and a repeatable format decide ~77% of views; posting time/day, 3 posts a day, breaks and forcing 35-60 s barely matter; views stall near ~1,000 or 20-50K; hits come in streaks - after a hit (3x the channel median) make ~5 similar; don't judge a format before 20-30 Shorts. Apply: keep the 'Mike & Linda - Married. Barely.' format for at least 20-30 episodes, keep 14-16 s, keep a fixed post time (no more time-shifting), track the median of the last 20 and flag 3x hits, follow every hit with 5 similar episodes, each episode a new joke (no template copies). The video also claims YouTube Partner Program changes on 1 Feb 2027 - not verified yet; check official YouTube sources before relying on it.",
+  "User Dec 20 19:12: until (the start of) January, Shorts only; after that, long videos are added alongside the Shorts.",
+  "User Dec 20 19:13: Shorts only until 1 January. Long videos must NOT be Shorts stretched out (people won't watch) - they need their own new idea made for long form. On 1 Jan we analyse the whole channel together, then decide on long videos.",
+  "User Dec 20 20:35 shared a review of 100+ small channels. Apply per video: ~20 min audience research (what our viewers fight about / search), ~15 min title + cover ideas (speak to the viewer's problem or desire, not the plot), ~20 min improving the content, ~5 min reading the last video's analytics and fixing the drop-off point. Never buy views/subs, never use movie clips, no off-niche content for watch hours; be patient - growth is long-term."
+ ],
+ "queue": [
+  "THE HOTEL BILL",
+  "THE OPEN MARRIAGE",
+  "THE WRONG NAME (rework, keep non-explicit)",
+  "THE NEIGHBOUR'S SECRET",
+  "THE SECRET LOVER",
+  "THE LIE DETECTOR (new)",
+  "THE BACHELOR PARTY (rework)",
+  "THE PREGNANCY TEST (rework punchline)",
+  "THE CHRISTMAS GIFT (new)",
+  "THE DNA TEST (new)",
+  "THE MARRIAGE COUNSELOR (new)",
+  "THE FINAL SECRET",
+  "THE WILL (new)",
+  "THE WEDDING NIGHT (rework)",
+  "THE GPS (new)",
+  "THE RESOLUTION (new)"
+ ],
+ "scripts": {
+  "THE DIVORCE LAWYER": [
+   "Lawyer: Why do you want a divorce?",
+   "Wife: My husband cheats.",
+   "Lawyer: Do you have proof?",
+   "Wife: Yes. Three children.",
+   "Lawyer: How does that prove cheating?",
+   "Wife: We don't have any children together."
   ],
-  "queue": [
-    "THE HOTEL BILL",
-    "THE OPEN MARRIAGE",
-    "THE WRONG NAME (rework, keep non-explicit)",
-    "THE NEIGHBOUR'S SECRET",
-    "THE SECRET LOVER",
-    "THE LIE DETECTOR (new)",
-    "THE BACHELOR PARTY (rework)",
-    "THE PREGNANCY TEST (rework punchline)",
-    "THE CHRISTMAS GIFT (new)",
-    "THE DNA TEST (new)",
-    "THE MARRIAGE COUNSELOR (new)",
-    "THE FINAL SECRET",
-    "THE WILL (new)",
-    "THE WEDDING NIGHT (rework)",
-    "THE GPS (new)",
-    "THE RESOLUTION (new)"
+  "THE HOTEL BILL": [
+   "WIFE: Why is there a HOTEL bill?",
+   "HUSBAND: Business meeting. It ran late.",
+   "WIFE: Then why TWO breakfasts?",
+   "HUSBAND: My boss was hungry.",
+   "WIFE: Your boss is a woman named Jessica?",
+   "HUSBAND: She's... VERY hungry.",
+   "WIFE: Cute. I just DOUBLED your life insurance.",
+   "[she slides him a coffee, smiling]"
   ],
-  "scripts": {
-    "THE DIVORCE LAWYER": [
-      "Lawyer: Why do you want a divorce?",
-      "Wife: My husband cheats.",
-      "Lawyer: Do you have proof?",
-      "Wife: Yes. Three children.",
-      "Lawyer: How does that prove cheating?",
-      "Wife: We don't have any children together."
-    ],
-    "THE HOTEL BILL": [
-      "WIFE: Why is there a HOTEL bill?",
-      "HUSBAND: Business meeting. It ran late.",
-      "WIFE: Then why TWO breakfasts?",
-      "HUSBAND: My boss was hungry.",
-      "WIFE: Your boss is a woman named Jessica?",
-      "HUSBAND: She's... VERY hungry.",
-      "WIFE: Cute. I just DOUBLED your life insurance.",
-      "[she slides him a coffee, smiling]"
-    ],
-    "THE OPEN MARRIAGE": [
-      "WIFE: Honey... let's try an OPEN marriage.",
-      "HUSBAND: We can BOTH date other people?",
-      "WIFE: Yes!",
-      "HUSBAND: Amazing!",
-      "WIFE: Wait. Why are you already dressed?",
-      "HUSBAND: I've waited THREE years for this!",
-      "[car horn outside]",
-      "WIFE: Perfect. Mine's your BOSS."
-    ],
-    "THE SECRET LOVER": [
-      "HUSBAND: Who were you WHISPERING to?",
-      "WIFE: Nobody. A movie.",
-      "HUSBAND: I heard 'I want you tonight.'",
-      "WIFE: It's a romantic movie.",
-      "HUSBAND: Then why did it text 'I'm outside'?",
-      "WIFE: It's a very... interactive movie.",
-      "[he opens the door: it's his DAD]",
-      "DAD: ...Wrong house."
-    ],
-    "THE FINAL SECRET": [
-      "SON (adult, home from college): Dad, why do you sleep in the GUEST room?",
-      "DAD: Your mother snores.",
-      "SON: Then why does Uncle sleep in YOUR room?",
-      "DAD: He's... helping your mother.",
-      "SON: With what?",
-      "DAD: Marriage problems.",
-      "SON: Then why did he tell me to call him DAD?",
-      "DAD: Son... we ALL have marriage problems."
-    ],
-    "THE NEIGHBOUR'S SECRET": [
-      "HUSBAND: Why does the neighbour keep SMILING at me?",
-      "WIFE: He's just friendly.",
-      "HUSBAND: He said we're 'practically family.'",
-      "WIFE: That's sweet.",
-      "HUSBAND: He hopes the baby looks like HIM.",
-      "WIFE: ...He's very optimistic.",
-      "HUSBAND: Me too. I'm seeing HIS wife."
-    ],
-    "THE PREGNANCY TEST (rework punchline)": [
-      "WIFE: Honey... I'm PREGNANT!",
-      "HUSBAND: Impossible!",
-      "HUSBAND: We haven't been together in SIX months!",
-      "WIFE: I know. That's why I'm telling you first.",
-      "HUSBAND: First?!",
-      "WIFE: Before I tell your BROTHER."
-    ],
-    "THE WRONG NAME (rework, keep non-explicit)": [
-      "PRIEST: Repeat after me: 'I take you, Emma.'",
-      "GROOM: I take you... Sarah.",
-      "BRIDE: That's my SISTER!",
-      "GROOM: Sorry! I take you, Linda.",
-      "BRIDE: That's my MOTHER!",
-      "[sister and mother both wave]",
-      "BRIDE: Father... can I change MY answer?",
-      "[the best man winks]"
-    ],
-    "THE BACHELOR PARTY (rework)": [
-      "FRIEND: How was the bachelor party?",
-      "GROOM: Amazing!",
-      "FRIEND: Any regrets?",
-      "GROOM: Just one. My WIFE was there.",
-      "FRIEND: You're not married yet!",
-      "GROOM: ...Not to THIS one."
-    ],
-    "THE WEDDING NIGHT (rework)": [
-      "WIFE: Our wedding night! I'm your first, right?",
-      "HUSBAND: Absolutely.",
-      "WIFE: Then why did your ex text 'Good luck'?",
-      "HUSBAND: She's just jealous.",
-      "[phone buzzes again]",
-      "WIFE: Your OTHER ex says 'Same.'",
-      "[buzz buzz buzz]",
-      "HUSBAND: ...It's a group chat."
-    ],
-    "THE LIE DETECTOR (new)": [
-      "WIFE: Lie detector. Did you CHEAT?",
-      "HUSBAND: Never. [TRUTH - ding]",
-      "WIFE: ...Fine. You're clean.",
-      "HUSBAND: My turn. Did you poison my coffee?",
-      "WIFE: ...No.",
-      "[the machine EXPLODES; he stares at his coffee]"
-    ],
-    "THE CHRISTMAS GIFT (new)": [
-      "WIFE: Merry Christmas! Your gift's in the GARAGE.",
-      "HUSBAND: A new CAR?!",
-      "WIFE: Even better.",
-      "[garage opens: the Divorce Lawyer with a big red bow]",
-      "LAWYER: Ho ho ho. I'm her lawyer.",
-      "HUSBAND: Can I return it?",
-      "LAWYER: No. But she's keeping the HOUSE."
-    ],
-    "THE DNA TEST (new)": [
-      "GRANDMA: Merry Christmas! DNA tests for EVERYONE!",
-      "DAD: Results are in... we're all family!",
-      "SON (adult): Except Grandma. Zero percent.",
-      "DAD: MOM?!",
-      "GRANDMA: I came for dinner in 1987.",
-      "GRANDMA: Your REAL mom is in the garden."
-    ],
-    "THE MARRIAGE COUNSELOR (new)": [
-      "COUNSELOR: Any secrets you want to share?",
-      "HUSBAND: I'm seeing someone.",
-      "WIFE: So am I!",
-      "COUNSELOR: That's progress! Who?",
-      "[both point at the counselor]",
-      "COUNSELOR: ...Same time next week?"
-    ],
-    "THE WILL (new)": [
-      "LAWYER: 'To my wife... my APOLOGIES.'",
-      "WIFE: Apologies?!",
-      "LAWYER: 'To my son... my debts.'",
-      "LAWYER: 'To my best friend Steve... my wife.'",
-      "STEVE: Finally. It's OFFICIAL.",
-      "[the coffin lid opens]",
-      "HUSBAND: I KNEW it."
-    ],
-    "THE GPS (new)": [
-      "WIFE: Car, take us HOME.",
-      "GPS: Going home... to Jessica's.",
-      "HUSBAND: Glitch! It's broken!",
-      "GPS: Welcome back, babe. Usual spot?",
-      "WIFE: JESSICA again?!",
-      "GPS: Warning: Jessica's HUSBAND is behind you.",
-      "[headlights and a horn behind them]"
-    ],
-    "THE RESOLUTION (new)": [
-      "WIFE: New year. No more SECRETS.",
-      "HUSBAND: Deal. I lost the house. Poker.",
-      "WIFE: It's fine. I sold your car.",
-      "HUSBAND: WHY?!",
-      "WIFE: To buy the house back.",
-      "HUSBAND: From who?",
-      "WIFE: My boyfriend won it.",
-      "[3... 2... 1... HAPPY NEW YEAR!]"
-    ]
-  },
-  "episodes": [
-    {
-      "ep": 2,
-      "title": "Why I Can't Date Anyone",
-      "file": "ep02/stickoops_ep02.mp4",
-      "cover": "ep02/cover.jpg",
-      "publish_utc": "2026-12-15T05:57:38Z",
-      "youtube": {
-        "status": "published",
-        "video_id": "lApbbHUudGY",
-        "url": "https://youtube.com/shorts/lApbbHUudGY",
-        "published_utc": "2026-12-15T08:27Z",
-        "file": "ep02/stickoops_ep02_hq1080.mp4",
-        "note": "first 3 tries via YOUTUBE_UPLOAD_VIDEO failed (Can't process file); resumable upload worked, processed in 29 s"
-      },
-      "facebook": "PUBLISHED 2026-12-15T05:57:38Z (user asked at 11:23 Colombo to post now; the scheduled post was published early): https://www.facebook.com/reel/2227832994437937/ (video_id 2227832994437937, post 1520846821119903_122096794827587779). No scheduled FB posts remain.",
-      "instagram": "PUBLISHED 2026-12-15T05:57:55Z: https://www.instagram.com/reel/Dg9VHhqhwEm/ (media 18134065285833706, stickoops_0o0)",
-      "notes": "Re-cut 05:50 Dec 15: talks from frame 1 (no dead air), hook banner + \"wait for mom...\" from frame 0, no caption overlap. 24.9 s, -14 LUFS. Posted off-slot (00:57 New York) because the user wanted it live at once: exclude Ep2 from posting-time comparisons.",
-      "file_4k": "ep02/stickoops_ep02_4k.mp4",
-      "file_yt": "ep02/stickoops_ep02_hq1080.mp4",
-      "views_4h": {
-        "at": "2026-12-15T10:25Z (~4.5 h after FB/IG, ~2 h after YouTube)",
-        "instagram": {
-          "views": 1978,
-          "reach": 1408,
-          "skip_rate": 28,
-          "avg_watch_s": 15.2,
-          "likes": 28,
-          "shares": 7,
-          "saves": 2,
-          "comments": 0
-        },
-        "facebook": {
-          "plays": 225,
-          "first_plays": 163,
-          "replays": 62,
-          "avg_watch_s": 15.6,
-          "new_followers": 1
-        },
-        "youtube": {
-          "views": 1,
-          "likes": 1
-        },
-        "followers": {
-          "instagram": 2,
-          "facebook": 2,
-          "youtube": 0
-        }
-      },
-      "fb_retention_4h": {
-        "3s": 1.0,
-        "6s": 0.84,
-        "10s": 0.76,
-        "13-16s": 0.73,
-        "24s": 0.67,
-        "note": "biggest drop 4-6 s at the dad's slow line"
-      }
+  "THE OPEN MARRIAGE": [
+   "WIFE: Honey... let's try an OPEN marriage.",
+   "HUSBAND: We can BOTH date other people?",
+   "WIFE: Yes!",
+   "HUSBAND: Amazing!",
+   "WIFE: Wait. Why are you already dressed?",
+   "HUSBAND: I've waited THREE years for this!",
+   "[car horn outside]",
+   "WIFE: Perfect. Mine's your BOSS."
+  ],
+  "THE SECRET LOVER": [
+   "HUSBAND: Who were you WHISPERING to?",
+   "WIFE: Nobody. A movie.",
+   "HUSBAND: I heard 'I want you tonight.'",
+   "WIFE: It's a romantic movie.",
+   "HUSBAND: Then why did it text 'I'm outside'?",
+   "WIFE: It's a very... interactive movie.",
+   "[he opens the door: it's his DAD]",
+   "DAD: ...Wrong house."
+  ],
+  "THE FINAL SECRET": [
+   "SON (adult, home from college): Dad, why do you sleep in the GUEST room?",
+   "DAD: Your mother snores.",
+   "SON: Then why does Uncle sleep in YOUR room?",
+   "DAD: He's... helping your mother.",
+   "SON: With what?",
+   "DAD: Marriage problems.",
+   "SON: Then why did he tell me to call him DAD?",
+   "DAD: Son... we ALL have marriage problems."
+  ],
+  "THE NEIGHBOUR'S SECRET": [
+   "HUSBAND: Why does the neighbour keep SMILING at me?",
+   "WIFE: He's just friendly.",
+   "HUSBAND: He said we're 'practically family.'",
+   "WIFE: That's sweet.",
+   "HUSBAND: He hopes the baby looks like HIM.",
+   "WIFE: ...He's very optimistic.",
+   "HUSBAND: Me too. I'm seeing HIS wife."
+  ],
+  "THE PREGNANCY TEST (rework punchline)": [
+   "WIFE: Honey... I'm PREGNANT!",
+   "HUSBAND: Impossible!",
+   "HUSBAND: We haven't been together in SIX months!",
+   "WIFE: I know. That's why I'm telling you first.",
+   "HUSBAND: First?!",
+   "WIFE: Before I tell your BROTHER."
+  ],
+  "THE WRONG NAME (rework, keep non-explicit)": [
+   "PRIEST: Repeat after me: 'I take you, Emma.'",
+   "GROOM: I take you... Sarah.",
+   "BRIDE: That's my SISTER!",
+   "GROOM: Sorry! I take you, Linda.",
+   "BRIDE: That's my MOTHER!",
+   "[sister and mother both wave]",
+   "BRIDE: Father... can I change MY answer?",
+   "[the best man winks]"
+  ],
+  "THE BACHELOR PARTY (rework)": [
+   "FRIEND: How was the bachelor party?",
+   "GROOM: Amazing!",
+   "FRIEND: Any regrets?",
+   "GROOM: Just one. My WIFE was there.",
+   "FRIEND: You're not married yet!",
+   "GROOM: ...Not to THIS one."
+  ],
+  "THE WEDDING NIGHT (rework)": [
+   "WIFE: Our wedding night! I'm your first, right?",
+   "HUSBAND: Absolutely.",
+   "WIFE: Then why did your ex text 'Good luck'?",
+   "HUSBAND: She's just jealous.",
+   "[phone buzzes again]",
+   "WIFE: Your OTHER ex says 'Same.'",
+   "[buzz buzz buzz]",
+   "HUSBAND: ...It's a group chat."
+  ],
+  "THE LIE DETECTOR (new)": [
+   "WIFE: Lie detector. Did you CHEAT?",
+   "HUSBAND: Never. [TRUTH - ding]",
+   "WIFE: ...Fine. You're clean.",
+   "HUSBAND: My turn. Did you poison my coffee?",
+   "WIFE: ...No.",
+   "[the machine EXPLODES; he stares at his coffee]"
+  ],
+  "THE CHRISTMAS GIFT (new)": [
+   "WIFE: Merry Christmas! Your gift's in the GARAGE.",
+   "HUSBAND: A new CAR?!",
+   "WIFE: Even better.",
+   "[garage opens: the Divorce Lawyer with a big red bow]",
+   "LAWYER: Ho ho ho. I'm her lawyer.",
+   "HUSBAND: Can I return it?",
+   "LAWYER: No. But she's keeping the HOUSE."
+  ],
+  "THE DNA TEST (new)": [
+   "GRANDMA: Merry Christmas! DNA tests for EVERYONE!",
+   "DAD: Results are in... we're all family!",
+   "SON (adult): Except Grandma. Zero percent.",
+   "DAD: MOM?!",
+   "GRANDMA: I came for dinner in 1987.",
+   "GRANDMA: Your REAL mom is in the garden."
+  ],
+  "THE MARRIAGE COUNSELOR (new)": [
+   "COUNSELOR: Any secrets you want to share?",
+   "HUSBAND: I'm seeing someone.",
+   "WIFE: So am I!",
+   "COUNSELOR: That's progress! Who?",
+   "[both point at the counselor]",
+   "COUNSELOR: ...Same time next week?"
+  ],
+  "THE WILL (new)": [
+   "LAWYER: 'To my wife... my APOLOGIES.'",
+   "WIFE: Apologies?!",
+   "LAWYER: 'To my son... my debts.'",
+   "LAWYER: 'To my best friend Steve... my wife.'",
+   "STEVE: Finally. It's OFFICIAL.",
+   "[the coffin lid opens]",
+   "HUSBAND: I KNEW it."
+  ],
+  "THE GPS (new)": [
+   "WIFE: Car, take us HOME.",
+   "GPS: Going home... to Jessica's.",
+   "HUSBAND: Glitch! It's broken!",
+   "GPS: Welcome back, babe. Usual spot?",
+   "WIFE: JESSICA again?!",
+   "GPS: Warning: Jessica's HUSBAND is behind you.",
+   "[headlights and a horn behind them]"
+  ],
+  "THE RESOLUTION (new)": [
+   "WIFE: New year. No more SECRETS.",
+   "HUSBAND: Deal. I lost the house. Poker.",
+   "WIFE: It's fine. I sold your car.",
+   "HUSBAND: WHY?!",
+   "WIFE: To buy the house back.",
+   "HUSBAND: From who?",
+   "WIFE: My boyfriend won it.",
+   "[3... 2... 1... HAPPY NEW YEAR!]"
+  ]
+ },
+ "episodes": [
+  {
+   "ep": 2,
+   "title": "Why I Can't Date Anyone",
+   "file": "ep02/stickoops_ep02.mp4",
+   "cover": "ep02/cover.jpg",
+   "publish_utc": "2026-12-15T05:57:38Z",
+   "youtube": {
+    "status": "published",
+    "video_id": "lApbbHUudGY",
+    "url": "https://youtube.com/shorts/lApbbHUudGY",
+    "published_utc": "2026-12-15T08:27Z",
+    "file": "ep02/stickoops_ep02_hq1080.mp4",
+    "note": "first 3 tries via YOUTUBE_UPLOAD_VIDEO failed (Can't process file); resumable upload worked, processed in 29 s"
+   },
+   "facebook": "PUBLISHED 2026-12-15T05:57:38Z (user asked at 11:23 Colombo to post now; the scheduled post was published early): https://www.facebook.com/reel/2227832994437937/ (video_id 2227832994437937, post 1520846821119903_122096794827587779). No scheduled FB posts remain.",
+   "instagram": "PUBLISHED 2026-12-15T05:57:55Z: https://www.instagram.com/reel/Dg9VHhqhwEm/ (media 18134065285833706, stickoops_0o0)",
+   "notes": "Re-cut 05:50 Dec 15: talks from frame 1 (no dead air), hook banner + \"wait for mom...\" from frame 0, no caption overlap. 24.9 s, -14 LUFS. Posted off-slot (00:57 New York) because the user wanted it live at once: exclude Ep2 from posting-time comparisons.",
+   "file_4k": "ep02/stickoops_ep02_4k.mp4",
+   "file_yt": "ep02/stickoops_ep02_hq1080.mp4",
+   "views_4h": {
+    "at": "2026-12-15T10:25Z (~4.5 h after FB/IG, ~2 h after YouTube)",
+    "instagram": {
+     "views": 1978,
+     "reach": 1408,
+     "skip_rate": 28,
+     "avg_watch_s": 15.2,
+     "likes": 28,
+     "shares": 7,
+     "saves": 2,
+     "comments": 0
     },
-    {
-      "ep": 3,
-      "title": "The Divorce Lawyer",
-      "file": "ep03/stickoops_ep03.mp4",
-      "file_ig": "ep03/stickoops_ep03.mp4",
-      "file_4k": "ep03/stickoops_ep03_4k.mp4",
-      "cover": "ep03/cover.jpg",
-      "publish_utc": "2026-12-16T00:00:00Z",
-      "yt_title": "She Caught Her Husband Cheating… The Proof? 3 Kids 💀 #shorts",
-      "yt_description": "Her divorce lawyer did NOT see this coming 💀\nWait for the lawyer's face...\n\nNew dark comedy short every day. Follow so you don't miss the next twist!\n\n#darkcomedy #animation #funny",
-      "yt_tags": [
-        "dark comedy",
-        "cheating husband",
-        "divorce lawyer",
-        "animated short",
-        "plot twist",
-        "funny cartoon",
-        "stick figure animation",
-        "comedy shorts",
-        "family secret",
-        "animation"
-      ],
-      "fb_title": "She caught her husband cheating... the proof? 3 kids",
-      "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow @stickoops_0o0 for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
-      "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
-      "youtube": {
-        "status": "public since 2026-12-16 00:00Z (the scheduled publish went ahead; oEmbed check 18 Dec)",
-        "video_id": "ZdrQa4apOFY",
-        "url": "https://youtube.com/shorts/ZdrQa4apOFY",
-        "publishAt": "2026-12-16T00:00:00Z",
-        "file": "ep03/stickoops_ep03.mp4",
-        "processed": true,
-        "note": "user asked to stop; API quota exceeded so it could not be unscheduled - user to set Private in the app"
-      },
-      "facebook": "cancelled 15 Dec 19:56 (scheduled post deleted at the user's request; re-upload ep03/stickoops_ep03.mp4 when they say go)",
-      "instagram": "not posted (stopped by the user 15 Dec 19:53)",
-      "notes": "Made Dec 15 (user asked to fill the 16th). Script rewritten with yt-script (hook 63/100, lint 0 FIX); 3 VoxCPM voices (wife ~250 Hz, lawyer ~140 Hz, husband ~230 Hz); native 4K render; 18.7 s.",
-      "file_yt": "ep03/stickoops_ep03.mp4"
+    "facebook": {
+     "plays": 225,
+     "first_plays": 163,
+     "replays": 62,
+     "avg_watch_s": 15.6,
+     "new_followers": 1
+    },
+    "youtube": {
+     "views": 1,
+     "likes": 1
+    },
+    "followers": {
+     "instagram": 2,
+     "facebook": 2,
+     "youtube": 0
     }
-  ],
-  "lessons": [
-    "Ep2 (15 Dec, 20 min after posting): IG 3 views, reach 0, 1 like; FB reel 0 plays; IG account 1 follower, FB page 0 followers. Posted at 1 AM New York. Too early to judge retention.",
-    "Dec 15 12:24, the user's Facebook screenshot of a 58 s reel (5 h old, not StickOops): 265 views but only 128 three-second views (half swiped in the first 3 s); retention 100% -> ~63% by 0:10 -> ~49% by 0:20, then ~40-33% held to the end; views jumped ~50 -> ~250 at 2 h (Facebook test batch) then flat (3 engagements, 0 follows, no shares). Lessons: the first 3 s decide everything; no slow set-up after the hook; keep Shorts ~15-25 s; give people a reason to share/comment so the next test batch comes.",
-    "Dec 15: Composio YOUTUBE_UPLOAD_VIDEO broke 3 uploads (2 x 4K, 1 x 1080p): 'Upload failed: Can't process file', though the files were standard MP4s and the S3 copy byte-identical. YouTube's resumable upload (stickoops/yt_upload.py) worked first time and processed in ~30 s. Failed uploads cannot be deleted through the API (404) - only in the app.",
-    "Dec 15 ~16:00, Ep2 after ~4.5 h: Instagram 1,978 views (reach 1,408, skip rate 28%, avg 15.2 of 24.9 s, 28 likes, 7 shares, 2 saves, 0 comments, followers still 2); Facebook 225 plays (62 replays, avg 15.6 s, +1 follower); YouTube 1 view (it went up 14:00 Colombo = 3:30 AM New York on a brand-new channel). The user felt 'no views': people do watch on IG/FB, but nobody follows or comments, and YouTube has not started. From Ep3: a comment question + follow line in every caption (done for Ep3 FB and IG); from Ep4: a 'FOLLOW for tomorrow's twist' end card, 15-20 s, YouTube only at the US-evening slot.",
-    "Dec 15 ~15:50: Composio's DEFAULT YouTube connection changed to youtube_untied-chippy ('BLOODLINE channel', NYXORA, UCdObVuUpfT0ZtGPYdhXsIEw - not ours, never touch). The proxy ignores any account field, so yt_upload.upload() only works while StickOops is the default; otherwise use upload_via_tool() + make_public() at the slot (check it processes), and if that breaks too, send the user the file to upload by hand.",
-    "Dec 15 ~17:00, Ep2 Facebook retention graph (post_video_retention_graph works for our reels): 100% to 3 s, 84% at 6 s - the biggest loss is at 4-6 s, the dad's slow 'Son... you can't.' pause - then 76% at 10 s, 73% at 13-16 s, 67% at 24 s. So the video holds people; the 15 s average comes from early swipes plus the 25 s length. From Ep4: 14-16 s in total, no pause over 0.3 s in the first 8 s, first punchline by 5 s, the last twist at 12-14 s, then the 0.8 s follow card.",
-    "Dec 15 17:22 Colombo: Ep2 on Instagram plateaued - 1,988 views / 1,414 reach (only +10 views in the last 1.5 h; nearly all views came in the first ~4 h). Per reach: likes 2.0%, shares 0.6%, comments 0, saves 0.1%, +1 follower - too little for Instagram to push it to a bigger group. Facebook still creeping up (257 plays, avg 14.7 s). YouTube 2 views. The user saw it as 'stopped everywhere'. Levers: shorter videos (more finishes and replays), a comment question, the follow card, the US-evening slot, daily consistency."
-  ],
-  "branding": {
-    "facebook": "about + picture set; cover set 13:12 Dec 15 via the page token (branding/fb_cover_1640x624.jpg); page name/username stickoops0o0 (the Graph API cannot rename a Page); 2 followers on 15 Dec",
-    "instagram": "bio \"Dark comedy in 20 seconds 💀😂 New short every day\" + profile picture set by the user (API cannot change them); @stickoops_0o0, name StickOops_0o0, 2 followers on 15 Dec",
-    "youtube": "15 Dec ~14:00: banner (branding/banner_2560x1440.jpg), description (bio + Instagram/Facebook links) and keywords set via channels.update. The API ignores name changes: the name shows 'Stijiiijj' - the user hit YouTube's limit (2 name changes per 14 days) and asked me at 14:01 Dec 15 to change it later; the daily run retries the title via channels.update until it takes (latest by ~29 Dec). Handle @stickoops-0o0-x; picture set by the user."
+   },
+   "fb_retention_4h": {
+    "3s": 1.0,
+    "6s": 0.84,
+    "10s": 0.76,
+    "13-16s": 0.73,
+    "24s": 0.67,
+    "note": "biggest drop 4-6 s at the dad's slow line"
+   }
   },
-  "slot": {
-    "current_colombo": "05:30",
-    "current_utc": "00:00",
-    "new_york": "7 PM",
-    "history": [
-      {
-        "ep": 2,
-        "posted_colombo": "11:27 Dec 15 (early, on request)",
-        "note": "baseline: views_9h recorded at 20:30 Dec 15"
-      },
-      {
-        "ep": 3,
-        "slot_colombo": "05:30 Dec 16",
-        "note": "first slot"
-      }
-    ]
-  },
-  "plan_to_jan1": {
-    "made": "15 Dec 2026 14:10 (user asked for the list up to 1 Jan)",
-    "rules": "One per day at the slot (Colombo date; 05:30 Colombo = 7 PM New York the evening before). Same premise frame, new jokes every time. If one clearly beats the channel median after 2 days, its Part 2 / follow-up takes the next slot and the rest shift by a day. Paternity twists at least 4 days apart. Every script still goes through yt-script (8 hooks, hook gate, lint) before rendering.",
-    "days": [
-      {
-        "colombo_date": "2026-12-17",
-        "ep": 4,
-        "title": "THE HOTEL BILL",
-        "source": "user",
-        "note": "two breakfasts on a 'business trip'; Jessica is introduced (GPS callback on 31 Dec)"
-      },
-      {
-        "colombo_date": "2026-12-18",
-        "ep": 5,
-        "title": "THE OPEN MARRIAGE",
-        "source": "user",
-        "note": "he is already dressed"
-      },
-      {
-        "colombo_date": "2026-12-19",
-        "ep": 6,
-        "title": "THE WRONG NAME (rework, keep non-explicit)",
-        "source": "user",
-        "note": "rework: at the wedding altar - the groom says the sister's, then the mother's name; they wave from the front row"
-      },
-      {
-        "colombo_date": "2026-12-20",
-        "ep": 7,
-        "title": "THE NEIGHBOUR'S SECRET",
-        "source": "user",
-        "note": "paternity joke 1 of 3 - keep them 4 days apart"
-      },
-      {
-        "colombo_date": "2026-12-21",
-        "ep": 8,
-        "title": "THE SECRET LOVER",
-        "source": "user",
-        "note": "'it's a very interactive movie'"
-      },
-      {
-        "colombo_date": "2026-12-22",
-        "ep": 9,
-        "title": "THE LIE DETECTOR (new)",
-        "source": "new",
-        "note": "role reversal; machine explodes"
-      },
-      {
-        "colombo_date": "2026-12-23",
-        "ep": 10,
-        "title": "THE BACHELOR PARTY (rework)",
-        "source": "user",
-        "note": "the wife organized it"
-      },
-      {
-        "colombo_date": "2026-12-24",
-        "ep": 11,
-        "title": "THE PREGNANCY TEST (rework punchline)",
-        "source": "user",
-        "note": "paternity joke 2 of 3; rework the punchline"
-      },
-      {
-        "colombo_date": "2026-12-25",
-        "ep": 12,
-        "title": "THE CHRISTMAS GIFT (new)",
-        "source": "new",
-        "note": "lands on US Christmas Eve evening; the Ep3 lawyer comes back with a bow"
-      },
-      {
-        "colombo_date": "2026-12-26",
-        "ep": 13,
-        "title": "THE DNA TEST (new)",
-        "source": "new",
-        "note": "lands on US Christmas Day evening (DNA kits as gifts); twist is not paternity: grandma is a stranger who stayed since 1987"
-      },
-      {
-        "colombo_date": "2026-12-27",
-        "ep": 14,
-        "title": "THE MARRIAGE COUNSELOR (new)",
-        "source": "new",
-        "note": "both are seeing the counselor"
-      },
-      {
-        "colombo_date": "2026-12-28",
-        "ep": 15,
-        "title": "THE FINAL SECRET",
-        "source": "user",
-        "note": "paternity joke 3 of 3; the son is an ADULT home from college (no kids in affair jokes)"
-      },
-      {
-        "colombo_date": "2026-12-29",
-        "ep": 16,
-        "title": "THE WILL (new)",
-        "source": "new",
-        "note": "he leaves his wife to his best friend Steve"
-      },
-      {
-        "colombo_date": "2026-12-30",
-        "ep": 17,
-        "title": "THE WEDDING NIGHT (rework)",
-        "source": "user",
-        "note": "rework ending: a second ex texts 'Same.'"
-      },
-      {
-        "colombo_date": "2026-12-31",
-        "ep": 18,
-        "title": "THE GPS (new)",
-        "source": "new",
-        "note": "Jessica from the Hotel Bill comes back"
-      },
-      {
-        "colombo_date": "2027-01-01",
-        "ep": 19,
-        "title": "THE RESOLUTION (new)",
-        "source": "new",
-        "note": "lands on US New Year's Eve evening; ends on the countdown"
-      }
-    ]
-  },
-  "scripts_original_user": {
-    "THE DIVORCE LAWYER": [
-      "Lawyer: Why do you want a divorce?",
-      "Wife: My husband cheats.",
-      "Lawyer: Do you have proof?",
-      "Wife: Yes. Three children.",
-      "Lawyer: How does that prove cheating?",
-      "Wife: We don't have any children together."
-    ],
-    "THE HOTEL BILL": [
-      "Wife: Where were you last night?",
-      "Husband: Business meeting.",
-      "Wife: Then why is there a hotel bill?",
-      "Husband: The meeting went late.",
-      "Wife: And why are there two breakfast charges?",
-      "Husband: My boss was hungry.",
-      "Wife: Your boss is a woman named Jessica?",
-      "Husband: She's very hungry."
-    ],
-    "THE OPEN MARRIAGE": [
-      "Wife: I think we should try an open marriage.",
-      "Husband: Really? You mean we're both free to date other people?",
-      "Wife: Yes!",
-      "Husband: Amazing!",
-      "Wife: Wait... why are you already dressed?",
-      "Husband: I've been waiting for this update for three years."
-    ],
-    "THE SECRET LOVER": [
-      "Husband: Who were you talking to?",
-      "Wife: Nobody.",
-      "Husband: I heard you say, 'I want you tonight.'",
-      "Wife: It was a movie.",
-      "Husband: Then why did someone reply, 'I'm outside'?",
-      "Wife: It's a very interactive movie."
-    ],
-    "THE FINAL SECRET": [
-      "Son: Dad, why do you sleep in the guest room?",
-      "Dad: Your mother snores.",
-      "Son: But Uncle sleeps in your bedroom.",
-      "Dad: He's helping your mother.",
-      "Son: With what?",
-      "Dad: Marriage problems.",
-      "Son: Then why did Uncle tell me to call him Dad?",
-      "Dad: Son... we're all having a difficult marriage."
-    ],
-    "THE NEIGHBOUR'S SECRET": [
-      "Husband: Why does the neighbour keep smiling at me?",
-      "Wife: He's a friendly man.",
-      "Husband: He said we're practically family.",
-      "Wife: That's sweet.",
-      "Husband: He also said he hopes the baby looks like him.",
-      "Wife: Well... he's very optimistic."
-    ],
-    "THE PREGNANCY TEST (rework punchline)": [
-      "Wife: Honey, I'm pregnant!",
-      "Husband: That's impossible!",
-      "Wife: Why?",
-      "Husband: We haven't been together for six months!",
-      "Wife: I know.",
-      "Husband: Then whose baby is it?",
-      "Wife: That's what I wanted YOU to explain!"
-    ],
-    "THE WRONG NAME (rework, keep non-explicit)": [
-      "Wife: Say my name!",
-      "Husband: Sarah!",
-      "Wife: That's my sister's name!",
-      "Husband: Sorry, sweetheart!",
-      "Wife: That's my mother's name!",
-      "Husband: Sorry, darling!",
-      "Wife: WHO ARE YOU TALKING TO?!",
-      "Husband: Honestly, I don't know anymore."
-    ],
-    "THE BACHELOR PARTY (rework)": [
-      "Friend: How was your bachelor party?",
-      "Groom: Amazing!",
-      "Friend: Any regrets?",
-      "Groom: Just one.",
-      "Friend: What?",
-      "Groom: My wife was there.",
-      "Friend: WHAT?!",
-      "Groom: She's the one who organized it."
-    ],
-    "THE WEDDING NIGHT (rework)": [
-      "Wife: Darling, are you excited about our wedding night?",
-      "Husband: Of course!",
-      "Wife: You're my first, right?",
-      "Husband: Absolutely.",
-      "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
-      "Husband: She's just jealous."
-    ]
-  },
-  "scripts_note": "v3 (15 Dec 14:45): user asked for 18+ dark comedy - darker twists (death, life insurance, poison hint, betrayal, bigamy) with innuendo only; no nudity, sex scenes or swearing, because YouTube age-restricts that (no under-18 or signed-out viewers, limited ads) and Instagram/Facebook limit it too. Every script still goes through yt-script before rendering.",
-  "week_plan_dec21_27": {
-    "made": "18 Dec 12:15 from the user's restart plan",
-    "post_time": "13:30 Colombo = 08:00 UTC every day; Facebook pre-scheduled, Instagram and YouTube posted by the daily 13:31 task",
-    "days": [
-      {
-        "date": "2026-12-21",
-        "ep": 3,
-        "title": "The Divorce Lawyer",
-        "platforms": "Facebook + Instagram only (YouTube has had it since 16 Dec), so all three keep the same order",
-        "file": "ep03/stickoops_ep03.mp4"
-      },
-      {
-        "date": "2026-12-22",
-        "ep": 4,
-        "title": "THE HOTEL BILL",
-        "platforms": "all three"
-      },
-      {
-        "date": "2026-12-23",
-        "ep": 5,
-        "title": "THE OPEN MARRIAGE",
-        "platforms": "all three"
-      },
-      {
-        "date": "2026-12-24",
-        "ep": 6,
-        "title": "THE WRONG NAME (rework, keep non-explicit)",
-        "platforms": "all three"
-      },
-      {
-        "date": "2026-12-25",
-        "ep": 7,
-        "title": "THE NEIGHBOUR'S SECRET",
-        "platforms": "all three"
-      },
-      {
-        "date": "2026-12-26",
-        "ep": 8,
-        "title": "THE SECRET LOVER",
-        "platforms": "all three"
-      },
-      {
-        "date": "2026-12-27",
-        "ep": 9,
-        "title": "THE LIE DETECTOR (new)",
-        "platforms": "all three"
-      }
-    ],
-    "scheduled_tasks": {
-      "2026-12-20 23:00 report + production": "trig_01UGqzx7JCKWZxPhcHGzvUMM",
-      "2026-12-21 13:31 post (Ep3 FB+IG)": "trig_01VNVHQdrX9bHF9wQTgqVNaY",
-      "2026-12-22 13:31 post": "trig_01TUi1NbfyiFq8GpTfE3eDmQ",
-      "2026-12-23 13:31 post": "trig_01TMZxWy5Q2EQMsYvp2SgWk8",
-      "2026-12-24 13:31 post": "trig_01S76ZJzQvvvkgTQmy2j9uHk",
-      "2026-12-25 13:31 post": "trig_01Epe4rL1rqd9MUKjSftorHw",
-      "2026-12-26 13:31 post": "trig_01TBEg4GJTJCLjHjqgj6fugD",
-      "2026-12-27 13:31 post": "trig_019pGVMxdk9acX2wdbr9Am58",
-      "note": "all bound to this session; if the user says stop, disable every one of these (update_trigger enabled false)"
-    },
-    "approval": "pending - the check-in task asks the user on Sunday night 12 (2026-12-21 00:00 Colombo, user 20 Dec 00:04); posting tasks disabled until the user says yes"
+  {
+   "ep": 3,
+   "title": "The Divorce Lawyer",
+   "file": "ep03/stickoops_ep03.mp4",
+   "file_ig": "ep03/stickoops_ep03.mp4",
+   "file_4k": "ep03/stickoops_ep03_4k.mp4",
+   "cover": "ep03/cover.jpg",
+   "publish_utc": "2026-12-16T00:00:00Z",
+   "yt_title": "She Caught Her Husband Cheating… The Proof? 3 Kids 💀 #shorts",
+   "yt_description": "Her divorce lawyer did NOT see this coming 💀\nWait for the lawyer's face...\n\nNew dark comedy short every day. Follow so you don't miss the next twist!\n\n#darkcomedy #animation #funny",
+   "yt_tags": [
+    "dark comedy",
+    "cheating husband",
+    "divorce lawyer",
+    "animated short",
+    "plot twist",
+    "funny cartoon",
+    "stick figure animation",
+    "comedy shorts",
+    "family secret",
+    "animation"
+   ],
+   "fb_title": "She caught her husband cheating... the proof? 3 kids",
+   "ig_caption": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow @stickoops_0o0 for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
+   "fb_description": "She caught her husband cheating... her only proof? THREE kids 💀 Wait for the lawyer's face.\n\nWho's the real dad? Wrong answers only 👇\nSend this to someone who needs a good lawyer 😂\nFollow for a new dark twist every day.\n\n#darkcomedy #darkhumor #animation #funny #plottwist",
+   "youtube": {
+    "status": "public since 2026-12-16 00:00Z (the scheduled publish went ahead; oEmbed check 18 Dec)",
+    "video_id": "ZdrQa4apOFY",
+    "url": "https://youtube.com/shorts/ZdrQa4apOFY",
+    "publishAt": "2026-12-16T00:00:00Z",
+    "file": "ep03/stickoops_ep03.mp4",
+    "processed": true,
+    "note": "user asked to stop; API quota exceeded so it could not be unscheduled - user to set Private in the app"
+   },
+   "facebook": "cancelled 15 Dec 19:56 (scheduled post deleted at the user's request; re-upload ep03/stickoops_ep03.mp4 when they say go)",
+   "instagram": "not posted (stopped by the user 15 Dec 19:53)",
+   "notes": "Made Dec 15 (user asked to fill the 16th). Script rewritten with yt-script (hook 63/100, lint 0 FIX); 3 VoxCPM voices (wife ~250 Hz, lawyer ~140 Hz, husband ~230 Hz); native 4K render; 18.7 s.",
+   "file_yt": "ep03/stickoops_ep03.mp4"
   }
+ ],
+ "lessons": [
+  "Ep2 (15 Dec, 20 min after posting): IG 3 views, reach 0, 1 like; FB reel 0 plays; IG account 1 follower, FB page 0 followers. Posted at 1 AM New York. Too early to judge retention.",
+  "Dec 15 12:24, the user's Facebook screenshot of a 58 s reel (5 h old, not StickOops): 265 views but only 128 three-second views (half swiped in the first 3 s); retention 100% -> ~63% by 0:10 -> ~49% by 0:20, then ~40-33% held to the end; views jumped ~50 -> ~250 at 2 h (Facebook test batch) then flat (3 engagements, 0 follows, no shares). Lessons: the first 3 s decide everything; no slow set-up after the hook; keep Shorts ~15-25 s; give people a reason to share/comment so the next test batch comes.",
+  "Dec 15: Composio YOUTUBE_UPLOAD_VIDEO broke 3 uploads (2 x 4K, 1 x 1080p): 'Upload failed: Can't process file', though the files were standard MP4s and the S3 copy byte-identical. YouTube's resumable upload (stickoops/yt_upload.py) worked first time and processed in ~30 s. Failed uploads cannot be deleted through the API (404) - only in the app.",
+  "Dec 15 ~16:00, Ep2 after ~4.5 h: Instagram 1,978 views (reach 1,408, skip rate 28%, avg 15.2 of 24.9 s, 28 likes, 7 shares, 2 saves, 0 comments, followers still 2); Facebook 225 plays (62 replays, avg 15.6 s, +1 follower); YouTube 1 view (it went up 14:00 Colombo = 3:30 AM New York on a brand-new channel). The user felt 'no views': people do watch on IG/FB, but nobody follows or comments, and YouTube has not started. From Ep3: a comment question + follow line in every caption (done for Ep3 FB and IG); from Ep4: a 'FOLLOW for tomorrow's twist' end card, 15-20 s, YouTube only at the US-evening slot.",
+  "Dec 15 ~15:50: Composio's DEFAULT YouTube connection changed to youtube_untied-chippy ('BLOODLINE channel', NYXORA, UCdObVuUpfT0ZtGPYdhXsIEw - not ours, never touch). The proxy ignores any account field, so yt_upload.upload() only works while StickOops is the default; otherwise use upload_via_tool() + make_public() at the slot (check it processes), and if that breaks too, send the user the file to upload by hand.",
+  "Dec 15 ~17:00, Ep2 Facebook retention graph (post_video_retention_graph works for our reels): 100% to 3 s, 84% at 6 s - the biggest loss is at 4-6 s, the dad's slow 'Son... you can't.' pause - then 76% at 10 s, 73% at 13-16 s, 67% at 24 s. So the video holds people; the 15 s average comes from early swipes plus the 25 s length. From Ep4: 14-16 s in total, no pause over 0.3 s in the first 8 s, first punchline by 5 s, the last twist at 12-14 s, then the 0.8 s follow card.",
+  "Dec 15 17:22 Colombo: Ep2 on Instagram plateaued - 1,988 views / 1,414 reach (only +10 views in the last 1.5 h; nearly all views came in the first ~4 h). Per reach: likes 2.0%, shares 0.6%, comments 0, saves 0.1%, +1 follower - too little for Instagram to push it to a bigger group. Facebook still creeping up (257 plays, avg 14.7 s). YouTube 2 views. The user saw it as 'stopped everywhere'. Levers: shorter videos (more finishes and replays), a comment question, the follow card, the US-evening slot, daily consistency.",
+  "20 Dec audit (read-only): both YouTube Shorts public, processed, not made-for-kids, no age restriction, indexed in search, yet YouTube Analytics shows 0 views and 0 impressions-traffic in 5 days, while Instagram gave Ep2 2,029 views. So the content is not the blocker on YouTube; the channel gets no Shorts-feed test at all (new channel, gibberish name 'Stijiiijj', silent since 16 Dec). Fix: daily uploads from 22 Dec, upload with YOUTUBE_MULTIPART_UPLOAD_VIDEO (account youtube_frow-patmos), rename to StickOops_0o0 as soon as the 14-day lock ends (~29 Dec).",
+  "20 Dec: YouTube default connection is now Ultra Stickman (youtube_alonso-kung), so proxy writes would hit the wrong channel. Never use px()/proxy for YouTube writes; never YOUTUBE_UPLOAD_VIDEO (failed 'Can't process file'). Use YOUTUBE_MULTIPART_UPLOAD_VIDEO with account youtube_frow-patmos (works on the user's other channel)."
+ ],
+ "branding": {
+  "facebook": "about + picture set; cover set 13:12 Dec 15 via the page token (branding/fb_cover_1640x624.jpg); page name/username stickoops0o0 (the Graph API cannot rename a Page); 2 followers on 15 Dec",
+  "instagram": "bio \"Dark comedy in 20 seconds 💀😂 New short every day\" + profile picture set by the user (API cannot change them); @stickoops_0o0, name StickOops_0o0, 2 followers on 15 Dec",
+  "youtube": "15 Dec ~14:00: banner (branding/banner_2560x1440.jpg), description (bio + Instagram/Facebook links) and keywords set via channels.update. The API ignores name changes: the name shows 'Stijiiijj' - the user hit YouTube's limit (2 name changes per 14 days) and asked me at 14:01 Dec 15 to change it later; the daily run retries the title via channels.update until it takes (latest by ~29 Dec). Handle @stickoops-0o0-x; picture set by the user."
+ },
+ "slot": {
+  "current_colombo": "05:30",
+  "current_utc": "00:00",
+  "new_york": "7 PM",
+  "history": [
+   {
+    "ep": 2,
+    "posted_colombo": "11:27 Dec 15 (early, on request)",
+    "note": "baseline: views_9h recorded at 20:30 Dec 15"
+   },
+   {
+    "ep": 3,
+    "slot_colombo": "05:30 Dec 16",
+    "note": "first slot"
+   }
+  ]
+ },
+ "plan_to_jan1": {
+  "made": "15 Dec 2026 14:10 (user asked for the list up to 1 Jan)",
+  "rules": "One per day at the slot (Colombo date; 05:30 Colombo = 7 PM New York the evening before). Same premise frame, new jokes every time. If one clearly beats the channel median after 2 days, its Part 2 / follow-up takes the next slot and the rest shift by a day. Paternity twists at least 4 days apart. Every script still goes through yt-script (8 hooks, hook gate, lint) before rendering.",
+  "days": [
+   {
+    "colombo_date": "2026-12-17",
+    "ep": 4,
+    "title": "THE HOTEL BILL",
+    "source": "user",
+    "note": "two breakfasts on a 'business trip'; Jessica is introduced (GPS callback on 31 Dec)"
+   },
+   {
+    "colombo_date": "2026-12-18",
+    "ep": 5,
+    "title": "THE OPEN MARRIAGE",
+    "source": "user",
+    "note": "he is already dressed"
+   },
+   {
+    "colombo_date": "2026-12-19",
+    "ep": 6,
+    "title": "THE WRONG NAME (rework, keep non-explicit)",
+    "source": "user",
+    "note": "rework: at the wedding altar - the groom says the sister's, then the mother's name; they wave from the front row"
+   },
+   {
+    "colombo_date": "2026-12-20",
+    "ep": 7,
+    "title": "THE NEIGHBOUR'S SECRET",
+    "source": "user",
+    "note": "paternity joke 1 of 3 - keep them 4 days apart"
+   },
+   {
+    "colombo_date": "2026-12-21",
+    "ep": 8,
+    "title": "THE SECRET LOVER",
+    "source": "user",
+    "note": "'it's a very interactive movie'"
+   },
+   {
+    "colombo_date": "2026-12-22",
+    "ep": 9,
+    "title": "THE LIE DETECTOR (new)",
+    "source": "new",
+    "note": "role reversal; machine explodes"
+   },
+   {
+    "colombo_date": "2026-12-23",
+    "ep": 10,
+    "title": "THE BACHELOR PARTY (rework)",
+    "source": "user",
+    "note": "the wife organized it"
+   },
+   {
+    "colombo_date": "2026-12-24",
+    "ep": 11,
+    "title": "THE PREGNANCY TEST (rework punchline)",
+    "source": "user",
+    "note": "paternity joke 2 of 3; rework the punchline"
+   },
+   {
+    "colombo_date": "2026-12-25",
+    "ep": 12,
+    "title": "THE CHRISTMAS GIFT (new)",
+    "source": "new",
+    "note": "lands on US Christmas Eve evening; the Ep3 lawyer comes back with a bow"
+   },
+   {
+    "colombo_date": "2026-12-26",
+    "ep": 13,
+    "title": "THE DNA TEST (new)",
+    "source": "new",
+    "note": "lands on US Christmas Day evening (DNA kits as gifts); twist is not paternity: grandma is a stranger who stayed since 1987"
+   },
+   {
+    "colombo_date": "2026-12-27",
+    "ep": 14,
+    "title": "THE MARRIAGE COUNSELOR (new)",
+    "source": "new",
+    "note": "both are seeing the counselor"
+   },
+   {
+    "colombo_date": "2026-12-28",
+    "ep": 15,
+    "title": "THE FINAL SECRET",
+    "source": "user",
+    "note": "paternity joke 3 of 3; the son is an ADULT home from college (no kids in affair jokes)"
+   },
+   {
+    "colombo_date": "2026-12-29",
+    "ep": 16,
+    "title": "THE WILL (new)",
+    "source": "new",
+    "note": "he leaves his wife to his best friend Steve"
+   },
+   {
+    "colombo_date": "2026-12-30",
+    "ep": 17,
+    "title": "THE WEDDING NIGHT (rework)",
+    "source": "user",
+    "note": "rework ending: a second ex texts 'Same.'"
+   },
+   {
+    "colombo_date": "2026-12-31",
+    "ep": 18,
+    "title": "THE GPS (new)",
+    "source": "new",
+    "note": "Jessica from the Hotel Bill comes back"
+   },
+   {
+    "colombo_date": "2027-01-01",
+    "ep": 19,
+    "title": "THE RESOLUTION (new)",
+    "source": "new",
+    "note": "lands on US New Year's Eve evening; ends on the countdown"
+   }
+  ]
+ },
+ "scripts_original_user": {
+  "THE DIVORCE LAWYER": [
+   "Lawyer: Why do you want a divorce?",
+   "Wife: My husband cheats.",
+   "Lawyer: Do you have proof?",
+   "Wife: Yes. Three children.",
+   "Lawyer: How does that prove cheating?",
+   "Wife: We don't have any children together."
+  ],
+  "THE HOTEL BILL": [
+   "Wife: Where were you last night?",
+   "Husband: Business meeting.",
+   "Wife: Then why is there a hotel bill?",
+   "Husband: The meeting went late.",
+   "Wife: And why are there two breakfast charges?",
+   "Husband: My boss was hungry.",
+   "Wife: Your boss is a woman named Jessica?",
+   "Husband: She's very hungry."
+  ],
+  "THE OPEN MARRIAGE": [
+   "Wife: I think we should try an open marriage.",
+   "Husband: Really? You mean we're both free to date other people?",
+   "Wife: Yes!",
+   "Husband: Amazing!",
+   "Wife: Wait... why are you already dressed?",
+   "Husband: I've been waiting for this update for three years."
+  ],
+  "THE SECRET LOVER": [
+   "Husband: Who were you talking to?",
+   "Wife: Nobody.",
+   "Husband: I heard you say, 'I want you tonight.'",
+   "Wife: It was a movie.",
+   "Husband: Then why did someone reply, 'I'm outside'?",
+   "Wife: It's a very interactive movie."
+  ],
+  "THE FINAL SECRET": [
+   "Son: Dad, why do you sleep in the guest room?",
+   "Dad: Your mother snores.",
+   "Son: But Uncle sleeps in your bedroom.",
+   "Dad: He's helping your mother.",
+   "Son: With what?",
+   "Dad: Marriage problems.",
+   "Son: Then why did Uncle tell me to call him Dad?",
+   "Dad: Son... we're all having a difficult marriage."
+  ],
+  "THE NEIGHBOUR'S SECRET": [
+   "Husband: Why does the neighbour keep smiling at me?",
+   "Wife: He's a friendly man.",
+   "Husband: He said we're practically family.",
+   "Wife: That's sweet.",
+   "Husband: He also said he hopes the baby looks like him.",
+   "Wife: Well... he's very optimistic."
+  ],
+  "THE PREGNANCY TEST (rework punchline)": [
+   "Wife: Honey, I'm pregnant!",
+   "Husband: That's impossible!",
+   "Wife: Why?",
+   "Husband: We haven't been together for six months!",
+   "Wife: I know.",
+   "Husband: Then whose baby is it?",
+   "Wife: That's what I wanted YOU to explain!"
+  ],
+  "THE WRONG NAME (rework, keep non-explicit)": [
+   "Wife: Say my name!",
+   "Husband: Sarah!",
+   "Wife: That's my sister's name!",
+   "Husband: Sorry, sweetheart!",
+   "Wife: That's my mother's name!",
+   "Husband: Sorry, darling!",
+   "Wife: WHO ARE YOU TALKING TO?!",
+   "Husband: Honestly, I don't know anymore."
+  ],
+  "THE BACHELOR PARTY (rework)": [
+   "Friend: How was your bachelor party?",
+   "Groom: Amazing!",
+   "Friend: Any regrets?",
+   "Groom: Just one.",
+   "Friend: What?",
+   "Groom: My wife was there.",
+   "Friend: WHAT?!",
+   "Groom: She's the one who organized it."
+  ],
+  "THE WEDDING NIGHT (rework)": [
+   "Wife: Darling, are you excited about our wedding night?",
+   "Husband: Of course!",
+   "Wife: You're my first, right?",
+   "Husband: Absolutely.",
+   "Wife: Then why did your ex send me a congratulations message saying, 'Good luck, you'll need it'?",
+   "Husband: She's just jealous."
+  ]
+ },
+ "scripts_note": "v3 (15 Dec 14:45): user asked for 18+ dark comedy - darker twists (death, life insurance, poison hint, betrayal, bigamy) with innuendo only; no nudity, sex scenes or swearing, because YouTube age-restricts that (no under-18 or signed-out viewers, limited ads) and Instagram/Facebook limit it too. Every script still goes through yt-script before rendering.",
+ "week_plan_dec21_27": {
+  "made": "18 Dec 12:15 from the user's restart plan",
+  "post_time": "13:30 Colombo = 08:00 UTC every day; all three platforms posted by the daily 13:31 task (Facebook published directly then, not pre-scheduled)",
+  "days": [
+   {
+    "date": "2026-12-21",
+    "ep": 3,
+    "title": "The Divorce Lawyer",
+    "platforms": "Facebook + Instagram only (YouTube has had it since 16 Dec), so all three keep the same order",
+    "file": "ep03/stickoops_ep03.mp4"
+   },
+   {
+    "date": "2026-12-22",
+    "ep": 4,
+    "title": "Mike & Linda: Where Should We Eat? (the ex delivers: 'Tuesday order?')",
+    "platforms": "all three"
+   },
+   {
+    "date": "2026-12-23",
+    "ep": 5,
+    "title": "Mike & Linda: \"I'm fine\" (her search history: how to act sad at a funeral)",
+    "platforms": "all three"
+   },
+   {
+    "date": "2026-12-24",
+    "ep": 6,
+    "title": "Mike & Linda: The Snoring Recording (his voice: 'she's asleep, come over')",
+    "platforms": "all three"
+   },
+   {
+    "date": "2026-12-25",
+    "ep": 7,
+    "title": "Mike & Linda: Christmas Gift (the divorce lawyer with a red bow)",
+    "platforms": "all three"
+   },
+   {
+    "date": "2026-12-26",
+    "ep": 8,
+    "title": "Mike & Linda: Hiding Parcels (his ring for another woman; her shovel)",
+    "platforms": "all three"
+   },
+   {
+    "date": "2026-12-27",
+    "ep": 9,
+    "title": "Mike & Linda: 'Battery Low' contact (it's her mom)",
+    "platforms": "all three"
+   }
+  ],
+  "scheduled_tasks": {
+   "2026-12-20 23:00 report + production": "trig_01UGqzx7JCKWZxPhcHGzvUMM",
+   "2026-12-21 13:31 post (Ep3 FB+IG)": "trig_01VNVHQdrX9bHF9wQTgqVNaY",
+   "2026-12-22 13:31 post": "trig_01TUi1NbfyiFq8GpTfE3eDmQ",
+   "2026-12-23 13:31 post": "trig_01TMZxWy5Q2EQMsYvp2SgWk8",
+   "2026-12-24 13:31 post": "trig_01S76ZJzQvvvkgTQmy2j9uHk",
+   "2026-12-25 13:31 post": "trig_01Epe4rL1rqd9MUKjSftorHw",
+   "2026-12-26 13:31 post": "trig_01TBEg4GJTJCLjHjqgj6fugD",
+   "2026-12-27 13:31 post": "trig_019pGVMxdk9acX2wdbr9Am58",
+   "note": "all bound to this session; if the user says stop, disable every one of these (update_trigger enabled false)"
+  },
+  "approval": "GIVEN 2026-12-20 21:03 Colombo: user said don't just report, fix it yourself and do all the work alone to grow subscribers and views",
+  "series": "Mike & Linda - Married. Barely. Three layers: a relatable couple fight, a laugh, an 18+ twist (innuendo only). 14-16 s. End frame: 'Send this to the one who says I'm fine'. Caption asks '1 or 2?'"
+ }
 }
