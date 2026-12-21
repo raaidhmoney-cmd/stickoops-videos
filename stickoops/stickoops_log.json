@@ -982,5 +982,18 @@
  "analysis_spec": {
   "daily_0730": "For every posted StickOops video: YouTube Data views/likes/comments, YouTube Analytics views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained,shares (lags 2-3 days), retention curve (elapsedVideoTimeRatio x audienceWatchRatio,relativeRetentionPerformance) for videos >=2 days old to find the exact SECOND viewers drop and what is on screen/said there; Instagram insights (plays, reach, avg watch time, saves, shares); Facebook reel insights (plays, avg watch, 3-s views). For each video: where people skip, why (slow line, first frame, hook text, caption over face, music, colour, font, joke too late, end card), hook verdict (first frame + first line + hook title vs who stayed past 3 s). Trends: winning dark-comedy/adult-animation/relationship-humour Shorts this week, their title formulas, hooks, lengths, hashtags, sounds. Why no views/stuck/no subs (impressions, post time, channel name). Save a dated entry in daily_reports, push, send ONE short Tamil message with numbers, skip second + reason, trend, and ONE fix for his next videos. Never invent numbers.",
   "weekly_sunday": "Build from the week's daily_reports: best and worst video and why, average skip second, which hooks/titles/lengths/topics/post times worked, trends, and a concrete list of what to do in next week's videos (hook, first frame, length, pacing, music, colour, font, captions, titles, tags, post time). Send in Tamil, save in log as weekly_reports."
- }
+ },
+ "never_repeat": [
+  "Same place/cast/story shape every video (same sofa, always Mike & Linda) - user: 'all the same'. Every video: new place, new cast, new format, new joke type, twist in the last 3-5 s.",
+  "Half bodies on the sofa / characters cut by the frame - always full bodies, check every frame.",
+  "Captions or props covering a mouth or face (Ep5 caption, Ep7 lawyer, Ep8 ring box) - check the contact sheet before rendering.",
+  "Wrong set props left from another story (ATTORNEY plate in the interview, veil hiding the widow's face).",
+  "Voice lines not checked - check every line with whisper (not the medical ASR) before rendering.",
+  "Slow line in seconds 4-6 (Facebook skip point) - no slow setup lines; the hook must land in 0-2 s.",
+  "Posting at 13:30 Colombo (3 AM New York) - post 06:31 Colombo (8 PM ET).",
+  "Long gaps with no uploads (5 days 16-21 Dec) and only 2 Shorts on YouTube - post every day.",
+  "Uploading then deleting videos (3 deleted 15 Dec) - never delete or re-upload.",
+  "Junk channel name 'Stijiiijj' - must read StickOops.",
+  "Posting with a stale account id - list connections and check the username/page first."
+ ]
 }
