@@ -994,6 +994,7 @@
   "Long gaps with no uploads (5 days 16-21 Dec) and only 2 Shorts on YouTube - post every day.",
   "Uploading then deleting videos (3 deleted 15 Dec) - never delete or re-upload.",
   "Junk channel name 'Stijiiijj' - must read StickOops.",
-  "Posting with a stale account id - list connections and check the username/page first."
+  "Posting with a stale account id - list connections and check the username/page first.",
+  "End card held 1.3 s after the punchline - viewers swipe before the video ends (hurts 'viewed to the end' and loops). Keep the end card <= 0.8 s. Fixed on the queued 22-27 Dec videos on 21 Dec 22:40."
  ]
 }
