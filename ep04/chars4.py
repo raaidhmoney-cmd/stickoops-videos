@@ -120,3 +120,21 @@ class Guy(Husband):
         c.drawPath(self.waist_line, strokep(9))
         c.restore()
         c.drawPath(self.torso, strokep(self.r['body_w']))
+
+
+def sitting_legs(self, c, st):
+    """Seated, seen from the front: a short foreshortened lap, knees, shins hanging over the seat edge, feet."""
+    if not getattr(self, 'sitting', True):
+        return type(self).__mro__[1].draw_legs(self, c, st)
+    lap = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(372, 1090, 632, 1205), 50, 50)
+    c.drawRRect(lap, fillp(self.bottom)); c.drawRRect(lap, strokep(9))
+    c.drawLine(502, 1150, 502, 1200, strokep(6))
+    for hx, side in ((440, -1), (565, 1)):
+        shin = skia.Path(); shin.moveTo(hx, 1195); shin.quadTo(hx + side * 4, 1270, hx + side * 2, 1335)
+        c.drawPath(shin, strokep(42)); c.drawPath(shin, strokep(31, self.bottom))
+        shoe = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(hx + side * 2 - 42, 1322, hx + side * 2 + 42, 1365), 20, 20)
+        c.drawRRect(shoe, fillp(INK))
+
+
+Mike.draw_legs = sitting_legs
+Linda.draw_legs = sitting_legs

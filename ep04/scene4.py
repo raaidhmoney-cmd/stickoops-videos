@@ -6,16 +6,22 @@ from scene import draw_room, shadow, vignette, TF, W, H
 COUCH = C('#c0563f'); COUCH_D = C('#9c4231'); CUSH = C('#d8694f')
 
 
+COUCH_DY = 110
+
+
 def couch_back(c):
+    c.save(); c.translate(0, COUCH_DY)
     r = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(130, 1080, 950, 1390), 60, 60)
     c.drawRRect(r, fillp(COUCH)); c.drawRRect(r, strokep(7))
     for x0 in (170, 545):
         rr = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(x0, 1110, x0 + 365, 1370), 40, 40)
         c.drawRRect(rr, fillp(CUSH)); c.drawRRect(rr, strokep(5))
         c.drawCircle(x0 + 182, 1230, 6, fillp(COUCH_D))
+    c.restore()
 
 
 def couch_front(c):
+    c.save(); c.translate(0, COUCH_DY)
     seat = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(120, 1390, 960, 1560), 34, 34)
     c.drawRRect(seat, fillp(CUSH)); c.drawRRect(seat, strokep(7))
     c.drawLine(540, 1395, 540, 1555, strokep(5))
@@ -26,6 +32,7 @@ def couch_front(c):
     for x0, x1 in ((40, 190), (890, 1040)):
         arm = skia.RRect.MakeRectXY(skia.Rect.MakeLTRB(x0, 1250, x1, 1640), 50, 50)
         c.drawRRect(arm, fillp(COUCH)); c.drawRRect(arm, strokep(7))
+    c.restore()
 
 
 def pizza_box(c, x, y, s=1.0, rot=0.0, open_=0.0):

@@ -115,6 +115,8 @@ WHIPS = [(C_DOOR, C_DOOR + 0.22), (C_BACK, C_BACK + 0.22)]
 
 def camera(t):
     cx, cy, h = cam.at(t)
+    if h >= 1100:                                   # wide shots show the whole seated bodies
+        cy += 0.12 * h; h *= 1.15
     p = 1.0
     for t0, a in PUNCH:
         if t >= t0: p += a * math.exp(-(t - t0) / 0.12) * min(1, (t - t0) / 0.05 + 0.3)
@@ -434,12 +436,10 @@ def draw_frame(c, t):
     draw_room(c)
     front_door(c, tt)
     couch_back(c)
-    c.save(); c.clipRect(skia.Rect.MakeLTRB(-500, -500, 2000, 1560))
+    couch_front(c)
     place_char(c, linda, linda_state(tt), LX, LY, LS, 1)
     linda_phone(c, tt)
     place_char(c, mike, mike_state(tt), MX, mike_y(tt), MS, -1)
-    c.restore()
-    couch_front(c)
     if tt >= C_BACK:                                                    # Linda's sweat
         a = tt - C_BACK
         for k, (dx, dy, s0) in enumerate(((-150, -330, 0.9), (-170, -250, 0.7), (60, -360, 0.6))):
