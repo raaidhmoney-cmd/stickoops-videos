@@ -971,6 +971,10 @@
    "trends": "YouTube search (US, last 30 days, top by views): the winning couple-comedy title shape is 'When She Says/Asks ___ 💀' (Do I look fat / She's not hungry / Wife asks about your ex / Wife starts an argument) - relatable everyday line + skull emoji; stick-figure 'animation meme' POV channels (Famous Mr Stick) post daily; common tags #couplecomedy #marriedlife #relationshiphumor #animationmeme #relatable. View counts not read: YouTube API quota exhausted until 13:30 Colombo.",
    "skip": "Known: Ep2 FB lost 16% at 4-6 s on a slow line with a pause; IG skip 28%, avg 15 s of 25 s -> new eps are 12-16 s with no pause >0.3 s early and the first laugh by ~5 s. YouTube: 0 impressions (distribution, not content).",
    "fixes": "Ep4 title -> 'When She Says \"I Don't Care\" 💀', Ep6 -> 'When She Records Your Snoring 💀' (Ep5 already 'When She Says \"I'm Fine\"'); trend hashtags added to Ep4-6 descriptions/captions; Ep7-9 built on the 'When she ___' relatable frame."
+  },
+  {
+   "date": "2026-12-21 14:35",
+   "youtube_diagnosis": "Channel UCXHIuTQVuYRxW3shnrk-Syg has only 2 live Shorts (Ep2 15 Dec, Ep3 16 Dec), none since: 5 days with no upload. Both public, processed, not for kids, no restrictions; 1 view each, channel views 0, 1 subscriber. 3 uploads were deleted on 15 Dec. Channel title shows 'Stijiiijj' (handle @stickoops-0o0-x) - looks like junk to viewers; title cannot be changed via API, user must rename in the YouTube app. Instagram gets views because new IG accounts get test reach faster. Fix: daily uploads 22-27 Dec on this channel only, rename channel to StickOops, no deletes/re-uploads, judge each Short after 48 h with Studio 'Shown in feed'."
   }
  ]
 }
