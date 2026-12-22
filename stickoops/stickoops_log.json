@@ -985,6 +985,56 @@
   {
    "date": "2026-12-21 14:35",
    "youtube_diagnosis": "Channel UCXHIuTQVuYRxW3shnrk-Syg has only 2 live Shorts (Ep2 15 Dec, Ep3 16 Dec), none since: 5 days with no upload. Both public, processed, not for kids, no restrictions; 1 view each, channel views 0, 1 subscriber. 3 uploads were deleted on 15 Dec. Channel title shows 'Stijiiijj' (handle @stickoops-0o0-x) - looks like junk to viewers; title cannot be changed via API, user must rename in the YouTube app. Instagram gets views because new IG accounts get test reach faster. Fix: daily uploads 22-27 Dec on this channel only, rename channel to StickOops, no deletes/re-uploads, judge each Short after 48 h with Studio 'Shown in feed'."
+  },
+  {
+   "date": "2026-12-22 07:30",
+   "instagram": {
+    "ep2": {
+     "views": 2036,
+     "reach": 1440,
+     "skip_3s": 28.2,
+     "avg_watch_s": 15.2,
+     "len_s": 25,
+     "shares": 8,
+     "saves": 2,
+     "likes": 28,
+     "comments": 0
+    },
+    "ep3": {
+     "views": 4712,
+     "reach": 2796,
+     "skip_3s": 27.0,
+     "avg_watch_s": 15.7,
+     "len_s": 19,
+     "shares": 1,
+     "saves": 2,
+     "likes": 48,
+     "comments": 0,
+     "note": "posted 21 Dec, still growing"
+    },
+    "ep4": {
+     "views": 1097,
+     "reach": 211,
+     "skip_3s": 10.1,
+     "avg_watch_s": 10.1,
+     "len_s": 16.2,
+     "note": "1.5 h old; views 5x reach = people rewatch/loop"
+    }
+   },
+   "youtube": "Analytics: 0 views in the period (Ep2 1 sub). Data API quota exhausted until 13:30 Colombo, so no trend search and Ep4 YouTube upload delayed to 13:35.",
+   "facebook": "not read today",
+   "findings": [
+    "Ep4 hook (starts mid-argument, relatable 'I don't care') cut the 3-s skip from ~27% to 10% - the relatable everyday-couple opening works best so far.",
+    "Ep3 is the best performer: 19 s long, kept ~83% of the video on average; shorter videos hold better than the 25 s Ep2 (61%).",
+    "0 comments on every reel - the 'comment 1 or 2' question gets nothing; the comment prompt must be on screen inside the video, not only in the caption.",
+    "Shares are low (8, 1, 0); Ep2 got most shares (family-secret twist)."
+   ],
+   "next_week_rules": [
+    "Open mid-argument on a relatable everyday couple/family moment (Ep4 style) - aim skip < 15%.",
+    "Keep videos 15-19 s.",
+    "Put a one-line comment question on screen in the last second."
+   ],
+   "fix_applied": "none to queued videos today (nothing data-driven to change before Ep10)"
   }
  ],
  "analysis_spec": {
@@ -1003,6 +1053,7 @@
   "Uploading then deleting videos (3 deleted 15 Dec) - never delete or re-upload.",
   "Junk channel name 'Stijiiijj' - must read StickOops.",
   "Posting with a stale account id - list connections and check the username/page first.",
-  "End card held 1.3 s after the punchline - viewers swipe before the video ends (hurts 'viewed to the end' and loops). Keep the end card <= 0.8 s. Fixed on the queued 22-27 Dec videos on 21 Dec 22:40."
+  "End card held 1.3 s after the punchline - viewers swipe before the video ends (hurts 'viewed to the end' and loops). Keep the end card <= 0.8 s. Fixed on the queued 22-27 Dec videos on 21 Dec 22:40.",
+  "A slow or non-relatable first 3 s (Ep2/Ep3 lost ~27% in the first 3 s; Ep4's mid-argument relatable opening lost only 10%)."
  ]
 }
