@@ -1091,6 +1091,7 @@
   "seen": "2026-12-23 00:08 Colombo, StickOops page Creator Dashboard weekly tasks: 10 reels (2 done), 21 public posts (2 done), 14 stories (0), reply to 5 comments (0).",
   "done": "Scheduled 3 photo posts (ep02/ep03/ep04 covers, comment-prompt captions) at 15:00 UTC on 23, 24, 25 Dec: ids 122105041329587779, 122105041347587779, 122105041317587779.",
   "not_done": "No comments exist on the page, so no replies (and replies must be Reels, never plain text). 21 posts / 14 stories not forced: filler would be spam. Daily Reels = 7 a week.",
-  "idea": "Optional: add one photo story of the day's cover to each daily posting task."
+  "idea": "Optional: add one photo story of the day's cover to each daily posting task.",
+  "stories": "Tested 23 Dec 00:15: FACEBOOK_UPLOAD_PHOTOS_BATCH (published false, photo_urls) -> FACEBOOK_PUBLISH_PAGE_PHOTO_STORY works (ep04 cover story post_id 1491887716441015). Added as an EXTRA step to the 5 daily posting tasks (23-27 Dec)."
  }
 }
