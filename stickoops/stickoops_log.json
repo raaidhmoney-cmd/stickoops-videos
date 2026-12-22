@@ -1086,5 +1086,11 @@
   "what": "Next week (from 28 Dec) the user starts the work: 7 Shorts + 1 long video under 2 minutes (16:9). Nothing is made before he says start.",
   "how": "Before each video: use research_dec22.md rules + never_repeat + pre_post_viewer_test. Viewer test before every post. Aim: low 3-s skip, likes/shares.",
   "note": "Earlier rule 'Shorts only until 1 Jan': long video goes out on/after 2 Jan unless the user says otherwise."
+ },
+ "fb_creator_dashboard_23dec": {
+  "seen": "2026-12-23 00:08 Colombo, StickOops page Creator Dashboard weekly tasks: 10 reels (2 done), 21 public posts (2 done), 14 stories (0), reply to 5 comments (0).",
+  "done": "Scheduled 3 photo posts (ep02/ep03/ep04 covers, comment-prompt captions) at 15:00 UTC on 23, 24, 25 Dec: ids 122105041329587779, 122105041347587779, 122105041317587779.",
+  "not_done": "No comments exist on the page, so no replies (and replies must be Reels, never plain text). 21 posts / 14 stories not forced: filler would be spam. Daily Reels = 7 a week.",
+  "idea": "Optional: add one photo story of the day's cover to each daily posting task."
  }
 }
