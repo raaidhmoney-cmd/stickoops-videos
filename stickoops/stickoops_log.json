@@ -562,10 +562,33 @@
    ],
    "ig_caption": "\"Biggest failure of your life?\" \"My marriage.\" ...wrong answer for this interview 💀\n\nWorse move: 1) marrying for money 2) saying it in the interview? Comment 1 or 2 👇\nTag someone who married for money.\n\n▶️ Full series on YouTube: @stickoops-0o0-x\n\nFollow @stickoops_0o0 for a new dark twist every day\n#darkhumor #darkcomedy #adultcartoon #animationmeme #plottwist",
    "fb_description": "\"Biggest failure of your life?\" \"My marriage.\" ...wrong answer for this interview 💀\n\nWorse move: 1) marrying for money 2) saying it in the interview? Comment 1 or 2 👇\nTag someone who married for money.\n\n▶️ Full series on YouTube: @stickoops-0o0-x\n\nFollow for a new dark twist every day\n#darkhumor #darkcomedy #adultcartoon #animationmeme #plottwist",
-   "youtube": "pending",
-   "instagram": "pending",
-   "facebook": "pending",
-   "notes": "NEW STYLE (user 21 Dec): office, Boss + Applicant, interview format, twist 'You, sir.' -> 'You're fired. And divorced.' 15.2 s."
+   "youtube": {
+    "status": "quotaExceeded 06:32 Colombo; retry scheduled 13:35 Colombo (trigger trig_01L52fuFRVaLWUg9wNBWFvcC)"
+   },
+   "instagram": {
+    "status": "posted 2026-12-23 06:32 Colombo",
+    "media_id": "17938868397241288",
+    "link": "https://www.instagram.com/reel/DhRZqvZu6R9/"
+   },
+   "facebook": {
+    "status": "posted 2026-12-23 06:32 Colombo",
+    "video_id": "4831571563779472",
+    "link": "https://www.facebook.com/reel/4831571563779472/",
+    "story_post_id": "3273107416353584"
+   },
+   "notes": "NEW STYLE (user 21 Dec): office, Boss + Applicant, interview format, twist 'You, sir.' -> 'You're fired. And divorced.' 15.2 s.",
+   "viewer_test": {
+    "skip": "low risk: problem visible in frame 1, first line by 0.5 s",
+    "watch": "yes: twist FIRED/DIVORCED in last 3 s",
+    "share": "tag-someone line at the end",
+    "like": "comment 1 or 2 prompt in caption",
+    "soft_fails": [
+     "generic hook label THE JOB INTERVIEW",
+     "eyes half closed (sleepy look)",
+     "peak audio 0.0 dB (watch for clipping)"
+    ],
+    "hard_fails": []
+   }
   },
   {
    "ep": 11,
