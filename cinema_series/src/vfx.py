@@ -1,6 +1,7 @@
 """Voice treatment: every line sits in the room it is spoken in. (t0,t1,kind,amount)"""
 import numpy as np
 W=dict(
+ war=[(0,99,'room',.09),(18.9,20.2,'echo',.28),(29.2,31.95,'hall',.22),(57.0,58.0,'room',.10)],
  fake=[(0,99,'hall',.13),(8.75,11.0,'muffle',2700),(24.3,25.2,'echo',.34),(27.2,27.9,'hall',.40)],
  lotto=[(0,99,'room',.10),(15.7,16.8,'echo',.30),(21.6,23.2,'hall',.24)],
  am3=[(0,99,'room',.09),(8.85,13.05,'muffle',4600),(14.95,16.1,'echo',.26)],

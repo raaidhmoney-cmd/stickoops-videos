@@ -1293,6 +1293,24 @@
   "style": "Mike rebuilt from the user drawing, Linda same line style; female narrator af_heart; centred word captions, no speech boxes; 20-30 s; twist plus topper; question on the last frame",
   "checks": "captions must not carry over a cut or cover a face; view frames of every shot; transcribe the final mix; a shot continued after a camera move must keep its own clock (Mike jumped twice in a test render)",
   "edit_rules": "24 Dec, user on Fake Death: edit was weak, coffin looked like it stood upright, motion not lifelike. Always: about one picture change per 0.6-0.8 s with close-ups, inserts and reactions cut on words; whip/zoom moves with sound; captions land word by word; objects obey gravity (a coffin lies on a table); natural motion layer (breath, eye darts, uneven blinks, weight, overshoot and settle); keep the character design unchanged",
-  "brand": "User, 24 Dec: build a fan base through our own editing, comedy, voice effects and colour. Every film: kit.grade look, vfx.py voice rooms, live word captions, natural motion, twist plus topper, question on the last frame, Biscuit the dog hidden somewhere"
+  "brand": "User, 24 Dec: build a fan base through our own editing, comedy, voice effects and colour. Every film: kit.grade look, vfx.py voice rooms, live word captions, natural motion, twist plus topper, question on the last frame, Biscuit the dog hidden somewhere",
+  "one_minute_film": {
+   "file": "cinema_series/final/8_Blanket_War_1min.mp4",
+   "title_idea": "Every marriage has one war: the blanket",
+   "seconds": 60,
+   "status": "DRAFT - not posted, waiting for the owner",
+   "made": "2026-12-24",
+   "analysis": [
+    "Our first 7 films cut every 0.45-0.74 s on average: too fast to read the acting",
+    "A narrator told the story instead of the characters acting it",
+    "Answer: one bed, 2-5 s shots, held reactions, 3 short narrator lines, a real cloth simulation as the signature look"
+   ],
+   "checks": [
+    "1800 frames 1080x1920",
+    "all words verified by speech-to-text",
+    "contact sheets viewed"
+   ],
+   "rule": "Use this pace and acting style for the next films"
+  }
  }
 }
