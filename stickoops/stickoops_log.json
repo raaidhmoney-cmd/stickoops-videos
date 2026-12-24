@@ -1310,7 +1310,9 @@
     "all words verified by speech-to-text",
     "contact sheets viewed"
    ],
-   "rule": "Use this pace and acting style for the next films"
+   "rule": "Use this pace and acting style for the next films",
+   "wide_file": "cinema_series/final/8_Blanket_War_16x9.mp4",
+   "wide": "1920x1080, asked by the owner 24 Dec 19:05; recomposed (own cameras, room, floor falls), not a crop. Render with WIDE=1. DRAFT, not posted"
   }
  }
 }

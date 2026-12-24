@@ -3,7 +3,7 @@ import json,sys
 from am3film import *
 import kit as KT, rig as RG, warsim as WS
 sys.path.insert(0,'/home/claude/toonml/war'); import clothpy as CP
-TL=json.load(open('/home/claude/toonml/war/tl.json')); D=TL['D']; SIM=np.load('/home/claude/toonml/war/sim.npy',mmap_mode='r')
+TL=json.load(open('/home/claude/toonml/war/tl.json')); D=TL['D']; SIM=np.load(WS.SIMF,mmap_mode='r'); WIDE=W>H
 LN='#050505'; NX,NY=CP.NX,CP.NY; SC_=.86; YM,YL=1500,1530
 _limb=RG.limb; RG.limb=lambda c,a,h,*k,**q:(a,0) if h is None else _limb(c,a,h,*k,**q)
 def st(t,K,d=.12):
@@ -40,8 +40,11 @@ def lindaN(c,p,t):
     c.restore()
 # ------------------------------------------------ the bed from above
 def bedn(c,r):
-    for y in range(-240,2700,120): c.drawRect(skia.Rect.MakeLTRB(-420,y,1500,y+120),pt(('#3a2c6a','#423277','#36285f')[(y//120)%3])); c.drawLine(-420,y,1500,y,pt('#1b1238',1,StrokeWidth=7)); [c.drawLine(x+(y//120)%3*190,y,x+(y//120)%3*190,y+120,pt('#1b1238',1,StrokeWidth=6)) for x in range(-420,1500,430)]
+    floor_(c,-420,1500); bedbody(c,r); vign(c,'#04041c',.45)
+def floor_(c,X0,X1):
+    for y in range(-240,2700,120): c.drawRect(skia.Rect.MakeLTRB(X0,y,X1,y+120),pt(('#3a2c6a','#423277','#36285f')[(y//120)%3])); c.drawLine(X0,y,X1,y,pt('#1b1238',1,StrokeWidth=7)); [c.drawLine(x+(y//120)%3*190,y,x+(y//120)%3*190,y+120,pt('#1b1238',1,StrokeWidth=6)) for x in range(X0,X1,430)]
     c.drawOval(skia.Rect.MakeLTRB(-260,1500,1340,2560),pt(LN)); [c.drawOval(skia.Rect.MakeLTRB(-260+k,1500+k*.8,1340-k,2560-k*.8),pt(cc)) for k,cc in ((16,'#c9598f'),(70,'#ffd9a0'),(96,'#c9598f'),(190,'#a84378'),(204,'#c9598f'))]
+def bedbody(c,r):
     c.drawRoundRect(skia.Rect.MakeLTRB(-20,170,1130,2030),50,50,blur(pt('#05031a',.7),34)); rr(c,4,96,1072,170,46,'#7d4f34',LN,17); [rr(c,40+q*170,126,150,96,26,'#96623f','#5a341f',7) for q in range(6)]
     q=skia.Rect.MakeLTRB(34,214,1046,1986); c.drawRoundRect(q,44,44,skia.Paint(Shader=lin((0,214),(0,1986),['#f4f3fd','#dcdbf3','#c7c6e8']),AntiAlias=True)); c.drawRoundRect(q,44,44,pt(LN,1,Style=skia.Paint.kStroke_Style,StrokeWidth=17))
     for k in range(26):      # a slept-in sheet
@@ -49,14 +52,37 @@ def bedn(c,r):
     for x in (66,556):
         z=cub([(x,330),(x+20,246),(x+110,262),(x+200,256),(x+300,244),(x+420,250),(x+424,340),(x+406,480),(x+424,560),(x+404,646),(x+300,632),(x+200,626),(x+100,642),(x+14,642),(x+12,540),(x,330)],True); c.drawPath(z,blur(pt('#5f5aa0',.55),16)); c.drawPath(z,skia.Paint(Shader=rad((x+190,410),330,['#ffffff','#f3f1ff','#c9c6ea'],[0,.55,1]),AntiAlias=True)); S(c,z,14)
         for a_,b_ in (((x+30,300),(x+96,340)),((x+392,300),(x+330,342)),((x+30,600),(x+100,560)),((x+392,602),(x+330,560))): S(c,quad(a_,((a_[0]+b_[0])/2,(a_[1]+b_[1])/2-10),b_),7,'#a5a1d2')
-    vign(c,'#04041c',.45)
+def stand_(c,x,side):
+    c.drawRoundRect(skia.Rect.MakeXYWH(x-24,250,350,330),26,26,blur(pt('#05031a',.6),24)); rr(c,x,220,310,310,22,'#7d4f34',LN,15); rr(c,x+22,242,266,266,14,'#96623f','#5a341f',7)
+    lx_=x+112 if side<0 else x+198; [c.drawCircle(lx_,336,q,pt(cc)) for q,cc in ((104,LN),(90,'#ffd98a'),(60,'#fff0c4'),(24,'#ffffff'))]; [L(c,lx_+62*math.cos(q),336+62*math.sin(q),lx_+88*math.cos(q),336+88*math.sin(q),5,'#d9a650') for q in np.linspace(0,6.28,17)]
+    if side<0: rr(c,x+190,400,96,110,10,'#e8437a',LN,10); rr(c,x+204,414,68,82,6,'#ff7fae'); heart(c,x+238,452,.55)
+    else: c.drawCircle(x+70,440,46,pt(LN)); c.drawCircle(x+70,440,35,pt('#bfe6ff')); c.drawCircle(x+60,430,12,pt('#ffffff')); c.save(); c.translate(x+190,474); c.rotate(-14); rr(c,-32,-26,104,56,12,'#1d1a26',LN,8); c.restore()
+def slip_(c,x,y,r,cc,cd):
+    for q in (0,1): c.save(); c.translate(x+q*92,y+q*26); c.rotate(r+q*16); c.drawOval(skia.Rect.MakeXYWH(-40,-84,84,176),blur(pt('#05031a',.6),10)); z=cub([(0,-88),(44,-84),(46,-10),(34,40),(30,92),(-30,92),(-34,40),(-46,-10),(-44,-84),(0,-88)],True); F(c,z,cd); S(c,z,13); z=cub([(0,-90),(50,-86),(50,-20),(38,6),(10,-8),(-10,-8),(-38,6),(-50,-20),(-50,-86),(0,-90)],True); F(c,z,cc); S(c,z,12); c.drawCircle(0,-46,14,pt('#ffffff',.85)); c.restore()
+def bednw(c,r):
+    for q,x in enumerate(range(-960,2080,150)):
+        cc=('#6a4468','#754c70','#613e62','#704769')[(q*3)%4]; c.drawRect(skia.Rect.MakeXYWH(x,60,150,2300),pt(cc))
+        for k in range(7): x0=x+14+r.random()*122; y0=60+r.random()*2100; l=r.uniform(160,520); S(c,quad((x0,y0),(x0+r.uniform(-9,9),y0+l/2),(x0+r.uniform(-4,4),y0+l)),4,col('#3b2142',.45))
+        for y in range(60+(q*37%5)*230,2400,1150): c.drawLine(x,y,x+150,y,pt('#2a1533',1,StrokeWidth=7)); [c.drawCircle(x+xx,y+yy,5,pt('#2a1533')) for xx in (24,126) for yy in (-20,20)]
+        c.drawLine(x,60,x,2400,pt('#2a1533',1,StrokeWidth=7)); c.drawLine(x+6,60,x+6,2400,pt('#9a6c92',.5,StrokeWidth=4))
+    c.drawOval(skia.Rect.MakeLTRB(-430,1500,1510,2560),pt(LN)); [c.drawOval(skia.Rect.MakeLTRB(-430+k,1500+k*.7,1510-k,2560-k*.7),pt(cc)) for k,cc in ((16,'#c9598f'),(80,'#ffd9a0'),(108,'#c9598f'),(210,'#a84378'),(226,'#c9598f'))]
+    stand_(c,-370,-1); stand_(c,1140,1); slip_(c,-250,1010,-18,'#ff8fb8','#ffd3e2'); slip_(c,1270,1560,20,'#5aa0e0','#a9d2f5'); bedbody(c,r); glow(c,1338,336,620,'#ffb45c',.50); glow(c,-258,336,420,'#ffb45c',.26)
+    c.drawPaint(skia.Paint(Shader=rad((540,1000),1900,[('#04041c',0),('#04041c',0),('#04041c',.62)],[0,.5,1])))
+if WIDE: from sets import surf; Lo.SETS['bednw']=surf(bednw,3000,2300,1.35,960,-60)
+BX,BY=-330,1690
+def basket(c,t):
+    c.drawOval(skia.Rect.MakeXYWH(BX-235,BY-60,480,210),blur(pt('#05031a',.7),20)); [c.drawOval(skia.Rect.MakeXYWH(BX-a_,BY-b_,2*a_,2*b_),pt(cc)) for a_,b_,cc in ((225,104,LN),(210,90,'#8a5a34'),(176,64,'#e3263e'),(160,52,'#ff6f7d'))]
+    if t<48.9:
+        e=st(t,[(0,0),(1.0,.3),(3,0),(14.60,1),(17,.6),(18.7,1),(21,.4),(23.3,.9),(24.9,1),(29,.8),(36.02,1),(40,.6)]); up=9*math.exp(-6*max(0,t-14.6))*(t>14.6)+14*math.exp(-6*max(0,t-36.02))*(t>36.02)
+        lit(c,dog,DG(eye=e,px=.8,py=-.6,hr=4*math.sin(t*1.3),brow=14 if e>.7 else 0,tail=0,mouth='yuck' if 24.9<t<28.5 else 'flat'),t,BX-15,BY+118-up*3,.46,False,side=1,a=.3,feet=False)
+    z=cub([(BX-222,BY+6),(BX-214,BY+128),(BX-90,BY+150),(BX,BY+150),(BX+90,BY+150),(BX+214,BY+128),(BX+222,BY+6),(BX+150,BY+74),(BX-150,BY+74),(BX-222,BY+6)],True); F(c,z,'#a8703f'); S(c,z,15); [S(c,quad((BX-170+q*56,BY+62),(BX-150+q*56,BY+92),(BX-172+q*56,BY+122)),8,'#6d4224') for q in range(7)]
 Lo.bedn=bedn
 _im=[None]
 def Cw(p): cx,cy=OVC; k=1+p[2]*.00042; return (cx+(p[0]-cx)*k,cy+(p[1]-cy)*k)
 OVC=[540,960]
 def P3(t): i=min(int(t*FPS),len(SIM)-2); u=t*FPS-i; return SIM[i]*(1-u)+SIM[i+1]*u
 def cloth(c,t,sh=1):
-    pos=P3(t); m=c.getTotalMatrix(); M=(m.getScaleX(),m.getSkewX(),m.getTranslateX(),m.getSkewY(),m.getScaleY(),m.getTranslateY()); im,mask=CP.draw(pos,M,WS.CUTJ if t>=WS.RIP else None); z=math.hypot(M[0],M[3]); c.save(); c.resetMatrix()
+    pos=P3(t); m=c.getTotalMatrix(); M=(m.getScaleX(),m.getSkewX(),m.getTranslateX(),m.getSkewY(),m.getScaleY(),m.getTranslateY()); im,mask=CP.draw(pos,M,WS.CUTJ if t>=WS.RIP else None,W,H); z=math.hypot(M[0],M[3]); c.save(); c.resetMatrix()
     q=cv2.resize(mask,(W//4,H//4),interpolation=cv2.INTER_AREA); q=cv2.GaussianBlur(cv2.dilate(q,np.ones((3,3))),(0,0),5.0*z); a=np.zeros((H//4,W//4,4),np.uint8); a[...,3]=(q*.55).astype(np.uint8); a[...,2]=a[...,3]//9
     c.drawImageRect(skia.Image.fromarray(a.copy(),colorType=skia.kRGBA_8888_ColorType,copy=True),skia.Rect.MakeXYWH(-14*z,20*z,W,H),LQ); c.restore()
     if t>=WS.RIP:            # loose threads on the torn edge
@@ -151,7 +177,7 @@ def after_rip(c,t):
         if q%2: feather(c,x,y,q*40+80*math.sin(a*2.4+q),cl(3.0-a),.75+.1*(q%3))
         else: S(c,quad((x,y),(x+14*math.sin(q+a*4),y+16),(x+4,y+34)),7,('#d3293f','#f6d9ae','#4a1a42')[q%3])
 def room_(c,t):
-    im,b,r=Lo.st('bedn'); c.drawImageRect(im,r,LQ)
+    im,b,r=Lo.st('bednw' if WIDE else 'bedn'); c.drawImageRect(im,r,LQ)
 def dogm(c,t):
     if not 48.9<t<53.1: return
     g=(P3(t)[WS.GR[25][2]+WS.GR[26][2]].mean(0)); up=bk(seg(t,49.0,49.35),1.2); s_=.82; jerk=sum(math.exp(-9*max(0,t-q))*(t>q) for q in (50.35,51.15))
@@ -164,14 +190,14 @@ def bedf(c,t,a,d):
         c.drawOval(skia.Rect.MakeXYWH(X-190,yM-820,390,360),blur(pt('#3a3580',.45),24)); c.save(); turn_(c,X,yM,mr); lit(c,mikeN,mp,t,X,yM,SC_,True,a=.34,**kw); c.restore()
     def L_():
         c.drawOval(skia.Rect.MakeXYWH(Y-190,YL-830,390,360),blur(pt('#3a3580',.45),24)); c.save(); turn_(c,Y,YL,lr); lit(c,lindaN,lp,t,Y,YL,SC_,False,a=.32,**kw); c.restore()
-    M_(); L_(); pos=cloth(c,t)
+    WIDE and basket(c,t); M_(); L_(); pos=cloth(c,t)
     if 23.9<t<27.2: gas(c,t)
     f=WS.foot(t)
     if f:
         k=ez(seg(t,16.95,17.2))*(1-ez(seg(t,18.9,19.0))); c.drawCircle(f,1460,250,skia.Paint(Shader=rad((f,1460),250,[('#8fe0ff',.95*k),('#4fb4ff',.5*k),('#4fb4ff',0)],[0,.45,1]),BlendMode=skia.BlendMode.kScreen)); [flake(c,f+150*math.cos(q*1.3+t*2)*(.5+.5*math.sin(q*2+t)),1460+130*math.sin(q*1.9+t*1.7),20+q%3*8,k) for q in range(7)]
         S(c,quad((f-46,1500),(f-60,1430),(f-20,1404)),12,col(LN,.8*k)); [c.drawCircle(f-34+q*22,1400-8*math.sin(q*.9),12-q,pt(LN,.8*k)) for q in range(4)]
     arms(c,t,'L',pos,Y,YL,False,lr); arms(c,t,'M',pos,X,yM,True,mr)
-    if 15.30<t<16.35:        # a hand finds the edge of the mattress
+    if 15.30<t<16.35 and not WIDE:        # a hand finds the edge of the mattress
         k=bk(seg(t,15.30,15.42),1.5)*(1-seg(t,16.2,16.35)); hx_=lerp(1230,1004,k); hh,aa=_limb(c,(1240,1290),(hx_,1150),190,190,-1,13); hand(c,hh,aa,'open',sc=1.5)
     if 18.60<t<20.2:         # the shock
         k=1-seg(t,19.7,20.2); [ (lambda r1,r2,an:S(c,skia.Path().moveTo(Y+r1*math.cos(an),760+r1*math.sin(an)).lineTo(Y+r2*math.cos(an),760+r2*math.sin(an)),14,col('#c9f0ff',k)))(290+14*math.sin(t*50+q),360+30*math.sin(t*37+q*2),q*.42) for q in range(15)]
@@ -186,17 +212,18 @@ def bedf(c,t,a,d):
         zz(c,t,120,590,.9,46.4,-1); zz(c,t+.5,960,590,.9,46.8); [heart(c,540+60*math.sin(q*2+t*2),430-190*((t*.45+q/3)%1),1.0+.5*(q%2),math.sin(math.pi*((t*.45+q/3)%1))) for q in range(3) if t-46.5>q*.6]
     if 36.0<=t<38.24: after_rip(c,t)
     dogm(c,t); c.restore()
-    k=.46 if t<29 or t>38.2 else .40; lamp3(c,t,k)
-    if 29.1<t<36.0: c.drawPaint(skia.Paint(Shader=rad((540,900),1200,[('#ff3a1e',0),('#ff3a1e',.10+.16*WS.strain(t)),('#7a0a12',.32+.18*WS.strain(t))],[0,.6,1])))
+    k=.46 if t<29 or t>38.2 else .40; c.save(); c.scale(W/1080,H/1920); lamp3(c,t,k); c.restore()
+    if 29.1<t<36.0: c.save(); c.scale(W/1080,H/1920); c.drawPaint(skia.Paint(Shader=rad((540,900),1200,[('#ff3a1e',0),('#ff3a1e',.10+.16*WS.strain(t)),('#7a0a12',.32+.18*WS.strain(t))],[0,.6,1]))); c.restore()
     if 36.0<=t<37.0:         # RIIIP
-        a_=t-36.0; k=bk(cl(a_/.12),2.2); o=1-seg(t,36.75,37.0); c.saveLayer(None,skia.Paint(Alphaf=o)); c.save(); c.translate(540+9*math.sin(a_*90)*(1-cl(a_/.5)),880); c.rotate(-7); c.scale(k,k); w='RIIIIIP!'; f_=skia.Font(TF,250); x=-f_.measureText(w)/2*.86
+        a_=t-36.0; k=bk(cl(a_/.12),2.2); o=1-seg(t,36.75,37.0); c.saveLayer(None,skia.Paint(Alphaf=o)); c.save(); c.translate(W/2+9*math.sin(a_*90)*(1-cl(a_/.5)),880 if not WIDE else 500); c.rotate(-7); c.scale(k,k); w='RIIIIIP!'; f_=skia.Font(TF,250); x=-f_.measureText(w)/2*.86
         for q,ch in enumerate(w): wd=f_.measureText(ch); text(c,ch,x+wd/2,(-26 if q%2 else 22)+60,250,'#ffe14a' if q%2 else '#ffffff',LN,54,sh=14); x+=wd*.86
         c.restore(); c.restore()
 def clk4(c,t,a,d):
-    im,b,r=Lo.st('night_'); c.save(); cam(c,540,900,1.4,0); c.drawImageRect(b,r,LQ); c.restore(); c.drawPaint(pt('#04041c',.35)); z=lerp(1,1.10,ez(a/d)); on=a>.42; c.save(); c.translate(540,800); c.rotate(-2+2*math.sin(a*60)*max(0,.5-abs(a-.5))); c.scale(z,z); glow(c,0,0,820,'#ff3b4e',.45); c.drawOval(skia.Rect.MakeXYWH(-430,230,860,90),blur(pt('#04041c',.8),18)); rr(c,-450,-230,900,470,70,'#2b2440',LN,20); rr(c,-390,-170,780,340,36,'#12060c',LN,14); s_='4:00' if on else '3:59'
+    im,b,r=Lo.st('night_'); c.save(); cam(c,540,900 if not WIDE else 700,1.4,0); c.drawImageRect(b,r,LQ); c.restore(); c.drawPaint(pt('#04041c',.35)); z=lerp(1,1.10,ez(a/d)); on=a>.42; c.save(); c.translate(W/2,800 if not WIDE else 430); WIDE and c.scale(.86,.86); c.rotate(-2+2*math.sin(a*60)*max(0,.5-abs(a-.5))); c.scale(z,z); glow(c,0,0,820,'#ff3b4e',.45); c.drawOval(skia.Rect.MakeXYWH(-430,230,860,90),blur(pt('#04041c',.8),18)); rr(c,-450,-230,900,470,70,'#2b2440',LN,20); rr(c,-390,-170,780,340,36,'#12060c',LN,14); s_='4:00' if on else '3:59'
     c.saveLayer(None,skia.Paint(ImageFilter=skia.ImageFilters.Blur(22,22),Alphaf=.9)); text(c,s_,-60,108,300,'#ff3b4e',tf=TF2); c.restore(); text(c,s_,-60,108,300,'#ff6a72',tf=TF2); text(c,'AM',300,108,92,'#ff6a72',tf=TF2); [rr(c,x-50,236,100,50,14,'#2b2440',LN,14) for x in (-280,280)]; rr(c,-120,-276,240,50,20,'#c9d3dd',LN,13); c.restore()
 def fin(c,t,a,d):
     bedf(c,t,a,d); k=bk(cl((a-.10)/.18),1.1)
+    if a>.10 and WIDE: c.save(); c.translate(W/2,120); c.scale(k,k); f_=skia.Font(TF,126); w1_,w2_=f_.measureText('WHO STEALS'),f_.measureText('THE BLANKET?'); g_=44; x_=-(w1_+g_+w2_)/2; text(c,'WHO STEALS',x_+w1_/2,46,126,'#ffffff','#050505',34,sh=9); text(c,'THE BLANKET?',x_+w1_+g_+w2_/2,46,126,'#ffe14a','#050505',34,sh=9); c.restore(); return
     if a>.10: c.save(); c.translate(540,430); c.scale(k,k); text(c,'WHO STEALS',0,-60,132,'#ffffff','#050505',36,sh=9); text(c,'THE BLANKET?',0,86,146,'#ffe14a','#050505',38,sh=10); c.restore()
 WD_=(540,960,1.0,0)
 def mc(z,r=0,x=790,y=800,sy=740): return V(x,y,z,r,sy)
@@ -237,6 +264,10 @@ EDL_=[
 (55.62,'bed',mc(1.50,0,740),mc(1.72,0,745),'s','cut',1420),
 (56.98,'bed',lc(1.50,1,330),lc(1.66,0,330),'s','cut',1420),
 (58.02,'fin',V(560,860,1.02,0,900),V(580,850,1.09,0,900),'s','cut',1420)]
+if WIDE:
+    _m=lambda z,r=0,x=860: (x,780+80/z,z,r); _l=lambda z,r=0,x=215: (x,790+80/z,z,r); _q=lambda x,y,z,r=0:(x,y,z,r)
+    CAMS=[(_q(540,935,1.0),_q(545,945,1.05)),(_m(1.45,-2),_m(1.62,-1)),(_q(530,860,1.12),_q(520,860,1.22,-1)),(_l(1.45,2),_l(1.56,1)),(_m(1.55),_m(1.68)),(_q(550,975,.95),_q(555,960,1.0)),(_q(330,905,1.22,2),_q(330,905,1.32)),(_q(540,1035,.86),_q(540,985,.97)),(_q(730,1070,.78),_q(750,1060,.81)),(_m(1.35,3),_m(1.55)),(_q(600,1420,1.10),_q(430,1420,1.25)),(_l(1.22,-3),_l(1.55,2)),(_q(545,870,1.08),_q(545,870,1.18)),(_l(1.52,-2,280),_l(1.66,0,330)),(_q(565,1045,.86),_q(565,1015,.93)),(_m(1.40,2),_m(1.60,-1)),(_q(600,1010,.90),_q(590,995,.94)),(_l(1.42,2),_l(1.55)),(None,None),(_q(545,850,1.02),_q(545,850,1.15)),(_q(545,1005,.90),_q(545,965,1.0)),(_m(1.45,4),_m(1.60,1)),(_l(1.45,-4),_l(1.60,-1)),(_q(540,1130,1.3),_q(540,1150,1.9,3)),(_q(540,1110,.68),_q(540,1110,.70)),(_q(540,975,.92),_q(540,965,.96)),(_l(1.40,1),_l(1.55,-1)),(_q(545,870,1.05),_q(545,870,1.18)),(_q(540,965,.95),_q(540,935,1.02)),(_q(545,825,1.22,-1),_q(545,815,1.36,1)),(_q(540,1352,.66),_q(540,1345,.68)),(_q(545,930,1.0),_q(535,915,1.08)),(_m(1.45),_m(1.62)),(_l(1.42,1,260),_l(1.56,0,260)),(_q(540,805,.92),_q(550,800,.98))]
+    assert len(CAMS)==len(EDL_); EDL_=[(e[0],e[1],a_,b_,e[4],e[5],985) for e,(a_,b_) in zip(EDL_,CAMS)]
 def imp(t,q,g,k=5): return g*math.exp(-k*(t-q)) if t>=q else 0
 KT.setup(TL,EDL_,dict(bed=bedf,clk=clk4,fin=fin),{'war.','stealing','asleep.','freezing!','smell?','night.','serious.',"grandmother's.",'cuddle?','Fine.','another','when?','wedding.','Honey?'},
  shk=dict(bed=lambda t,a:imp(t,.48,12)+imp(t,14.52,14)+imp(t,15.02,34)+(imp(t,18.62,26,3) if t<19.92 else 0)+(3+2*math.sin(t*9) if 23.2<t<24.6 else 0)+imp(t,27.4,12)+(1+7*seg(t,33,36) if 32.6<t<36 else 0)+imp(t,36.0,40,4)+imp(t,36.62,26)+imp(t,50.35,10)+imp(t,51.15,12)),

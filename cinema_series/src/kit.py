@@ -88,12 +88,12 @@ def cap2(c,t):
         s0=ch[0][1]-.04 if i else -1; nx=CHK[i+1][0][1]-.05 if i+1<len(CHK) else 1e9; end=min(nx,ch[-1][2]+.30)
         end=min(end,CAPEND.get(ch[-1][0],1e9))
         if not(s0<=t<end): continue
-        ei=max(k for k in range(len(EDL)) if max(ch[0][1],0)>=ET[k]-.10); y=EDL[ei][6]; words=[w[0].upper().rstrip(',') for w in ch]; key=[w[0] in KEY for w in ch]; sz=136
+        ei=max(k for k in range(len(EDL)) if max(ch[0][1],0)>=ET[k]-.10); y=EDL[ei][6]; words=[w[0].upper().rstrip(',') for w in ch]; key=[w[0] in KEY for w in ch]; sz=136 if H>W else 112
         while True:
             f=skia.Font(TF,1); szs=[sz*(1.16 if k_ else .94) for k_ in key]; ws=[(f.setSize(q),f.measureText(w))[1] for q,w in zip(szs,words)]; sp=sz*.27; tot=sum(ws)+sp*(len(ws)-1)
             if tot<=960: break
             sz-=3
-        x=540-tot/2
+        x=W/2-tot/2
         for w,ww,q,k_,(rw,s,e_) in zip(words,ws,szs,key,ch):
             b=t-(s-.04) if (i or s>.15) else 1
             if b>=0:
@@ -119,8 +119,8 @@ def run(a,b,out):
     p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',out],stdin=subprocess.PIPE)
     for f in range(a,b): p.stdin.write(np.ascontiguousarray(frame(f/FPS)).tobytes())
     p.stdin.close(); assert p.wait()==0
-def sheet(ts,out,cols=8,w=300):
-    ims=[cv2.resize(frame(t)[:,:,::-1],(w,w*16//9),interpolation=cv2.INTER_AREA) for t in ts]
+def sheet(ts,out,cols=8 if H>W else 5,w=300 if H>W else 480):
+    ims=[cv2.resize(frame(t)[:,:,::-1],(w,w*H//W),interpolation=cv2.INTER_AREA) for t in ts]
     for im,t in zip(ims,ts): cv2.putText(im,f'{t:.2f}',(6,20),0,.55,(0,0,0),4); cv2.putText(im,f'{t:.2f}',(6,20),0,.55,(255,255,255),1)
     while len(ims)%cols: ims.append(np.zeros_like(ims[0]))
     cv2.imwrite(out,np.vstack([np.hstack(ims[i:i+cols]) for i in range(0,len(ims),cols)]))

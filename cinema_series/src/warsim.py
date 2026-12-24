@@ -1,6 +1,6 @@
 """choreography of the blanket: who holds it, where, when. Runs once, saves every frame"""
-import sys,math,numpy as np; sys.path.insert(0,'/home/claude/toonml/war'); import clothpy as C
-FPS=30; D=60.0; X0,Y0=25.5,1058.; NX,NY=C.NX,C.NY
+import sys,os,math,numpy as np; WIDE=bool(os.environ.get('WIDE')); sys.path.insert(0,'/home/claude/toonml/war'); import clothpy as C
+SIMF='/home/claude/toonml/war/sim%s.npy'%('_w' if WIDE else ''); FPS=30; D=60.0; X0,Y0=25.5,1058.; NX,NY=C.NX,C.NY
 cl=lambda x:0. if x<0 else 1. if x>1 else x
 ez=lambda x:(lambda x:x*x*(3-2*x))(cl(x)); eo=lambda x:1-(1-cl(x))**3
 def key(t,K):
@@ -37,8 +37,8 @@ GR=[
  (28.0,29.15,A(24,29,0,3),[(28.0,None),(28.3,300,1100,90),(99,300,1100,90)],.9),
  (31.0,36.0,A(11,16,0,3),[(31.0,None),(31.3,325,1110,110),(32.6,322,1110,110),(33.6,286,1105,120),(36.0,262,1100,130)],.75),
  (31.0,36.0,A(33,38,0,3),[(31.0,None),(31.3,768,1110,110),(32.6,772,1110,110),(33.6,810,1105,120),(36.0,836,1100,130)],.75),
- (36.0,36.55,A(11,16,0,3),[(36.0,None),(36.30,-60,1060,260),(36.55,-90,1080,150)],1.),
- (36.0,36.55,A(33,38,0,3),[(36.0,None),(36.30,1140,1060,260),(36.55,1170,1080,150)],1.),
+ (36.0,36.55,A(11,16,0,3),[(36.0,None),(36.30,-60,1060,260),(36.55,-90,1080,150)],1.) if not WIDE else (36.0,38.2,A(11,16,0,3),[(36.0,None),(36.28,-120,1020,260),(36.55,-400,1110,-60),(99,-400,1110,-60)],1.),
+ (36.0,36.55,A(33,38,0,3),[(36.0,None),(36.30,1140,1060,260),(36.55,1170,1080,150)],1.) if not WIDE else (36.0,38.2,A(33,38,0,3),[(36.0,None),(36.28,1200,1020,260),(36.55,1480,1110,-60),(99,1480,1110,-60)],1.),
  (38.35,41.2,A(11,16,0,3),[(38.35,None),(39.0,240,1110,120),(99,240,1110,90)],.9),
  (38.35,40.5,A(9,14,22,25),[(38.35,None),(39.05,240,1500,120),(99,240,1510,80)],.9),
  (38.55,41.2,A(33,38,0,3),[(38.55,None),(39.2,840,1110,120),(99,840,1110,90)],.9),
@@ -90,9 +90,9 @@ def run():
                 rest=np.array([((i%NX)*C.SP,(i//NX)*C.SP,0) for i in nd]); rest-=rest.mean(0); k=ez((t-t0)/.25); off=(q0-m0)*(1-k)+rest*ga*k
                 for n_,o in zip(nd,off): idx.append(n_); pp.append(pos+o)
             b=bumps(t); C._l.cl_step(1/420.,6 if t<32.6 or t>36.5 else 9,b.ravel(),len(b),np.int32(idx or [0]),np.float32(pp or [(0,0,0)]),len(idx),.06,.994,np.float32(dome(t)),0.)
-    np.save('/home/claude/toonml/war/sim.npy',out); print('nan',np.isnan(out).sum(),out.shape)
+    np.save(SIMF,out); print('nan',np.isnan(out).sum(),out.shape)
 if __name__=='__main__':
-    import time,cv2; t0=time.time(); run(); print('sec',round(time.time()-t0)); o=np.load('/home/claude/toonml/war/sim.npy'); ims=[]
+    import time,cv2; t0=time.time(); run(); print('sec',round(time.time()-t0)); o=np.load(SIMF); ims=[]
     for t in (.2,.5,.7,1.5,3,5,7.5,8.7,9.4,10.6,11.5,12.1,14.3,14.7,15.5,17,18.3,19.9,21,22,23.8,24.3,25.8,27.3,28.2,28.7,31.5,35.5,36.15,36.5,38,39.5,41,46.5,48.5,50.6,51.5,52.3):
         im,m=C.draw(o[int(t*30)],(.8,0,108,0,.8,192),CUTJ if t>=RIP else None); bg=np.full((1920,1080,3),(214,206,228),np.uint8); cv2.rectangle(bg,(int(40*.8+108),int(220*.8+192)),(int(1040*.8+108),int(1980*.8+192)),(240,240,252),-1)
         for x in (LX(t),MX(t)): cv2.ellipse(bg,(int(x*.8+108),int(1255*.8+192)),(86,150),0,0,360,(120,120,150),4)
