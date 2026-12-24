@@ -1074,6 +1074,87 @@
     "Put a one-line comment question on screen in the last second."
    ],
    "fix_applied": "none to queued videos today (nothing data-driven to change before Ep10)"
+  },
+  {
+   "date": "2026-12-24 07:30",
+   "instagram": {
+    "ep10": {
+     "age": "~1 day",
+     "views": 1598,
+     "reach": 1105,
+     "skip_3s": 40.7,
+     "avg_watch_s": 9.1,
+     "len_s": 14.7,
+     "likes": 16,
+     "comments": 0,
+     "shares": 0,
+     "saves": 1
+    },
+    "ep4": {
+     "age": "2 days",
+     "views": 1740,
+     "reach": 1152,
+     "skip_3s": 31.3,
+     "avg_watch_s": 10.7,
+     "len_s": 16.2,
+     "likes": 18,
+     "comments": 0,
+     "shares": 0,
+     "saves": 2
+    },
+    "ep3": {
+     "age": "3 days",
+     "views": 6267,
+     "reach": 3710,
+     "skip_3s": 26.5,
+     "avg_watch_s": 16.4,
+     "len_s": 19,
+     "likes": 63,
+     "comments": 0,
+     "shares": 1,
+     "saves": 2
+    },
+    "ep2": {
+     "age": "9 days",
+     "views": 2053,
+     "reach": 1448,
+     "skip_3s": 28.2,
+     "avg_watch_s": 15.2,
+     "len_s": 25,
+     "likes": 28,
+     "comments": 0,
+     "shares": 8,
+     "saves": 2
+    }
+   },
+   "facebook": {
+    "ep10": {
+     "plays": 174,
+     "avg_watch_s": 3.2,
+     "retention": "100% to 3 s, 83% at 4 s, 66% at 5 s, 57% at 6 s, 51% at 10-15 s",
+     "likes": 0,
+     "comments": 0,
+     "follows": 0
+    },
+    "ep4": {
+     "plays": 318,
+     "avg_watch_s": 6.0,
+     "retention": "100% to 3 s, 85% at 5 s, 71% at 6 s, 59% at 10 s, 52% at 16 s",
+     "likes": 2,
+     "comments": 0,
+     "follows": 0
+    }
+   },
+   "youtube": "Analytics (lags 2-3 days): Ep3 1 view (92.8% viewed), Ep2 1 view + 2 subs total; Ep4/Ep10 not in the table yet. Data API quota exceeded until 13:30 Colombo, so no per-video Data API numbers. Ep6 not yet on YouTube (retry 13:35).",
+   "findings": [
+    "CORRECTION to the 22 Dec finding: Ep4 skip_3s was 10.1% only 1.5 h after posting; at 2 days it is 31.3%. A reel younger than a day must never be used as evidence.",
+    "Ep10 has the worst 3-s skip (40.7%) and the lowest watch time (9.1 s of 14.7 s). Its first frame shows the interviewee half cut by the left edge and a generic title label THE JOB INTERVIEW as hook text (the viewer test had flagged the label). On Facebook it loses 43% of viewers between 3 s and 6 s: those seconds are three plain face close-ups with one line each (my MARRIAGE / then why not / get a DIVORCE?), no new visual event.",
+    "Ep3 is still best: 26.5% skip, 16.4 s of 19 s watched (86%), 63 likes. Posted 13:31 Colombo (3 AM ET) and 3 days old, so age and post time are mixed up; do not conclude anything about post time yet.",
+    "Zero comments on all 4 reels and 2 FB reels, 0 FB follows: the caption question does nothing. Shares 0-1 except Ep2 (8).",
+    "YouTube is nearly dead: 1 view per video in Analytics vs 1.6-6k on Instagram; the channel title is still Stijiiijj (rename lock ends ~29 Dec)."
+   ],
+   "one_fix_next_videos": "First frame must show both characters whole and a curiosity line (not a title label); put a new visual event (cut, prop, reaction, new character) in seconds 3-6 instead of three face close-ups in a row.",
+   "fix_applied": "none to queued videos (no live edits)."
   }
  ],
  "analysis_spec": {
@@ -1094,7 +1175,9 @@
   "Posting with a stale account id - list connections and check the username/page first.",
   "End card held 1.3 s after the punchline - viewers swipe before the video ends (hurts 'viewed to the end' and loops). Keep the end card <= 0.8 s. Fixed on the queued 22-27 Dec videos on 21 Dec 22:40.",
   "A slow or non-relatable first 3 s (Ep2/Ep3 lost ~27% in the first 3 s; Ep4's mid-argument relatable opening lost only 10%).",
-  "Posting without a viewer test (22 Dec): before every post run pre_post_viewer_test (would I skip / watch / share / like?). Generic title-style hook text ('THE JOB INTERVIEW') instead of a curiosity hook."
+  "Posting without a viewer test (22 Dec): before every post run pre_post_viewer_test (would I skip / watch / share / like?). Generic title-style hook text ('THE JOB INTERVIEW') instead of a curiosity hook.",
+  "Using a reel younger than 24 h as evidence (Ep4 skip 10.1% at 1.5 h became 31.3% at 2 days) - wait at least 2 days before writing a finding.",
+  "Ep10-style first frame: a character cut by the frame edge plus a generic title label as hook text (IG skip 40.7%, worst so far) and three face close-ups in a row in seconds 3-6 (FB loses 43% 3-6 s)."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
