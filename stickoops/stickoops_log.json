@@ -1268,6 +1268,7 @@
    }
   ],
   "style": "Mike rebuilt from the user drawing, Linda same line style; female narrator af_heart; centred word captions, no speech boxes; 20-30 s; twist plus topper; question on the last frame",
-  "checks": "captions must not carry over a cut or cover a face; view frames of every shot; transcribe the final mix"
+  "checks": "captions must not carry over a cut or cover a face; view frames of every shot; transcribe the final mix",
+  "edit_rules": "24 Dec, user on Fake Death: edit was weak, coffin looked like it stood upright, motion not lifelike. Always: about one picture change per 0.6-0.8 s with close-ups, inserts and reactions cut on words; whip/zoom moves with sound; captions land word by word; objects obey gravity (a coffin lies on a table); natural motion layer (breath, eye darts, uneven blinks, weight, overshoot and settle); keep the character design unchanged"
  }
 }

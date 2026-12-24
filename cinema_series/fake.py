@@ -94,8 +94,8 @@ def pov_frame(c):
     for q in range(24): a=q*math.pi/12; S(c,quad((540+480*math.cos(a),960+800*math.sin(a)),(540+640*math.cos(a+.04),960+1000*math.sin(a+.04)),(540+900*math.cos(a),960+1300*math.sin(a))),7,'#d9b3a4')
     c.restore(); S(c,i_,24); S(c,i_,10,'#ffc857')
 # ------------------------------------------------------------ film
-def film5(c,t):
-    c.clear(skia.ColorBLACK); i=max(k for k in range(len(SHOT)) if t>=CUT[k]-1e-6); name=SHOT[i][0]; a=t-CUT[i]; d=CUT[i+1]-CUT[i]; capy=1262; last=False
+def film5(c,t,base=None,cap=True):
+    c.clear(skia.ColorBLACK); i=[s[0] for s in SHOT].index(base) if base else max(k for k in range(len(SHOT)) if t>=CUT[k]-1e-6); name=SHOT[i][0]; a=t-CUT[i]; d=CUT[i+1]-CUT[i]; capy=1262; last=False
     if name=='hook':
         pk_=ez(seg(a,.0,.01))*(1-ez(seg(a,.75,.9)))+ez(seg(a,1.5,1.62)); pk_=cl(pk_)
         def f(c):
@@ -137,7 +137,7 @@ def film5(c,t):
             hy=1700+(960-1365)*.78; xl,xr=122+190*.78,942-(lerp(690,745,g)-500)*.78
             if g>.02: S(c,quad((xl,hy),((xl+540)/2,hy+26*(1-g)),(lerp(xl,536,g),hy)),12); S(c,quad((xr,hy),((xr+540)/2,hy+26*(1-g)),(lerp(xr,544,g),hy)),12)
             if g>.9:
-                hx=540; c.drawCircle(hx,hy,40,pt('#050505')); [c.drawLine(hx-30,hy-22+q*15,hx+30,hy-26+q*15,pt('#3a3a48',1,StrokeWidth=5)) for q in range(4)]
+                hx=540; c.drawCircle(hx,hy,40,pt('#050505')); [c.drawLine(hx-30,hy-22+q*15,hx+30,hy-26+q*15,pt('#3a3a48',1,StrokeWidth=5)) for q in range(4)]; [c.drawCircle(hx+24,hy-23+q*15,6,pt('#e3263e')) for q in range(4)]; c.drawCircle(hx-26,hy-6,9,pt('#ffc857',1,Style=skia.Paint.kStroke_Style,StrokeWidth=5)); c.drawCircle(hx-33,hy-14,4,pt('#ffffff'))
                 for q in range(5): w=((a*.9+q*.2)%1); heart(c,hx+60*math.sin(q*2.1+w*4),lerp(hy-40,hy-420,w),lerp(.4,1.1,w),min(1,4*(1-w)))
         scene(c,'church',540,lerp(1020,1060,a/d),lerp(1.0,1.07,ez(a/d))*punch(a),0,f,t); godrays(c,t,.12); a<1.25 and mt(c,'MINUTE 30',a); capy=1560
     elif name=='still':
@@ -208,9 +208,9 @@ def film5(c,t):
             if fi>0: c.drawPaint(skia.Paint(Shader=lin((0,1920),(0,300),[('#ff5a10',.75*fi),('#ff9d2e',0)]),BlendMode=skia.BlendMode.kScreen)); [c.drawCircle((q*173+40*math.sin(t*2+q))%1080,1920-((a*700+q*151)%1500),3+q%4,pt('#ffc83a',fi*.9)) for q in range(20)]
             for x in (430,650): c.drawOval(skia.Rect.MakeXYWH(x-92,560-108*b,184,216*b),pt('#ffffff')); b>.3 and c.drawCircle(x+3*math.sin(a*50),566+48*dn,17-4*dn,pt('#050505'))
         if a>.50:
-            k=bk(cl((a-.50)/.16),2.4); c.save(); c.translate(540,1130); c.scale(k,k); text(c,'$1,000,000...',0,-40,128,'#57e07a','#050505',32,sh=9); text(c,'WOULD YOU?',0,118,146,'#ffffff','#050505',36,sh=10); c.restore()
+            k=bk(cl((a-.50)/.16),1.0); c.save(); c.translate(540,1130); c.scale(k,k); text(c,'$1,000,000...',0,-40,128,'#57e07a','#050505',32,sh=9); text(c,'WOULD YOU?',0,118,146,'#ffffff','#050505',36,sh=10); c.restore()
     CAPY[0]=capy
-    if not last: Lo.captions(c,t)
+    if cap and not last: Lo.captions(c,t)
 def one5(t): s=skia.Surface(W,H); film5(s.getCanvas(),t); return s.toarray(colorType=skia.kRGB_888x_ColorType)[:,:,:3].copy()
 def fast5(t): return C['fly']<=t<C['fly']+1.3 or C['alive']<=t<C['alive']+.5 or C['nope']+.1<t<C['nope']+.9 or C['lid']+.1<t<C['lid']+.8
 def ren5(t):
