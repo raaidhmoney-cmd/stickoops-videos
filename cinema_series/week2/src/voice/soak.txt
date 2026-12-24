@@ -1,0 +1,14 @@
+linda||Mike. The pan.
+mike||It's soaking.
+linda|shout|Mike! It grew hair!
+mike||It's soaking.
+linda||Mike? It blinked.
+mike|low|At least someone looks at me.
+goo||Morning, Dad!
+mike|panic|I'm not your dad!
+goo||That's what Mom said.
+linda||He did the dishes!
+mike|panic|He's mold!
+linda||He's mold, with a job.
+goo||Is Dad okay out there?
+linda|low|Leave him. He's soaking.

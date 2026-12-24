@@ -1,0 +1,13 @@
+narr||The husband. Protector of the home.
+linda|shout|Spider!
+narr||He smells danger. He brings, a slipper.
+mike||I've got this.
+narr||He has not got this.
+mike|low|It took my slipper.
+narr||The spider is now the man of the house.
+linda||So, what do we do?
+narr||The couple choose a calm, sensible solution.
+linda||Did we get it?
+mike|low|We got it.
+narr||They did not get it.
+goo||Marshmallow?

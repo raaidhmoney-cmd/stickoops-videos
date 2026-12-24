@@ -1313,6 +1313,47 @@
    "rule": "Use this pace and acting style for the next films",
    "wide_file": "cinema_series/final/8_Blanket_War_16x9.mp4",
    "wide": "1920x1080, asked by the owner 24 Dec 19:05; recomposed (own cameras, room, floor falls), not a crop. Render with WIDE=1. DRAFT, not posted"
+  },
+  "week2": {
+   "status": "DRAFT, not posted, waiting for the owner to approve",
+   "made": "2026-12-24",
+   "films": [
+    {
+     "file": "cinema_series/week2/1_One_Trip.mp4",
+     "format": "physical comedy",
+     "seconds": 32.8
+    },
+    {
+     "file": "cinema_series/week2/2_Its_Soaking.mp4",
+     "format": "day-by-day monster",
+     "seconds": 32.6
+    },
+    {
+     "file": "cinema_series/week2/3_The_Spider.mp4",
+     "format": "nature documentary",
+     "seconds": 31.4
+    },
+    {
+     "file": "cinema_series/week2/4_Not_Guilty.mp4",
+     "format": "courtroom",
+     "seconds": 28.8
+    },
+    {
+     "file": "cinema_series/week2/5_Safari_Photo.mp4",
+     "format": "phone camera view",
+     "seconds": 31.0
+    },
+    {
+     "file": "cinema_series/week2/6_Wrong_Chat.mp4",
+     "format": "family group chat",
+     "seconds": 29.0
+    },
+    {
+     "file": "cinema_series/week2/7_The_Big_Wardrobe.mp4",
+     "format": "TV advert",
+     "seconds": 24.6
+    }
+   ]
   }
  }
 }

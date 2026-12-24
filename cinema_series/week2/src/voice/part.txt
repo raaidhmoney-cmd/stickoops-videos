@@ -1,0 +1,12 @@
+host||Is your husband always at work?
+linda||Every single day!
+host||Introducing, the Big Wardrobe!
+host||Fits coats! Fits shoes! Fits Steve!
+steve||Hi!
+mike||Honey, I'm home!
+mike|panic|Who is that?
+linda||He came with the wardrobe.
+host||But wait! There's more!
+mike|panic|How many are in there?
+host||Order now, and get a free divorce lawyer!
+lawyer||Call me!

@@ -1,0 +1,13 @@
+linda||Just make two trips.
+mike||Two trips is how my father died.
+linda||Your father's alive.
+mike|low|Not to me.
+mom||Need a hand, dear?
+mike|panic|I'm not weak, Margaret!
+mom||You're purple.
+linda||You're back!
+mike|low|[gasp] One trip.
+linda||Where's the milk?
+mike|low|Still. One. Trip.
+linda|low|Does anything else stretch?
+mom||Asking for a friend!
