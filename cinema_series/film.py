@@ -118,7 +118,7 @@ FY,SC=1500,.76
 MX,LX=822,272
 def shadow(c,x,y,w=190): c.drawOval(skia.Rect.MakeXYWH(x-w,y-26,2*w,58),blur(pt('#1b0a18',.55),14))
 def put(c,fn,p,t,x,y,sc,flip):
-    c.save(); c.translate(x,y); c.scale(-sc if flip else sc,sc); c.translate(-500,-1365); fn(c,p,t); c.restore()
+    FLIP[0]=flip; c.save(); c.translate(x,y); c.scale(-sc if flip else sc,sc); c.translate(-500,-1365); fn(c,p,t); c.restore()
 def place(c,who,p,t,x=None,y=FY,sc=SC,sh=True):
     if who=='m': x=MX if x is None else x; sh and shadow(c,x-4,y+4); put(c,mike,p,t,x,y,sc,True)
     else: x=LX if x is None else x; sh and shadow(c,x+8,y+4); put(c,linda,p,t,x,y,sc,False)
