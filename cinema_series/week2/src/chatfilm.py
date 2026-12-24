@@ -36,7 +36,7 @@ MSG=[ # time, who, kind, content
 (TS_,'mike','t',CR),(V1,'mom','v',3),(G1,'gp','t','He is right.'),(G2,'priest','t','Praying for you, Mike.'),(PIN,None,'s','Mike pinned a message'),(V2,'linda','v',5),(PH,'linda','p',None),(RM,None,'x','Linda removed Mike'),(ADD,None,'g','Linda added Steve'),(ST0,'steve','v',9)]
 def hgt(k,x):
     if k=='t': return 70+72*len(wrap(x,58,690)[0])+(46)
-    return dict(v=214,s=104,x=150,g=150,p=600)[k]
+    return dict(v=214,s=104,x=150,g=150,p=690)[k]
 def bub(c,x,y,w,h,mine):
     c.drawRoundRect(skia.Rect.MakeXYWH(x+3,y+8,w,h),40,40,pt('#1a2a5a',.22)); c.drawRoundRect(skia.Rect.MakeXYWH(x,y,w,h),40,40,pt('#b9f59a' if mine else '#ffffff')); z=skia.Path(); 
     if mine: z.moveTo(x+w-40,y+8); z.quadTo(x+w+10,y+8,x+w+26,y-4); z.quadTo(x+w+16,y+36,x+w-4,y+60)
@@ -61,7 +61,7 @@ def one(c,T,t0,who,k,x,y):
     if k=='v':
         i=x; w=700; bub(c,150,y,w,170,False); av(c,78,y+40,54,who); c.drawString(NM[who],190,y+50,skia.Font(TF,40),pt(NC[who])); pl=A_[i]-.05<T<Z_[i]; c.drawCircle(230,y+108,42,pt(NC[who])); (rr(c,213,y+90,12,36,4,'#ffffff',None),rr(c,235,y+90,12,36,4,'#ffffff',None)) if False else ([c.drawRect(skia.Rect.MakeXYWH(q,y+90,11,36),pt('#ffffff')) for q in (214,234)] if pl else F(c,hexs_([(218,y+86),(218,y+130),(254,y+108)]),'#ffffff')); u=seg(T,A_[i],Z_[i])
         for q in range(26): g=12+44*abs(math.sin(q*1.9+i)*math.cos(q*.7+i*2)); g*=(1+.5*KT.env_(T,_l[i]['spk'])*math.sin(T*30+q)) if pl else 1; L(c,300+q*20,y+108-g/2,300+q*20,y+108+g/2,10,NC[who] if q/26<=u else '#c3cbd8')
-    if k=='p': bub(c,150,y,740,566,False); av(c,78,y+40,54,who); crime(c,168,y+18,704,530,T)
+    if k=='p': bub(c,150,y,740,656,False); av(c,78,y+40,54,who); (crime(c,168,y+18,704,530,T),c.drawString("Dinner's ready.",190,y+624,skia.Font(TF,58),pt(TX)))
     if k in 'sxg': cc={'s':'#fff3b0','x':'#ff5d6d','g':'#7fe07a'}[k]; sz={'s':44,'x':68,'g':68}[k]; f=skia.Font(TF,sz); w=f.measureText(x)+90; hh=h-30; c.save(); c.translate(540,y+hh/2); (k!='s') and c.scale(1+.05*math.sin(a*14)*math.exp(-2*a),1); c.drawRoundRect(skia.Rect.MakeXYWH(-w/2,-hh/2,w,hh),hh/2,hh/2,pt(cc)); k!='s' and c.drawRoundRect(skia.Rect.MakeXYWH(-w/2,-hh/2,w,hh),hh/2,hh/2,pt(LN,1,Style=skia.Paint.kStroke_Style,StrokeWidth=9)); c.drawString(x,-w/2+45,sz*.36,f,pt('#ffffff' if k=='x' else TX)); c.restore()
     c.restore()
 def dots_(c,T,y,who='linda'):
@@ -126,15 +126,17 @@ def chatz(c,t,a,d): c.save(); q=KT.OV[0]; cam(c,*q); screen(c,t,1920); c.restore
 def mash(c,t,a,d):
     c.save(); cam(c,*KT.OV[0]); screen(c,t,1920); c.restore(); u=(t*9)%1; 
     if t<PIN+.1: x,y=((300,820),(760,900),(420,1010),(700,760))[int(t*9)%4]; finger(c,x,y+90*math.sin(u*math.pi*2)**2,1.5); [c.drawCircle(x,y,60+130*u,pt('#ffffff',.6*(1-u),Style=skia.Paint.kStroke_Style,StrokeWidth=12))]
-def fin(c,t,a,d): split(c,t,a,d); title(c,a-.2,"WHO'S IN YOUR",'FAMILY CHAT?',1010,112,132)
+def fin(c,t,a,d): split(c,t,a,d); title(c,a-.0,"WHO'S IN YOUR",'FAMILY CHAT?',1010,112,132)
 def R(x,y,z,r=0,sy=960): return (x,y+(960-sy)/z,z,r)
 M0=lambda z,r=0,x=520:(x,1025+18/(z*.72),z*.72,r)
 EDL_=[
-(0,'sp',M0(1.0),M0(1.12),'s','',1165),
+(0,'sp0',M0(1.0),M0(1.08),'s','',1165),
+(1.98,'so',(500,1130,1.15,3),(500,1120,1.32,0),'s','zoom',1560),
+(A_[1]-.10,'sp',M0(1.05),M0(1.16),'s','cut',1165),
 (TS_+.42,'cz',(540,960,1.0,0),(440,700,1.38,0),'s','cut',1480),
 (HD+.42,'so',(500,1200,1.05,0),(500,1190,1.45,0),'e','zoom',1560),
 (V1-.10,'sp',M0(1.05),M0(1.15,1),'s','cut',1165),
-(A_[4]-.10,'ma',(540,960,1.0,-3),(540,960,1.12,3),'s','whipl',1480),
+(A_[4]-.10,'ma',(540,960,1.12,-3),(540,960,1.24,3),'s','whipl',1480),
 (PIN+.02,'cz',(540,960,1.0,0),(440,738,1.32,0),'s','zoom',1480),
 (DOTS-.05,'sp',M0(1.12),M0(1.35,-1),'s','cut',1165),
 (V2-.06,'sp',M0(1.35,1),M0(1.45,2),'s','',1165),
@@ -145,5 +147,7 @@ EDL_=[
 (RM-.12,'sp',M0(1.1),M0(1.15),'s','cut',1165),
 (ST0-.02,'sp',M0(1.2),M0(1.3),'s','',1165),
 (END,'fin',M0(1.3),M0(1.42),'s','',1165)]
-film('chat',EDL_,dict(sp=split,cz=chatz,so=solo,ma=mash,fin=fin),{'cooking','crime','scene.','Dave.','not','told','Linda.','Delete!','all','ready.','hungry!','are.','family!'},shk=dict(so=lambda t,a:imp(t,HD+.45,22)+imp(t,A_[7],16),sp=lambda t,a:imp(t,TS_,10)+imp(t,RM,26)+imp(t,ADD,16),cz=lambda t,a:imp(t,PH,18)))
+def split0(c,t,a,d):
+    split(c,t,a,d); a<1.55 and title(c,a+.3,"HE'S IN THE",'WRONG CHAT',620,130,170)
+film('chat',EDL_,dict(sp0=split0,sp=split,cz=chatz,so=solo,ma=mash,fin=fin),{'cooking','crime','scene.','Dave.','not','told','Linda.','Delete!','all','ready.','hungry!','are.','family!'},shk=dict(so=lambda t,a:imp(t,HD+.45,22)+imp(t,A_[7],16),sp=lambda t,a:imp(t,TS_,10)+imp(t,RM,26)+imp(t,ADD,16),cz=lambda t,a:imp(t,PH,18)),capend={'ready.':0})
 if __name__=='__main__': KT.main()

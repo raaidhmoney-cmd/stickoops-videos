@@ -41,11 +41,12 @@ def steve_(c,T,p,spk='steve'):
     q=act(T,p,dict(MB,x=540,y=1500,sc=.76,who=ST)); q['smirk']=1 if q['mouth']=='smirk' else 0; chr_(c,'mike',T,q,feet=False,spk=spk)
 def host_(c,T,p,spk='host',**k): q=act(T,p,dict(MB,who=HOST,**k)); q['smirk']=1 if q['mouth']=='smirk' else 0; chr_(c,'mike',T,q,spk=spk)
 def mic(c): c.rotate(-20); rr(c,-13,-20,26,92,10,'#2a2a3a',LN,9); c.drawCircle(0,-46,36,pt(LN)); c.drawCircle(0,-46,27,pt('#c9d3dd')); [c.drawLine(-24,-46+q*10,24,-46+q*10,pt('#8d99a6',1,StrokeWidth=4)) for q in (-1,0,1)]
-def burst(c,x,y,r,s1,s2,cc='#ffe14a',rot=0,k=1):
+def burst(*a,**k): return
+def burst0(c,x,y,r,s1,s2,cc='#ffe14a',rot=0,k=1):
     c.save(); c.resetMatrix(); c.translate(x,y); c.rotate(rot); c.scale(k,k); z=skia.Path(); [(z.moveTo if q==0 else z.lineTo)(r*(1.0 if q%2 else .80)*math.cos(q*math.pi/14),r*(1.0 if q%2 else .80)*math.sin(q*math.pi/14)) for q in range(28)]; z.close(); c.drawPath(z,blur(pt('#2a0a3a',.5),12)); F(c,z,cc); S(c,z,15); f=skia.Font(TF,1)
     for l,yy,sz in ((s1,-r*.10,r*.34),(s2,r*.30,r*.40)): f.setSize(sz); sz=sz*min(1,r*1.45/max(1,f.measureText(l))); text(c,l,0,yy,sz,'#e3263e' if cc!='#e3263e' else '#ffffff',LN,0)
     c.restore()
-def tv(c,T,strip=True):
+def tv(c,T,strip=False):
     """old television: ticker, scan lines, rounded glass"""
     c.save(); c.resetMatrix()
     if strip:
@@ -55,7 +56,7 @@ def confetti7(c,T,t0,n=70):
     u=T-t0
     if 0<u<2.6: [ (c.save(),c.translate(540+(620*math.cos(q*2.4)*(1-math.exp(-3*u)))*(.4+.6*((q*37)%10)/10),700-420*(1-math.exp(-3*u))*(.3+.7*((q*53)%10)/10)+520*u*u*.5),c.rotate(q*40+400*u),rr(c,-14,-9,28,18,3,('#ffe14a','#7fe0ff','#8fdc45','#ffffff','#7a4fd0')[q%5],LN,5),c.restore()) for q in range(n)]
 def s_host(c,t,a,d):
-    T=t; c.save(); cam(c,*KT.OV[0]); im,b,r=Lo.st('studio7_'); c.drawImageRect(im,r,LQ); host_(c,T,[(0,dict(eye=.9,px=.0,brow=30,mouth='smirk',armR=(780,700),handR='point',bendR=-1,hr=-6)),(.9,dict(hr=6,armR=(790,620))),(1.8,dict(mouth='smirk',eye=.55,hr=8,brow=10))],x=520,y=1690,sc=.98,armL=(520,820),handL=mic,over=1); c.restore(); tv(c,T)
+    T=t; c.save(); cam(c,*KT.OV[0]); im,b,r=Lo.st('studio7_'); c.drawImageRect(im,r,LQ); host_(c,T,[(0,dict(eye=.9,px=.0,brow=30,mouth='smirk',armR=(780,700),handR='point',bendR=-1,hr=-6)),(.9,dict(hr=6,armR=(790,620))),(1.8,dict(mouth='smirk',eye=.55,hr=8,brow=10))],x=520,y=1690,sc=.98,armL=(520,820),handL=mic,over=1); c.restore(); tv(c,T); T<1.5 and burst(c,205,1010,190,'LONELY','WIFE?','#ffe14a',-10+4*math.sin(T*6),bk(seg(T,-.3,-.1),1.4))
 def s_wife(c,t,a,d):
     T=t; c.save(); cam(c,*KT.OV[0]); im,b,r=Lo.st('home7_'); c.drawImageRect(b,r,LQ); chr_(c,'linda',T,act(T,[(1.9,dict(eye=.9,px=0,mouth='grin',brow=20,hr=0)),(2.3,dict(hr=7)),(2.75,dict(hr=-7,brow=36)),(3.1,dict(eye=1,mouth='grin',hr=0)),(3.3,dict(eye=.45,brow=0,brow_a=20))],dict(LB,x=540,y=1720,sc=1.0,th='pink',armL=(330,820),armR=(720,820),handL='open',handR='open'))); c.restore(); tv(c,T); T>2.7 and spark(c,690,760,(T-2.7)*2.2,1.1) if T<3.2 else None
 OPEN=lambda T,a_,b_:bk(seg(T,a_,a_+.14),1.3)*(1-ez(seg(T,b_,b_+.08)))
@@ -93,7 +94,7 @@ def fin(c,t,a,d):
     T=t; c.save(); cam(c,*KT.OV[0]); im,b,r=Lo.st('studio7_'); c.drawImageRect(im,r,LQ)
     def ins(c): p=act(T,[(0,dict(eye=.5,px=0,mouth='worry',brow=26,brow_a=-16,sad=1))],dict(MB,x=540,y=1500,sc=.80)); chr_(c,'mike',T,p,feet=False)
     wardrobe(c,T,1,1,ins); p=act(T,[(0,dict(eye=.5,mouth='smile',px=.3,brow=8))],dict(LB,x=120,y=1800,sc=.70,th='pink')); chr_(c,'linda',T,p); q=act(T,[(0,dict(eye=.6,mouth='smirk',px=.4))],dict(MB,x=960,y=1800,sc=.70,who=ST,flip=True)); q['smirk']=1; chr_(c,'mike',T,q,spk='none'); c.restore(); tv(c,T)
-    a>.25 and burst(c,540,290,235,'ONLY HALF','HIS STUFF!',rot=-6+3*math.sin(T*5),k=bk(seg(a,.25,.45),1.5))
+    a>.25 and burst(c,540,290,235,'ONLY HALF','HIS STUFF!',rot=-6+3*math.sin(T*5),k=bk(seg(a,.10,.28),1.5)); title(c,a-.75,'HOW MANY ARE','HIDING IN YOURS?',1420,118,118)
 def R(x,y,z,r=0,sy=900): return (x,y+(960-sy)/z,z,r)
 _t=json.load(open('/home/claude/toonml/part/tl.json')); _l=_t['lines']; _w=lambda i,k:_l[i]['words'][k][1]
 PT={'in':_w(2,2)-.12,'coats':_w(3,1),'shoes':_w(3,3),'steve':_w(3,5),'hi':_l[4]['t0'],'home':_l[5]['t0']-.1,'open2':_l[6]['t0']-.55,'who':_l[6]['t0'],'came':_l[7]['t0'],'wait':_l[8]['t0'],'more':_w(8,3),'many':_l[9]['t0'],'order':_l[10]['t0'],'law':_l[11]['t0']-.2}; PT['rattle']=PT['open2']-.95; PT['end']=_l[11]['t1']+.55

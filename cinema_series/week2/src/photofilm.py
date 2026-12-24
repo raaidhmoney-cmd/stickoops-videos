@@ -57,7 +57,7 @@ def hat_(c,t): z=cub([(200,330),(300,250),(800,240),(900,310),(860,360),(700,330
 def field(c,T,lin=True,wind=26):
     im,b,r=Lo.st('savanna_'); c.drawImageRect(im,r,LQ)
     # the lion is closer in every shot
-    if T<2.6: s_,x,y=.16,1010,1330
+    if T<2.6: s_,x,y=.22,945,1345
     elif T<9.3: s_,x,y=.34,930,1400
     else: s_,x,y=.80,860,1610
     T<14.3 and jeep(c,-150,1420,.62,0)
@@ -78,7 +78,7 @@ def focus(c,x,y,w,lab='',cc='#ffe14a',a=1):
     c.save(); c.resetMatrix(); k=pt(cc,a,Style=skia.Paint.kStroke_Style,StrokeWidth=6); r_=w/2; l=w*.26
     for sx in (-1,1):
         for sy in (-1,1): c.drawLine(x+sx*r_,y+sy*r_,x+sx*(r_-l),y+sy*r_,k); c.drawLine(x+sx*r_,y+sy*r_,x+sx*r_,y+sy*(r_-l),k)
-    lab and text(c,lab,x,y-r_-22,38,cc,LN,8); c.restore()
+    lab and not KT.CLEAN and text(c,lab,min(max(x,190),890),y-r_-30,64,cc if cc!='#ff3b4e' else '#ffffff',LN,16); c.restore()
 def thumb_(c,T,x=880,y=700,k=1):
     c.save(); c.resetMatrix(); c.translate(x+8*math.sin(T*3),y); c.rotate(-34); z=cub([(-190,900),(-230,300),(-220,60),(-190,-160),(-130,-330),(130,-330),(190,-160),(220,60),(230,300),(190,900)],False); c.drawPath(z,blur(pt('#3a1a1a',.5),30)); c.drawPath(z,skia.Paint(Shader=lin((-220,0),(220,0),['#ffe9df','#f7d5c6','#d9a08a']),AntiAlias=True)); S(c,z,20); n=cub([(-104,-60),(-120,-180),(-80,-270),(0,-276),(80,-270),(120,-180),(104,-60),(60,-20),(-60,-20),(-104,-60)],True); F(c,n,'#fff2ec'); S(c,n,12); [S(c,quad((-120,150+q*44),(0,176+q*44),(120,150+q*44)),9,'#c98a78') for q in range(3)]; c.restore()
 def view(c,t,a,d):
@@ -95,12 +95,12 @@ def snap_(c,t,a,d,tc,bad):
     if bad=='thumb': c.save(); cam(c,540,1150,1.0,3); c.restore(); c.save(); c.translate(0,-100); field(c,tc); c.restore(); c.save(); c.translate(560,760); c.rotate(-30); c.scale(1.9,1.9); z=cub([(-190,900),(-230,300),(-220,60),(-190,-160),(-130,-330),(130,-330),(190,-160),(220,60),(230,300),(190,900)],False); F(c,z,'#f7d5c6'); S(c,z,16); n=cub([(-104,-60),(-120,-180),(-80,-270),(0,-276),(80,-270),(120,-180),(104,-60),(60,-20),(-60,-20),(-104,-60)],True); F(c,n,'#fff2ec'); S(c,n,11); [S(c,quad((-120,150+q*44),(0,176+q*44),(120,150+q*44)),8,'#c98a78') for q in range(3)]; c.restore()
     if bad=='head': c.save(); c.translate(-140,-1290); c.scale(1.28,1.28); field(c,tc); c.restore()
     if bad=='good':
-        im,b,r=Lo.st('savanna_'); c.save(); c.translate(-90,-470); c.scale(1.18,1.18); c.drawImageRect(b,r,LQ); rays(c,860,900,'#fff6d0',.35,1.0,18); p=LP_(17.2); p.update(eye=.42,hr=11,px=.35); p['sway']=70; chr_(c,'linda',17.2,p); c.restore(); glow(c,560,700,900,'#ffd98f',.5); [spark(c,240+(q*167)%640,360+(q*211)%800,.2+q*.13,.7) for q in range(7)]; text(c,'GORGEOUS',540,1380,138,'#ff4f8f','#ffffff',26)
+        im,b,r=Lo.st('savanna_'); c.save(); c.translate(-90,-470); c.scale(1.18,1.18); c.drawImageRect(b,r,LQ); rays(c,860,900,'#fff6d0',.35,1.0,18); p=LP_(17.2); p.update(eye=.42,hr=11,px=.35); p['sway']=70; chr_(c,'linda',17.2,p); c.restore(); glow(c,560,700,900,'#ffd98f',.5); None
     c.restore(); c.restore(); cap={'thumb':('IMG_001',),'head':('IMG_002',),'good':('IMG_003',)}[bad][0]; c.save(); c.translate(540,870); c.rotate(-4); c.scale(.86,.86); text(c,cap,0,640,90,'#3a3a4a',tf=HAND_); c.restore()
     if a<.12: c.drawPaint(pt('#ffffff',1-a/.12))
 def lionpov(c,t,a,d):
     T=t; c.save(); hold(c,T,.25); im,b,r=Lo.st('savanna_'); c.drawImageRect(b,r,LQ); rays(c,860,900,'#fff6d0',.22,T,18); p=LP_(T); p['sway']=60+20*math.sin(T*4); chr_(c,'linda',T,p); c.restore(); ui(c,T); q=KT.OV[0]; focus(c,540,720,560,'PERFECT','#8fdc45')
-    for x,s_ in ((-20,1),(1100,-1)): c.save(); c.resetMatrix(); c.translate(x,1360); c.scale(s_,1); z=cub([(-120,-160),(40,-170),(110,-110),(116,0),(110,110),(40,170),(-120,160)],False); F(c,z,'#f2b04a'); S(c,z,16); [S(c,quad((40,y),(80,y+4),(112,y+2)),10) for y in (-56,56)]; c.restore()
+    for x,s_ in ((20,1),(1060,-1)): c.save(); c.resetMatrix(); c.translate(x,1360); c.scale(s_*1.15,1.15); z=cub([(-120,-160),(40,-170),(110,-110),(116,0),(110,110),(40,170),(-120,160)],False); F(c,z,'#c4691f'); S(c,z,16); [S(c,quad((40,y),(80,y+4),(112,y+2)),10) for y in (-56,56)]; c.restore()
 def selfie(c,t,a,d):
     T=t; c.save(); hold(c,T,.5); im,b,r=Lo.st('savanna_'); c.drawImageRect(b,r,LQ)
     m=act(T,[(18.4,dict(eye=1,brow=50,mouth='open',px=0)),(20.0,dict(armL=(250,600),armR=(780,600),handL='open',handR='open',over=1)),(21.5,dict(mouth='worry',sad=1))],dict(MB,x=560,y=1500,sc=.47,bendL=1,sad=0)); m['y']-=30*abs(math.sin(T*9)); chr_(c,'mike',T,m)
@@ -113,13 +113,13 @@ def ladies(c,t,a,d):
     for q,(x,y,s_,cc,fc) in enumerate(((150,1700,.80,'#7fe0ff','#f0b860'),(930,1700,.80,'#8fdc45','#e8a83e'),(540,1830,1.0,'#ff5d8f','#f6c069'))):
         lp=act(T,[(25.2,dict(eye=.7,px=0,hr=(8,-8,0)[q])),(25.9,dict(eye=.5,brow=10)),(27.4,dict(eye=1,brow=26,hr=(-8,8,4)[q])),(28.4,dict(eye=.55,hr=(10,-10,-6)[q],armL=(330,620)))],dict(LIB,x=x,y=y,sc=s_,mane=0,bowc=cc,fur=fc,flip=q==1)); cat(c,T,lp,'lioness' if q==2 else 'none')
     c.restore(); ui(c,T); T>28.0 and thumb_(c,T,lerp(1500,760,ez(seg(T,28.0,28.35))),1180)
-def fin(c,t,a,d): ladies(c,t,a,d); title(c,a-.5,'WHO TAKES','YOUR PHOTOS?',300,140,140)
+def fin(c,t,a,d): ladies(c,t,a,d); title(c,a-.12,'WHO TAKES','YOUR PHOTOS?',300,140,140)
 def R(x,y,z,r=0,sy=900): return (x,y+(960-sy)/z,z,r)
 # ---- the film
 Lo.SETS['savanna_']=surf(savanna,2500,3000,1.1,600,300)
 sn=lambda tc,bad:(lambda c,t,a,d:snap_(c,t,a,d,tc,bad))
 EDL_=[
-(0,'v',R(520,1150,1.12,0,960),R(520,1100,1.30,0,940),'s','',1470),
+(0,'v0',R(610,1150,1.0,0,1130),R(600,1130,1.08,0,1110),'s','',1470),
 (1.76,'s1',None,None,'s','flash',1500),
 (2.62,'v',R(520,1080,1.30,2,900),R(520,1060,1.42,-1,900),'s','cut',1470),
 (4.42,'v',R(540,1150,1.10,0,960),R(530,1120,1.20,0,950),'s','cut',1470),
@@ -137,5 +137,7 @@ EDL_=[
 (23.40,'dr',R(560,1260,1.0,2,960),R(680,1230,1.10,-2,960),'s','cut',1500),
 (25.25,'la',R(540,1270,1.02,-1,960),R(540,1250,1.10,1,960),'s','whipl',1480),
 (28.55,'fin',R(540,1130,1.0,1,960),R(540,1130,1.04,0,960),'s','cut',1480)]
-film('photo',EDL_,dict(v=view,s1=sn(1.72,'thumb'),s2=sn(5.30,'head'),s3=sn(17.3,'good'),p=lionpov,se=selfie,dr=drive,la=ladies,fin=fin),{'picture!','thumb!','head?','better.','Again!','lion.','wait!','gorgeous.','real','man!','people!','interested!','feet!'},shk=dict(v=lambda t,a:18*(13.95<t<14.5)))
+def view0(c,t,a,d):
+    view(c,t,a,d)
+film('photo',EDL_,dict(v0=view0,v=view,s1=sn(1.72,'thumb'),s2=sn(5.30,'head'),s3=sn(17.3,'good'),p=lionpov,se=selfie,dr=drive,la=ladies,fin=fin),{'picture!','thumb!','head?','better.','Again!','lion.','wait!','gorgeous.','real','man!','people!','interested!','feet!'},shk=dict(v=lambda t,a:18*(13.95<t<14.5)))
 if __name__=='__main__': KT.main()

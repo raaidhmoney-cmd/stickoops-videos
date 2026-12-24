@@ -85,7 +85,15 @@ def post(t):
     elif tr=='flash' and -.001<=u<.14:
         k=1-u/.14; f=zoomb(f,1+.35*k**2,.20*k); f=np.clip(f.astype(np.float32)+np.float32([255,236,170])*(.50*k**1.6),0,255).astype(np.uint8)
     return f
+CLEAN=os.environ.get('CLEAN','1')=='1'
+def cap3(c,t):
+    """owner, 25 Dec: plain white captions at 70% of the height, only what is said"""
+    for i,ch in enumerate(CHK):
+        s0=ch[0][1]-.04 if (i or ch[0][1]>.15) else -1; nx=CHK[i+1][0][1]-.05 if i+1<len(CHK) else 1e9; end=min(nx,ch[-1][2]+.22,CAPEND.get(ch[-1][0],1e9))
+        if not(s0<=t<end): continue
+        w=' '.join(q[0] for q in ch); f=skia.Font(TF,86); sz=86*min(1,900/f.measureText(w)); k=lerp(.90,1,ez(cl((t-s0)/.07))); c.save(); c.translate(W/2,H*.70); c.scale(k,k); text(c,w,0,sz*.35,sz,'#ffffff','#000000',sz*.17,sh=sz*.05); c.restore(); return
 def cap2(c,t):
+    if CLEAN: return cap3(c,t)
     for i,ch in enumerate(CHK):
         s0=ch[0][1]-.04 if i else -1; nx=CHK[i+1][0][1]-.05 if i+1<len(CHK) else 1e9; end=min(nx,ch[-1][2]+.30)
         end=min(end,CAPEND.get(ch[-1][0],1e9))
@@ -114,7 +122,7 @@ def grade(f,t=0):
     f=cv2.multiply(f,_v,scale=1/255.); g=_gr[int(t*FPS)%4]; return cv2.subtract(cv2.add(f,g),(8,8,8,0))
 def frame(t):
     f=grade(post(t),t); lid=t>=ET[-2]
-    if lid: return f
+    if lid and not CLEAN: return f
     rgba=np.dstack([f,np.full((H,W,1),255,np.uint8)]).copy(); s=skia.Surface(W,H); c=s.getCanvas(); c.drawImage(skia.Image.fromarray(rgba,colorType=skia.kRGBA_8888_ColorType),0,0); cap2(c,t)
     return s.toarray(colorType=skia.kRGB_888x_ColorType)[:,:,:3].copy()
 def run(a,b,out):

@@ -76,11 +76,11 @@ def room5(c,t,a,d,dof=False):
     T<26.55 and victim(c,T); accused(c,T); T<26.5 and lawyer(c,T); runner(c,T); c.restore()
     if w>.03: big(c,T,13.35,'KHRRRR',540,1500,250,2.5,-6,'#ffffff','#ffe14a')
     big(c,T,24.02,'BANG!',700,250,210,.6,8); big(c,T,24.30,'BANG!',380,1330,210,.5,-8)
-def fin(c,t,a,d): room5(c,t,a,d); title(c,a-.35,'WHAT DOES YOURS','KNOW ABOUT YOU?',330,120,130)
+def fin(c,t,a,d): room5(c,t,a,d); title(c,a-.05,'WHAT DOES YOURS','KNOW ABOUT YOU?',330,120,130)
 def R(x,y,z,r=0,sy=900): return (x,y+(960-sy)/z,z,r)
 EDL_=[
-(0,'r',R(640,1130,1.62,-2,820),R(700,1110,1.80,0,820),'s','',1500),
-(1.55,'r',R(560,1050,.80,0,900),R(560,1050,.86,0,900),'s','whipl',1580),
+(0,'r0',R(620,1060,.80,0,1090),R(680,1070,.88,0,1080),'s','',1620),
+(1.14,'r',R(650,1130,1.55,-2,820),R(690,1110,1.75,0,820),'s','zoom',1500),
 (2.45,'r',R(1010,1010,2.1,0,860),R(1010,1005,2.45,0,860),'s','zoom',1500),
 (4.68,'r',R(-370,1180,1.25,-4,860),R(-370,1180,1.38,2,860),'e','whipl',1480),
 (5.25,'r',R(1010,1010,2.3,0,860),R(1010,1000,2.75,2,860),'s','whipr',1500),
@@ -101,8 +101,8 @@ EDL_=[
 (22.6,'r',R(560,530,1.9,0,850),R(560,520,2.2,0,850),'s','cut',1480),
 (23.35,'r',R(740,560,1.55,4,880),R(745,560,1.65,2,880),'s','cut',1480),
 (23.95,'r',R(590,560,1.7,-3,860),R(590,560,1.75,2,860),'e','cut',1500),
-(25.42,'r',R(760,1080,.82,0,920),R(860,1080,.90,0,920),'s','cut',1580),
-(26.55,'fin',R(1010,1010,2.0,0,980),R(1010,1005,2.25,0,980),'s','zoom',1560)]
-film('nora',EDL_,dict(r=room5,fin=fin),{'crime?','deserves','it?','Objection!','truck!','snoring.','Not','guilty!','Hey!','shovel?','Honor.','dismissed!'},shk=dict(r=lambda t,a:26*loud(t)*.6+imp(t,24.02,26)+imp(t,24.31,20)+imp(t,24.6,16)+imp(t,8.3,12)),capend={'snoring.':13.0},wp=None)
+(25.42,'r',R(760,1080,.82,0,920),R(860,1080,.90,0,920),'s','cut',1580)]
+def room0(c,t,a,d): room5(c,t,a,d); title(c,a+.3,'THE WITNESS IS','A SMART SPEAKER',250,112,122)
+film('nora',EDL_,dict(r0=room0,r=room5,fin=fin),{'crime?','deserves','it?','Objection!','truck!','snoring.','Not','guilty!','Hey!','shovel?','Honor.','dismissed!'},shk=dict(r=lambda t,a:26*loud(t)*.6+imp(t,24.02,26)+imp(t,24.31,20)+imp(t,24.6,16)+imp(t,8.3,12)),capend={'snoring.':13.0},wp=None)
 Lo.SETS['court_']=surf(court,4960,2900,1.2,2060,300)
 if __name__=='__main__': KT.main()

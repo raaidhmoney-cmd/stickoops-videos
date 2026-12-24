@@ -77,18 +77,25 @@ def LI(t):
     return p
 def tag3(c,T,t0,t1,big_,small,cc='#ffc21f',yy=0):
     """the programme's caption: who we are looking at"""
+    if KT.CLEAN: return
     k=ez(seg(T,t0,t0+.28))*(1-ez(seg(T,t1-.2,t1)))
     if k<=0: return
     c.save(); c.resetMatrix(); c.translate(-900*(1-k),yy); f_=skia.Font(TF,74); w=max(f_.measureText(big_)+90,skia.Font(HAND_,66).measureText(small)+90,470); c.drawRect(skia.Rect.MakeXYWH(56,1090,w,190),pt('#10261a',.82)); c.drawRect(skia.Rect.MakeXYWH(56,1090,16,190),pt(cc)); c.drawString(big_,96,1176,f_,pt('#ffffff')); f2=skia.Font(HAND_,66); c.drawString(small,96,1250,f2,pt(cc)); c.restore()
 def bug(c):
+    if KT.CLEAN or (KT.TAU[0] or 9)<1.6: return
     c.save(); c.resetMatrix(); c.translate(880,150); [c.drawCircle(x,y,q,pt('#ffffff',.85)) for x,y,q in ((0,10,20),(-24,-14,9),(-8,-26,10),(10,-26,10),(26,-13,9))]; text(c,'WILD HUSBANDS',0,66,30,'#ffffff','#10261a',7); c.restore()
 def leaves(c,T,k=1):
     c.save(); c.resetMatrix(); c.saveLayer(None,skia.Paint(ImageFilter=skia.ImageFilters.Blur(13,13)))
     for x,y,s_,q in ((-40,1960,1.0,-24),(90,2010,.8,8),(1120,1960,1.1,26),(980,2030,.8,-6),(1130,60,.9,150),(-30,40,.8,210)):
         c.save(); c.translate(x,y); c.rotate(q+3*math.sin(T*1.1+x)); c.scale(s_,s_); z=cub([(0,0),(-150,-200),(-120,-520),(0,-760),(120,-520),(150,-200),(0,0)],True); F(c,z,'#1d6b45'); S(c,quad((0,0),(10,-380),(0,-740)),14,'#2f9e57'); c.restore()
     c.restore(); c.restore()
+def dangle(c,T):
+    y=lerp(765,980,ez(seg(T,-.2,2.2)))+12*math.sin(T*5); x=1035+16*math.sin(T*2.2); L(c,x,-400,x,y-90,7,'#ffffff'); spidey(c,x,y,.92,T,dict(px=-.7,bob=.5))
 def intro(c,t,a,d):
+    intro_(c,t,a,d); (KT.TAU[0] or 0)<1.55 and title(c,a+.3,'SHHH...',"DON'T TELL HIM",270,110,140)
+def intro_(c,t,a,d):
     T=KT.TAU[0]; c.save(); cam(c,*KT.OV[0]); im,b,r=Lo.st('room3_'); c.drawImageRect(b,r,LQ); p=act(T,[(0,dict(eye=.35,px=-.3,py=.3,brow=0,mouth='flat')),(.75,dict(hr=6,mouth='open')),(1.25,dict(mouth='flat',hr=0,eye=.30)),(1.65,dict(px=.5,eye=.4)),(2.35,dict(eye=.9,px=.8,brow=30,hr=4))],dict(MB,x=700,y=1800,sc=.92,gest=0)); s_=math.sin(T*17); p.update(over=1,armL=(520+16*s_,1010+8*s_),bendL=1,armR=(650,1010)); p['hy']+=2*s_; c.restore(); c.save(); cam(c,*KT.OV[0]); chr_(c,'mike',t,p); c.restore(); leaves(c,T); tag3(c,T,.35,2.45,'THE HUSBAND','lives on the couch'); bug(c)
+    c.save(); cam(c,*KT.OV[0]); dangle(c,T); c.restore()
     if T<1.0:      # through the binoculars
         q=skia.Path(); q.addRect(skia.Rect.MakeWH(W,H)); k=2.0+2.4*ez(seg(T,.30,.70)); [q.addCircle(540+x*k,900,330*k) for x in (-190,190)]; q.setFillType(skia.PathFillType.kEvenOdd); c.save(); o=skia.Path(); o.addCircle(540-190*k,900,330*k); o2=skia.Path(); o2.addCircle(540+190*k,900,330*k); u=skia.Op(o,o2,skia.PathOp.kUnion_PathOp); c.clipPath(u,skia.ClipOp.kDifference,True); c.drawPaint(pt('#0f3a28')); c.restore()
 def bedroom_(c,t,a,d,dof=False):
@@ -102,7 +109,7 @@ def bedroom_(c,t,a,d,dof=False):
     if fight(t) or 6.35<t<7: c.drawRect(skia.Rect.MakeXYWH(DX-150,DG-10,300,14),pt('#fff6a0' if int(t*14)%2 else '#ff9d2e',1 if fight(t) else 0))
     if .0<t<1.2 or 1.2<=t<3: spidey(c,1060-60*ez(seg(t,2.0,2.9))+60,1700-250*ez(seg(t,2.0,2.9)),.30,t,dict(px=-.6,walk=1 if 2<t<2.9 else 0)) if t<2.95 else None
     bed3(c); chr_(c,'linda',t,LI(t),feet=False)
-    if t<3.3: chr_(c,'mike',t,ML(t))
+    if t<3.3 and (KT.TAU[0] or 9)>3.48: chr_(c,'mike',t,ML(t))
     if t>11.75 and t<16.6:        # he comes to the door himself, in the slipper
         k=bk(seg(t,11.80,12.02),1.4)*(1-seg(t,14.6,14.8)); y0=DG-6; c.save(); c.clipRect(skia.Rect.MakeXYWH(DX-260,DG-400,420,470)); X=DX-20-70*k; c.save(); c.translate(X,y0-40); spidey(c,0,0,.62,t,dict(px=-.7,py=-.2,bob=.6,walk=.6*(k<1))); c.restore(); slipper(c,X-42,y0+16,-3+3*math.sin(t*4),.42); [c.drawLine(X+q,y0-4,X+q,y0+22,pt(LN,1,StrokeWidth=7)) for q in (26,44)]; c.restore()
     if t>7.30: p=MO(t); t_=KT.TAU[0] or t; p['x']-=230*(13.34<t_<16.1); chr_(c,'mike',t,p)
@@ -149,7 +156,7 @@ def kerb(c,t,a,d):
     slipper(c,868,1668,4,.92); sp=act(t,[(16,dict(px=0,py=-.4)),(23.2,dict(px=-.75,py=-.1)),(24.7,dict(px=-.8)),(27.2,dict(px=0,py=0))],dict(px=0,py=-.4,hold=1,hs=-1)); spidey(c,866,1604,.72,t,sp)
     k=ez(seg(t,23.0,23.4)); ax,ay=lerp(800,770,k),lerp(1560,1500,k); S(c,quad((838,1590),(800,1604),(ax,ay+10)),9); c.save(); c.translate(ax,ay+14); c.rotate(lerp(20,-14,k)); c.scale(.72,.72); mallow(c); c.restore(); c.save(); c.translate(985,1688); rr(c,-40,-62,84,62,10,'#e8622a',LN,9); rr(c,-14,-80,30,20,8,None) if False else S(c,quad((-14,-62),(2,-86),(18,-62)),8); [L(c,x,-60,x,-2,7,'#8a3a1a') for x in (-22,26)]; c.restore()
     c.restore(); T=KT.TAU[0] or t; T<28.5 and bug(c); tag3(c,T,20.95,22.5,'NATURAL HABITAT','on fire','#ff9d2e',-840); c.drawPaint(skia.Paint(Color=col('#ff8a2a',.05+.05*fl),BlendMode=skia.BlendMode.kScreen))
-def fin(c,t,a,d): kerb(c,t,a,d); title(c,a-.2,'WOULD YOU','BURN IT DOWN?',330,150,150)
+def fin(c,t,a,d): kerb(c,t,a,d); title(c,a-.0,'WOULD YOU','BURN IT DOWN?',330,150,150)
 def R(x,y,z,r=0,sy=900): return (x,y+(960-sy)/z,z,r)
 EDL_=[
 (0,'in',R(700,1190,1.05,0,900),R(700,1170,1.18,0,900),'s','',1560),

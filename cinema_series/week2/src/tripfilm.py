@@ -203,7 +203,7 @@ def boot(c,t,a,d):
 def fin(c,t,a,d): scene_(c,t,a,d); title(c,a,'ONE TRIP','OR TWO?',400)
 def R(x,y,z,r=0,sy=900): return (x,y+(960-sy)/z,z,r)
 EDL_=[
-(0,'s1',R(610,1200,1.55,-1,900),R(640,1195,1.75,0,900),'s','',1420),
+(0,'s0',R(625,1200,1.50,0,980),R(640,1195,1.62,0,960),'s','',1420),
 (1.46,'s1',R(575,1130,2.5,2,860),R(578,1125,2.8,0,860),'s','cut',1450),
 (3.52,'s1',R(845,1110,2.5,-2,830),R(842,1110,2.75,0,830),'s','cut',1450),
 (4.72,'s1',R(585,1090,3.0,0,860),R(590,1085,3.7,0,860),'s','cut',1450),
@@ -229,7 +229,7 @@ EDL_=[
 (30.16,'s1',R(2165,-170,2.4,-1,800),R(2170,-175,2.6,0,800),'s','whipr',1420),
 (31.34,'fin',R(2010,-740,1.55,0,960),R(2010,-745,1.66,0,960),'s','cut',1420)]
 w_=lambda f,*k,**q:(lambda c,t,a,d:f(c,t,a,d,*k,**q))
-film('trip',EDL_,dict(s1=scene_,w1=w_(follow,1.35,1.55),w2=w_(follow,1.30,1.45,-20),w3=w_(follow,1.55,1.95,10),fing=fingers,boot=boot,arm=armcam,fin=fin),{'two','trips.','father','died.','alive.','me.','hand,','weak,','Margaret!','purple.','back!','One','trip.','milk?','Still.','One.','Trip.','stretch?','friend!'},
+film('trip',EDL_,dict(s0=lambda c,t,a,d:(scene_(c,t,a,d),title(c,a+.3,"HE'D RATHER DIE",'THAN TAKE 2 TRIPS',270,118,118)),s1=scene_,w1=w_(follow,1.35,1.55),w2=w_(follow,1.30,1.45,-20),w3=w_(follow,1.55,1.95,10),fing=fingers,boot=boot,arm=armcam,fin=fin),{'two','trips.','father','died.','alive.','me.','hand,','weak,','Margaret!','purple.','back!','One','trip.','milk?','Still.','One.','Trip.','stretch?','friend!'},
  shk=dict(s1=lambda t,a:sum(imp(t,q,7,14) for q in LOAD)+(3 if 5.6<t<6.3 else 0)+imp(t,18.0,14,9)+imp(t,19.34,34)+imp(t,27.2,26,7),w1=lambda t,a:0,arm=lambda t,a:0),fast=[(24.6,26.7,9),(18.5,18.8,4)],capend={'alive.':4.75,'me.':5.66},wp=o_)
 if 'TRIPSET' not in globals(): Lo.SETS['bldg_']=surf(bldg,3100,3750,1.3,700,1500)
 if __name__=='__main__': KT.main()

@@ -115,6 +115,7 @@ def world(c,im,b,r,dof=False):
     q=KT.OV[0] or (540,960,1,0); cam(c,*q[:3],q[3]); c.drawImageRect(b if dof else im,r,LQ)
 def scr(c,f): c.save(); c.resetMatrix(); f(c); c.restore()
 def title(c,a,l1,l2,y=430,s1=132,s2=146):
+    if KT.CLEAN: return
     if a<=.08: return
     k=bk(cl((a-.08)/.18),1.1); c.save(); c.resetMatrix(); c.translate(W/2,y); c.scale(k,k); f=skia.Font(TF,1)
     for l,s,yy,cc in ((l1,s1,-60,'#ffffff'),(l2,s2,86,'#ffe14a')):
@@ -122,6 +123,7 @@ def title(c,a,l1,l2,y=430,s1=132,s2=146):
     c.restore()
 def big(c,t,t0,w,x=540,y=800,s=230,dur=.7,rot=-7,c1='#ffffff',c2='#ffe14a'):
     """comic sound word"""
+    if KT.CLEAN: return
     a=t-t0
     if not 0<=a<dur: return
     k=bk(cl(a/.12),2.2); o=1-seg(a,dur-.2,dur); f_=skia.Font(TF,s); L_=f_.measureText(w)*.88; s_=s*min(1,980/L_); f_.setSize(s_); c.save(); c.resetMatrix(); c.saveLayer(None,skia.Paint(Alphaf=o)); c.translate(x+9*math.sin(a*90)*(1-cl(a/.4)),y); c.rotate(rot); c.scale(k,k); xx=-f_.measureText(w)/2*.88

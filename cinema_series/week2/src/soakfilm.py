@@ -179,7 +179,7 @@ def out_(c,t,a,d):
         p['over_']=sprout
     p=chr_(c,'mike',t,p); suitcase(c,520,1740,.8,cc='#e8622a'); hx,hy_=wpt(p,(500,250)); [ (lambda u,x:c.drawCircle(x,hy_+30+500*u*u,7,pt('#cfe0ff',1-u)))((t*1.4+q*.21)%1,hx-120+q*58) for q in range(5)]; [ (lambda u:c.drawOval(skia.Rect.MakeXYWH(hx-150+q*70-20*u,hy_-10-30*u,40*u,14*u),pt('#ffffff',.8*(1-u),Style=skia.Paint.kStroke_Style,StrokeWidth=5)))((t*3+q*.3)%1) for q in range(4)]
     rain(c,t); c.restore()
-def fin(c,t,a,d): out_(c,t,a,d); title(c,a-1.15,'HOW LONG IS YOURS','SOAKING?',1560,104,190)
+def fin(c,t,a,d): out_(c,t,a,d); title(c,a-.55,'HOW LONG IS YOURS','SOAKING?',1560,104,190)
 def slamd(c,t,a,d):
     c.drawPaint(pt('#4fc3c8')); [c.drawLine(0,y,1080,y,pt('#2a8088',1,StrokeWidth=8)) for y in range(0,1920,92)]; k=1-ez(seg(a,.0,.14)); rr(c,150,180,780,1700,20,'#ffffff',LN,22); c.drawRect(skia.Rect.MakeXYWH(200,230,680,1690),pt('#ffdf9a')); w=680*(1-.8*k); rr(c,200,230,w,1700,10,'#ff5d73',LN,18); [rr(c,200+w*.12,330+q*520,w*.76,420,14,'#ff7f90',LN,12) for q in range(3)]; c.drawCircle(200+w*.88,1130,34,pt(LN)); c.drawCircle(200+w*.88,1130,23,pt('#ffd15c')); rain(c,t)
 def R(x,y,z,r=0,sy=900): return (x,y+(960-sy)/z,z,r)
