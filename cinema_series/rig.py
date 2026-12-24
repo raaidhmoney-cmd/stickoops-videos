@@ -75,7 +75,8 @@ DEF=dict(eye=.05,px=.55,py=0,brow=0,brow_a=0,smirk=1,mouth='smirk',m=1,hx=0,hy=0
 def P(**k): d=dict(DEF); d.update(k); return d
 
 def mike(c,p,t=0):
-    soot=p['soot']; skin='#f7ede8' if soot<.5 else '#7d736e'; shirt='#e1d5ad' if soot<.5 else '#3b352c'; pants='#6189b3' if soot<.5 else '#2b3543'
+    G=p.get('guy') or {}; soot=p['soot']; skin='#f7ede8' if soot<.5 else '#7d736e'; shirt='#e1d5ad' if soot<.5 else '#3b352c'; pants='#6189b3' if soot<.5 else '#2b3543'
+    skin=G.get('skin',skin)
     c.save(); c.translate(500,1365); c.scale(1/math.sqrt(p['sq']),p['sq']); c.translate(-500,-1365)
     legL=limb(c,(412+p['lean']*.0,1128),p['footL'],119,119,-1); legR=limb(c,(612,1118),p['footR'],123,123,-1)
     for f in (p['footL'],p['footR']):
@@ -90,11 +91,24 @@ def mike(c,p,t=0):
             for q in ((10,-34),(26,-32),(36,-14)): S(c,quad((h[0]+10,h[1]-2),(h[0]+16,h[1]-16),(h[0]+q[0],h[1]+q[1])),8)
         else: hand(c,h,a,p['handR'])
     if p['front']=='L': pass
-    bl_=p.get('belly',0); b=body_path(bl_); F(c,b,skin); c.save(); c.clipPath(b,skia.ClipOp.kIntersect,True)
+    bl_=p.get('belly',G.get('belly',0)); b=body_path(bl_); F(c,b,skin); c.save(); c.clipPath(b,skia.ClipOp.kIntersect,True)
     sh=skia.Path(); sh.moveTo(432,740); sh.cubicTo(446,850,420,900,376,980); sh.lineTo(300,980); sh.lineTo(300,1200); sh.lineTo(900,1200); sh.lineTo(900,980); sh.lineTo(575,760); sh.lineTo(552,770); sh.cubicTo(560,890,556,965,505,965); sh.cubicTo(445,965,438,870,446,760); sh.close()
     F(c,sh,shirt); S(c,sh,6)
     pt=skia.Path(); pt.moveTo(300,1012); pt.lineTo(360,1022+20*bl_); pt.cubicTo(440,1052+34*bl_,530+60*bl_,1036+56*bl_,640+150*bl_,988+44*bl_); pt.lineTo(900,1200); pt.lineTo(300,1200); pt.close(); F(c,pt,pants); S(c,pt,8)
-    if bl_>.35: S(c,quad((560+70*bl_,1012),(572+72*bl_,1022),(584+72*bl_,1010)),6)
+    if bl_>.35 and not G.get('suit'): S(c,quad((560+70*bl_,1012),(572+72*bl_,1022),(584+72*bl_,1010)),6)
+    if G.get('suit'):
+        su,sd=G['suit'],G['suitD']; z=skia.Path(); z.moveTo(300,720); z.lineTo(900,720); z.lineTo(900,1220); z.lineTo(300,1220); z.close(); F(c,z,su)
+        if G.get('priest'):
+            for xx in (440,520+60*bl_): S(c,quad((xx,900),(xx-6,1030),(xx-14,1170)),6,sd)
+            S(c,quad((380,1010),(510,1050),(660+130*bl_,1000)),30,'#5b2a86'); S(c,quad((470,820),(490,960),(480,1160)),38); S(c,quad((470,820),(490,960),(480,1160)),24,'#ffd15c'); S(c,quad((476,1080),(500,1080),(478,1080)),5,'#8a5a1a')
+            z=skia.Path(); z.addRoundRect(skia.Rect.MakeXYWH(440,770,130,54),8,8); F(c,z,'#ffffff'); S(c,z,7)
+        else:
+            z=skia.Path(); z.moveTo(446,752); z.lineTo(572,752); z.lineTo(530+34*bl_,968); z.close(); F(c,z,G.get('shirt','#ffffff')); S(c,z,6)
+            if G.get('tie'): z=skia.Path(); z.moveTo(496,796); z.lineTo(526,796); z.lineTo(518+8*bl_,824); z.lineTo(544+24*bl_,930); z.lineTo(526+28*bl_,962); z.lineTo(504+20*bl_,930); z.lineTo(502,824); z.close(); F(c,z,G['tie']); S(c,z,6)
+            for q in (((446,752),(410,800),(452,850),(530+34*bl_,970)),((572,752),(622,806),(586+20*bl_,850),(530+34*bl_,970))):
+                z=skia.Path(); z.moveTo(*q[0]); [z.lineTo(*k) for k in q[1:]]; z.close(); F(c,z,sd); S(c,z,7)
+            S(c,quad((530+34*bl_,970),(528+50*bl_,1070),(520+50*bl_,1200)),7); [c.drawCircle(556+56*bl_,y,8,skia.Paint(Color=K,AntiAlias=True)) for y in (1010,1070)]
+            if G.get('flower'): [c.drawCircle(612+dx,872+dy,11,skia.Paint(Color=col('#ff5d73'),AntiAlias=True)) for dx,dy in ((-10,0),(10,0),(0,-10),(0,10))]; c.drawCircle(612,872,7,skia.Paint(Color=col('#ffe14a'),AntiAlias=True))
     if p.get('robe'):
         rb=skia.Path(); rb.moveTo(420,740); rb.cubicTo(470,860,500,960,512,1060); rb.lineTo(505,1200); rb.lineTo(340,1200); rb.lineTo(340,740); rb.close(); F(c,rb,'#8f1d3f'); S(c,rb,7)
         rb=skia.Path(); rb.moveTo(560,740); rb.cubicTo(560,860,540,960,512,1060); rb.lineTo(525,1200); rb.lineTo(680,1200); rb.lineTo(680,740); rb.close(); F(c,rb,'#a8254b'); S(c,rb,7)
@@ -116,7 +130,9 @@ def mike(c,p,t=0):
         for x in (395,735): c.drawOval(skia.Rect.MakeXYWH(x-42,588,84,44),skia.Paint(Color=col('#ff7f8a',.38*p['blush']),AntiAlias=True,MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle,12)))
     S(c,hp,14)
     w=lambda i:math.sin(t*5+i*1.3)*(5+10*p['hair'])
-    for i,(b0,b1,m1,tip) in enumerate((((527,216),(558,170),(560,108),(597,82)),((588,212),(608,170),(655,140),(688,90)),((637,238),(662,196),(716,178),(772,136)))):
+    HS=G.get('hairs')
+    if HS: HS(c,t)
+    for i,(b0,b1,m1,tip) in enumerate(() if HS else (((527,216),(558,170),(560,108),(597,82)),((588,212),(608,170),(655,140),(688,90)),((637,238),(662,196),(716,178),(772,136)))):
         ww=w(i); hh=p['hair']; q=skia.Path(); q.moveTo(*b0); q.quadTo(b0[0]+4,b1[1]+12,*b1)
         kx=(m1[0]-b1[0]); e=(tip[0]+ww-hh*20*(1-i),tip[1]-60*hh)
         if i==0: q.cubicTo(572,150,550,115+0*ww,560+ww*.4,98-30*hh); q.quadTo(566+ww*.6,82-45*hh,*e)
@@ -140,6 +156,16 @@ def mike(c,p,t=0):
         for x in (505,548,592,636): S(c,quad((x,674),(x+2,706),(x,738)),5)
     elif m=='open':
         o=skia.Path(); o.addOval(skia.Rect.MakeXYWH(520,672,110,30+62*p['m'])); F(c,o,'#5d1620'); c.save(); c.clipPath(o,skia.ClipOp.kIntersect,True); c.drawOval(skia.Rect.MakeXYWH(535,672+18+44*p['m'],80,60),skia.Paint(Color=col('#e4646c'),AntiAlias=True)); c.restore(); S(c,o,8)
+    if G.get('face'): G['face'](c,t,p)
+    if p.get('fly') is not None:
+        fx,fy,fr=p['fly']; c.save(); c.translate(fx,fy); c.rotate(fr); fl_=math.sin(t*150)
+        for s_ in (-1,1): z=skia.Path(); z.addOval(skia.Rect.MakeXYWH(-30 if s_<0 else 2,-34-8*fl_*s_,28,34)); F(c,z,col('#dff3ff',.85)); S(c,z,4)
+        for q in (-14,0,14): S(c,quad((q,6),(q-4,16),(q-8,22)),4)
+        c.drawOval(skia.Rect.MakeXYWH(-22,-14,44,26),skia.Paint(Color=col('#2b2f3a'),AntiAlias=True)); c.drawCircle(22,-4,12,skia.Paint(Color=K,AntiAlias=True)); c.drawCircle(26,-8,5,skia.Paint(Color=col('#ff4b3e'),AntiAlias=True)); c.restore()
+    if p.get('vein'):
+        v=p['vein']*(.8+.2*math.sin(t*18)); c.save(); c.translate(420,262); c.scale(v,v)
+        for a_ in range(4): c.save(); c.rotate(a_*90); S(c,quad((12,-38),(12,-12),(38,-12)),13,'#d22b3f'); c.restore()
+        c.restore()
     if p.get('pot'):
         z=skia.Path(); z.moveTo(300,330); z.cubicTo(300,40,790,30,800,320); z.close(); F(c,z,'#aeb9c4'); c.save(); c.clipPath(z,skia.ClipOp.kIntersect,True)
         for yy in range(130,320,44):
@@ -158,6 +184,8 @@ LDEF=dict(eye=.42,px=.45,py=0,brow=0,brow_a=0,mouth='smile',hx=0,hy=0,hr=0,lean=
 def LP(**k): d=dict(LDEF); d.update(k); return d
 TH_L=dict(skin='#fbe3d6',hair='#8a2f3c',hairD='#6b2130',hairL='#b14a55',dress='#f2555a',dressD='#c93a48',lid='#c79ad6',red='#d22b3f',shoe='#f2555a')
 TH_M=dict(skin='#f6d3bd',hair='#f3bd45',hairD='#c78a1f',hairL='#ffe39a',dress='#10a487',dressD='#0a7866',lid='#f28ab2',red='#e8437a',shoe='#10a487')
+TH_W=dict(TH_L,dress='#2c2440',dressD='#191228',shoe='#2c2440')
+def widow(c,p,t=0): linda(c,p,t,TH_W)
 TH_O=dict(skin='#f7dccb',hair='#b9b4c9',hairD='#8b84a3',hairL='#e4e0f0',dress='#7b4fc4',dressD='#5b3599',lid='#8fc4e8',red='#c2255c',shoe='#7b4fc4')
 def mom(c,p,t=0): linda(c,p,t,TH_O)
 def model(c,p,t=0): linda(c,p,t,TH_M)
@@ -255,6 +283,11 @@ def linda(c,p,t=0,TH=TH_L):
     band=skia.Path(); band.moveTo(478,160); band.quadTo(545,186,616,158); S(c,band,24); S(c,band,12,'#ffd15c')
     for i,(x,y,ex,ey) in enumerate(((470,60,418,18),(630,60,690,14))): S(c,cub([(x,y),(x+(ex-x)*.2,y-40),(x+(ex-x)*.6,y+6),(ex+sw,ey)]),7)
     c.drawCircle(300+sw*.2,640,17,skia.Paint(Color=col('#ffd15c'),AntiAlias=True)); c.drawCircle(300+sw*.2,640,17,skia.Paint(Color=K,AntiAlias=True,Style=skia.Paint.kStroke_Style,StrokeWidth=6))
+    if p.get('veil') is not None:
+        v=p['veil']; yb=lerp(300,690,v); z=skia.Path(); z.moveTo(300,250); z.quadTo(540,150,780,250); z.lineTo(800,yb-20); z.quadTo(560,yb+70,276,yb-10); z.close(); c.save(); c.clipPath(z,skia.ClipOp.kIntersect,True); c.drawPaint(skia.Paint(Color=col('#120c1e',.34)))
+        for q in range(-20,40): S(c,quad((q*34,100),(q*34+300,450),(q*34+600,800)),2.5,col('#120c1e',.55)); S(c,quad((q*34+600,100),(q*34+300,450),(q*34,800)),2.5,col('#120c1e',.55))
+        c.restore(); S(c,quad((276,yb-10),(560,yb+70),(800,yb-20)),9,'#120c1e')
+        z=cub([(330,250),(380,170),(700,170),(770,250),(770,290),(330,290),(330,250)],True); F(c,z,'#241b38'); S(c,z,12); [c.drawCircle(400+dx,226+dy,22,skia.Paint(Color=K,AntiAlias=True)) for dx,dy in ((0,0),(26,14),(-20,18))]; [c.drawCircle(400+dx,226+dy,16,skia.Paint(Color=col('#c2255c'),AntiAlias=True)) for dx,dy in ((0,0),(26,14),(-20,18))]
     c.restore()
     LADY_TAIL(c,p,coat)
 def LADY_TAIL(c,p,coat):
@@ -285,3 +318,22 @@ def dog(c,p,t=0):
     c.restore()
     col_=quad((452,1068),(540,1108),(640,1072)); S(c,col_,32); S(c,col_,18,'#ff3b4e'); c.drawCircle(560,1108,16,skia.Paint(Color=K,AntiAlias=True)); c.drawCircle(560,1108,10,skia.Paint(Color=col('#ffd15c'),AntiAlias=True))
     c.restore()
+
+def _h_boss(c,t):
+    for s_ in (((300,420),(270,470),(290,600),(330,640),(350,560),(330,470),(320,400)),((770,380),(800,420),(806,500),(786,560),(772,520),(770,440),(764,390))): z=cub([s_[0],*s_[1:4],*s_[4:7]],False); z.close(); F(c,z,'#8d8a94'); S(c,z,11)
+    S(c,quad((420,190),(520,120),(640,186)),22); S(c,quad((420,190),(520,120),(640,186)),9,'#8d8a94')
+def _f_boss(c,t,p):
+    z=cub([(470,672),(510,622),(570,640),(600,660),(640,632),(690,620),(724,664),(690,690),(640,700),(600,684),(560,706),(500,704),(470,672)],True); F(c,z,'#8d8a94'); S(c,z,10)
+def _h_steve(c,t):
+    z=cub([(300,420),(280,300),(330,190),(430,140),(480,40),(720,20),(790,120),(820,170),(800,230),(770,250),(770,300),(780,350),(772,400),(740,300),(690,270),(560,280),(440,290),(360,310),(345,430),(330,460),(306,460),(300,420)][:19],False); z.close(); F(c,z,'#5a3a22'); S(c,z,13); S(c,quad((420,210),(560,90),(730,120)),8,'#8a5e3a'); S(c,quad((400,260),(540,170),(720,190)),8,'#8a5e3a')
+def _f_steve(c,t,p):
+    for i in range(34): x=360+(i*61)%380; y=690+(i*37)%84; c.drawCircle(x,y,4,skia.Paint(Color=col('#5a3a22',.6),AntiAlias=True))
+def _h_priest(c,t):
+    for s_ in (((302,400),(250,440),(262,560),(318,590),(350,520),(330,460),(326,400)),((772,370),(810,410),(816,500),(786,540),(764,500),(770,430),(764,380))): z=cub([s_[0],*s_[1:4],*s_[4:7]],False); z.close(); F(c,z,'#f4f2ee'); S(c,z,11)
+def _f_priest(c,t,p):
+    for x in (508,683): c.drawCircle(x,494,104,skia.Paint(Color=K,AntiAlias=True,Style=skia.Paint.kStroke_Style,StrokeWidth=12)); 
+    S(c,quad((596,480),(603,472),(610,480)),10)
+BOSS=dict(skin='#f3cdb4',suit='#59606e',suitD='#3d434f',tie='#b3122b',belly=.8,hairs=_h_boss,face=_f_boss)
+STEVE=dict(skin='#f0c7a2',suit='#2f5fa8',suitD='#1f4378',shirt='#ffffff',tie='#1b2b4a',hairs=_h_steve,face=_f_steve)
+PRIEST=dict(skin='#f6d9c6',suit='#2a2433',suitD='#15101c',priest=1,hairs=_h_priest,face=_f_priest)
+DEAD=dict(suit='#2b2f3e',suitD='#191c27',tie='#111319',flower=1)

@@ -1258,6 +1258,13 @@
     "title": "The Diary",
     "file": "cinema_series/diary/the_diary.mp4",
     "sec": 26.7
+   },
+   {
+    "n": 3,
+    "title": "Fake Death",
+    "file": "cinema_series/fake_death/fake_death.mp4",
+    "sec": 30.0,
+    "note": "same funeral theme as Ep12, keep them days apart"
    }
   ],
   "style": "Mike rebuilt from the user drawing, Linda same line style; female narrator af_heart; centred word captions, no speech boxes; 20-30 s; twist plus topper; question on the last frame",
