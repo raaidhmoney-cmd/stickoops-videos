@@ -23,12 +23,13 @@ def chunks():
         else: m.append(c)
     return m
 CH=chunks(); KEY={'model','husband.','flirted.','married!','proud,','dollars,','ALWAYS','angel!','followed','Mike.','half.','hundred','Five','No.'}
-CAPY=[1205]
+CAPY=[1205]; HOLD=[]
 def captions(c,t):
     cur=None
     for i,ch in enumerate(CH):
         end=CH[i+1][0][1]-.02 if i+1<len(CH) else D
-        if (ch[0][1]-.03 if i else -1)<=t<min(end,ch[-1][2]+.38): cur=ch
+        lim=min([v for v in HOLD if v>ch[-1][1]+.05] or [1e9])   # never carry a caption over a cut
+        if (ch[0][1]-.03 if i else -1)<=t<min(end,ch[-1][2]+.38,lim-.001): cur=ch
     if not cur: return
     a=t-(cur[0][1]-.03); f=skia.Font(TF,132); words=[w[0].upper().rstrip(',') if w[0]!='I' else 'I' for w in cur]; sz=132
     while True:

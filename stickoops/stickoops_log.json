@@ -1243,5 +1243,24 @@
    "7 3:07 AM": "Every night at 3:07, Linda checked if her husband was still breathing. \"She loves me SO much,\" Mike told his friends. One night, he decided to test her. He held his breath. Linda leaned in. She listened. She gasped. Then she ran to the phone. \"Hi, it's Linda. Yes... we can move the wedding up.\""
   },
   "evidence": "Ricks Clips gag-titled Shorts Jul-Aug 58K-1.06M vs stories Oct+ up to 36M; top-50 Shorts median 22 s; 48-Short chart: 16-30 s avg 44.6M"
+ },
+ "cinema_series": {
+  "status": "drafts, NOT posted, waiting for the user to approve and pick dates",
+  "stories": [
+   {
+    "n": 1,
+    "title": "The Loyalty Test",
+    "file": "cinema_series/loyalty_test_v2/loyalty_test_v2.mp4",
+    "sec": 30
+   },
+   {
+    "n": 2,
+    "title": "The Diary",
+    "file": "cinema_series/diary/the_diary.mp4",
+    "sec": 26.7
+   }
+  ],
+  "style": "Mike rebuilt from the user drawing, Linda same line style; female narrator af_heart; centred word captions, no speech boxes; 20-30 s; twist plus topper; question on the last frame",
+  "checks": "captions must not carry over a cut or cover a face; view frames of every shot; transcribe the final mix"
  }
 }

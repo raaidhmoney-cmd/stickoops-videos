@@ -12,6 +12,7 @@ def env_(t,who):
     i=int(t*60); return ENV[min(i,len(ENV)-1)] if spk(t)==who else 0
 SHOT=[('cafe',0),('bar',T0[1]-.08),('no',T0[2]-.10),('call',T0[3]-.08),('split',T0[5]-.12),('beach',T0[6]-.08),('drown',T0[7]-.08),('throw',T0[8]-.06),('mom2',T0[9]-.10),('bed',T0[10]-.08),('roof',T0[12]-.08),('broke',T0[13]-.10),('street',WT(13,4)-.10),('hall',T0[14]-.10),('mike',T0[15]-.08),('girl',T0[16]-.06),('huh',T0[17]-.06),('mom',WT(17,1)-.08),('three',T0[18]-.10),('react',T1[18]+.12)]
 CUT2=[s[1] for s in SHOT]+[D]
+Lo.HOLD[:]=CUT2
 OLD=dict(cafe=0,bar=1,no=2,call=9,street=10,hall=11,mike=12)
 OC=list(Lo.CUTS)+[Lo.TL['D']]; ODUR={k:([0,2.55,3.88,5.88,8.58,9.28,9.98,10.72,11.86,14.66,16.08,18.5,19.98,21.40,22.56,23.96][v+1]-[0,2.55,3.88,5.88,8.58,9.28,9.98,10.72,11.86,14.66,16.08,18.5,19.98,21.40,22.56,23.96][v]) for k,v in OLD.items()}
 _cap=Lo.captions

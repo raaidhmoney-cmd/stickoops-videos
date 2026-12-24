@@ -69,7 +69,7 @@ def hand(c,h,ang,kind,color=K,sc=1.0):
 
 def watch(c,h,a):
     x,y=h[0]-40*math.cos(a),h[1]-40*math.sin(a); c.drawCircle(x,y,24,skia.Paint(Color=K,AntiAlias=True)); c.drawCircle(x,y,17,skia.Paint(Color=col('#ffc21f'),AntiAlias=True)); c.drawCircle(x,y,10,skia.Paint(Color=col('#fff6d8'),AntiAlias=True)); S(c,quad((x,y),(x+1,y-4),(x+1,y-7)),3)
-def body_path(o): return cub([(425,762),(380,825),(366,930),(378,1050),(382,1090),(384,1112),(396,1122),(460,1155),(560,1155),(622,1112),(634,1102),(634,1094),(630,1080),(598,995),(556,890),(568,792)])
+def body_path(o): return cub([(425,762),(380-20*o,825),(366-40*o,930),(378-34*o,1050),(382-24*o,1090),(384-20*o,1112),(396-14*o,1122),(460,1155+14*o),(560+40*o,1155+16*o),(622+70*o,1118),(634+96*o,1108),(640+128*o,1090),(638+140*o,1060),(630+165*o,975+8*o),(566+70*o,880),(568,792)])
 
 DEF=dict(eye=.05,px=.55,py=0,brow=0,brow_a=0,smirk=1,mouth='smirk',m=1,hx=0,hy=0,hr=0,lean=0,sq=1,armL=(655,838),armR=(702,832),bendL=1,bendR=1,handL='point',handR='ok',footL=(412,1362),footR=(582,1360),soot=0,hair=0,sweat=0,blush=0,front='L')
 def P(**k): d=dict(DEF); d.update(k); return d
@@ -90,10 +90,11 @@ def mike(c,p,t=0):
             for q in ((10,-34),(26,-32),(36,-14)): S(c,quad((h[0]+10,h[1]-2),(h[0]+16,h[1]-16),(h[0]+q[0],h[1]+q[1])),8)
         else: hand(c,h,a,p['handR'])
     if p['front']=='L': pass
-    b=body_path(0); F(c,b,skin); c.save(); c.clipPath(b,skia.ClipOp.kIntersect,True)
-    sh=skia.Path(); sh.moveTo(432,740); sh.cubicTo(446,850,420,900,376,980); sh.lineTo(360,1200); sh.lineTo(660,1200); sh.lineTo(640,980); sh.lineTo(575,760); sh.lineTo(552,770); sh.cubicTo(560,890,556,965,505,965); sh.cubicTo(445,965,438,870,446,760); sh.close()
+    bl_=p.get('belly',0); b=body_path(bl_); F(c,b,skin); c.save(); c.clipPath(b,skia.ClipOp.kIntersect,True)
+    sh=skia.Path(); sh.moveTo(432,740); sh.cubicTo(446,850,420,900,376,980); sh.lineTo(300,980); sh.lineTo(300,1200); sh.lineTo(900,1200); sh.lineTo(900,980); sh.lineTo(575,760); sh.lineTo(552,770); sh.cubicTo(560,890,556,965,505,965); sh.cubicTo(445,965,438,870,446,760); sh.close()
     F(c,sh,shirt); S(c,sh,6)
-    pt=skia.Path(); pt.moveTo(360,1022); pt.cubicTo(440,1052,530,1036,640,988); pt.lineTo(660,1200); pt.lineTo(350,1200); pt.close(); F(c,pt,pants); S(c,pt,8)
+    pt=skia.Path(); pt.moveTo(300,1012); pt.lineTo(360,1022+20*bl_); pt.cubicTo(440,1052+34*bl_,530+60*bl_,1036+56*bl_,640+150*bl_,988+44*bl_); pt.lineTo(900,1200); pt.lineTo(300,1200); pt.close(); F(c,pt,pants); S(c,pt,8)
+    if bl_>.35: S(c,quad((560+70*bl_,1012),(572+72*bl_,1022),(584+72*bl_,1010)),6)
     if p.get('robe'):
         rb=skia.Path(); rb.moveTo(420,740); rb.cubicTo(470,860,500,960,512,1060); rb.lineTo(505,1200); rb.lineTo(340,1200); rb.lineTo(340,740); rb.close(); F(c,rb,'#8f1d3f'); S(c,rb,7)
         rb=skia.Path(); rb.moveTo(560,740); rb.cubicTo(560,860,540,960,512,1060); rb.lineTo(525,1200); rb.lineTo(680,1200); rb.lineTo(680,740); rb.close(); F(c,rb,'#a8254b'); S(c,rb,7)
@@ -139,6 +140,11 @@ def mike(c,p,t=0):
         for x in (505,548,592,636): S(c,quad((x,674),(x+2,706),(x,738)),5)
     elif m=='open':
         o=skia.Path(); o.addOval(skia.Rect.MakeXYWH(520,672,110,30+62*p['m'])); F(c,o,'#5d1620'); c.save(); c.clipPath(o,skia.ClipOp.kIntersect,True); c.drawOval(skia.Rect.MakeXYWH(535,672+18+44*p['m'],80,60),skia.Paint(Color=col('#e4646c'),AntiAlias=True)); c.restore(); S(c,o,8)
+    if p.get('pot'):
+        z=skia.Path(); z.moveTo(300,330); z.cubicTo(300,40,790,30,800,320); z.close(); F(c,z,'#aeb9c4'); c.save(); c.clipPath(z,skia.ClipOp.kIntersect,True)
+        for yy in range(130,320,44):
+            for xx in range(330,800,48): c.drawCircle(xx+(yy//44%2)*24,yy,8,skia.Paint(Color=col('#5f6b78'),AntiAlias=True))
+        S(c,quad((360,250),(400,130),(520,100)),20,'#e3ebf2'); c.restore(); S(c,z,13); S(c,quad((276,330),(550,352),(824,320)),36); S(c,quad((276,330),(550,352),(824,320)),20,'#8d99a6')
     if p['sweat']>0:
         for i,(x,y0) in enumerate(((352,330),(330,420),(640,250),(745,300))):
             f=(t*.9+i*.37)%1; y=y0+f*170; a=p['sweat']*min(1,4*f,4*(1-f)); d=skia.Path(); d.moveTo(x,y-24); d.cubicTo(x+4,y-8,x+15,y,x+15,y+9); d.cubicTo(x+15,y+27,x-15,y+27,x-15,y+9); d.cubicTo(x-15,y,x-4,y-8,x,y-24)
@@ -255,3 +261,27 @@ def LADY_TAIL(c,p,coat):
     if p.get('over'):
         h,a=limb(c,(448,806),p['armL'],140,132,p['bendL']); hand(c,h,a,p['handL'])
     c.restore(); c.restore()
+
+DDEF=dict(eye=.35,px=.4,py=0,brow=0,mouth='flat',step=0,tail=0,hr=0,hold=None,sq=1)
+def dog(c,p,t=0):
+    """faces right; units like the people, feet at y=1365, about 620 tall"""
+    p={**DDEF,**p}; fur='#d79a5b'; dk='#9c6432'; w=lambda q:36*math.sin(p['step']+q); up=lambda q:26*max(0,math.cos(p['step']+q))
+    c.save(); c.translate(500,1365); c.scale(1/math.sqrt(p['sq']),p['sq']); c.translate(-500,-1365)
+    tw=p['tail']; S(c,cub([(330,1150),(260,1120),(220+tw,1060),(236+tw*1.4,980)]),40); S(c,cub([(330,1150),(260,1120),(220+tw,1060),(236+tw*1.4,980)]),22,dk)
+    for x,q in ((372,math.pi),(560,0)): S(c,quad((x,1240),(x+w(q)*.4,1310),(x+w(q),1352-up(q))),34); S(c,quad((x,1240),(x+w(q)*.4,1310),(x+w(q),1352-up(q))),16,dk)
+    b=cub([(320,1110),(330,1050),(420,1040),(480,1060),(560,1040),(630,1080),(626,1170),(622,1250),(560,1276),(470,1276),(380,1276),(318,1240),(320,1110)],True); F(c,b,fur); S(c,b,14); S(c,quad((400,1220),(470,1250),(540,1230)),7,dk)
+    for x,q in ((410,0),(600,math.pi)): S(c,quad((x,1240),(x+w(q)*.4,1310),(x+w(q),1356-up(q))),36); S(c,quad((x,1240),(x+w(q)*.4,1310),(x+w(q),1356-up(q))),18,fur)
+    c.save(); c.translate(560,1050); c.rotate(p['hr']); c.translate(-560,-1050)
+    e1=cub([(420,800),(350,800),(310,900),(330,1010),(340,1060),(400,1060),(430,980),(450,920),(450,850),(420,800)],True); F(c,e1,dk); S(c,e1,13)
+    h=cub([(540,740),(430,740),(390,840),(400,930),(410,1030),(480,1080),(570,1080),(660,1080),(760,1070),(780,1000),(790,950),(740,920),(700,900),(690,800),(640,740),(540,740)],True); F(c,h,fur); S(c,h,14)
+    m=cub([(620,960),(680,930),(770,940),(784,990),(780,1050),(690,1070),(630,1060),(590,1040),(590,980),(620,960)],True); F(c,m,'#f6dfbf'); 
+    eye(c,520,890,52,62,p['eye'],p['px'],p['py'],fur,False,10); eye(c,632,886,50,60,p['eye'],p['px'],p['py'],fur,False,10)
+    S(c,quad((478,810-p['brow']),(516,790-p['brow']),(556,806-p['brow']*.4)),9); S(c,quad((604,802-p['brow']*.4),(640,786-p['brow']),(674,806-p['brow'])),9)
+    n=skia.Path(); n.addOval(skia.Rect.MakeXYWH(728,924,68,50)); F(c,n,K); c.drawCircle(748,940,8,skia.Paint(Color=col('#ffffff'),AntiAlias=True))
+    if p['mouth']=='flat': S(c,quad((640,1030),(700,1018),(756,1030)),8)
+    elif p['mouth']=='yuck': S(c,cub([(636,1036),(660,1010),(680,1010),(700,1034),(720,1056),(744,1030),(760,1022)]),8); z=skia.Path(); z.addRoundRect(skia.Rect.MakeXYWH(676,1030,44,60),20,20); F(c,z,'#ff7f97'); S(c,z,8)
+    if p.get('hat'):
+        z=cub([(380,790),(470,840),(620,830),(720,770),(740,740),(690,740),(660,736),(650,640),(600,620),(540,640),(480,620),(430,650),(430,750),(400,750),(360,760),(380,790)],True); F(c,z,'#4a5a8a'); S(c,z,12); S(c,quad((432,744),(540,776),(658,736)),24,'#2b3658')
+    c.restore()
+    col_=quad((452,1068),(540,1108),(640,1072)); S(c,col_,32); S(c,col_,18,'#ff3b4e'); c.drawCircle(560,1108,16,skia.Paint(Color=K,AntiAlias=True)); c.drawCircle(560,1108,10,skia.Paint(Color=col('#ffd15c'),AntiAlias=True))
+    c.restore()
