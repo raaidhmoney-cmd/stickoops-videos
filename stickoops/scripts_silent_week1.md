@@ -6,13 +6,13 @@ Characters: Mike (bald, smug, tank top, blue shorts) and Linda (same style, to b
 3. Twist or callback in the last 3 s. Question on screen in the last second. End card at most 0.8 s.
 4. Captions never over faces. Sound effects on every action.
 
-## S1 Christmas gift (post 25 Dec)
+## S1 Christmas gift (Christmas theme; 25 Dec slot already belongs to Ep7, date to be decided)
 Frame 0: Mike hides a huge box behind his back, Linda on the sofa. Text: "He bought her THE gift."
 0-3 Mike sneaks in, box shaking. 3-6 Linda opens it: a smaller box inside, then smaller, Mike sweating each time (new prop every second). 6-10 last box: a tiny ring box. Linda gasps, Mike kneels. 10-13 TWIST: Linda pulls out her own tiny ring box. Both froze: both bought each other the SAME gift. 13-14 Text: "Who cried first? Mike or Linda?"
 
 ## S2 "We need to talk"
 Frame 0: Linda holds a phone, Mike frozen with a sandwich. Text: "She said 4 words..."
-0-3 Text pops "WE NEED TO TALK" with a bass hit. 3-6 Mike's sweat drops, he checks phone history, hides things (pillow, bottle, shoes). 6-10 Linda sits, serious. Mike confesses with a tiny sign: "I ate your cake." 10-13 TWIST: Linda holds up a bigger sign: "I'm pregnant... with my own cake plan." (she wanted to talk about dinner). 13-14 "Mike's face, 1 to 10?"
+0-3 Text pops "WE NEED TO TALK" with a bass hit. 3-6 Mike's sweat drops, he checks phone history, hides things (pillow, bottle, shoes). 6-10 Linda sits, serious. Mike panics and confesses with three cards, one per second: "I ate your cake." "I broke your vase." "I told your mom you were asleep." Linda's eyebrow climbs with each card. 10-13 TWIST: she slowly turns her phone round. The full message: "We need to talk... about pizza toppings." She picks up his three cards and the rolling pin. 13-14 "Mike's face, 1 to 10?"
 
 ## S3 "I'm fine"
 Frame 0: Linda arms crossed, red steam, Mike smiling. Text: "She said she's fine."
