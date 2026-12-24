@@ -1245,37 +1245,54 @@
   "evidence": "Ricks Clips gag-titled Shorts Jul-Aug 58K-1.06M vs stories Oct+ up to 36M; top-50 Shorts median 22 s; 48-Short chart: 16-30 s avg 44.6M"
  },
  "cinema_series": {
-  "status": "drafts, NOT posted, waiting for the user to approve and pick dates",
+  "status": "7 finished drafts, NOT posted, waiting for the user to approve and pick dates (asked 24 Dec)",
   "stories": [
    {
     "n": 1,
-    "title": "The Loyalty Test",
-    "file": "cinema_series/loyalty_test_v2/loyalty_test_v2.mp4",
-    "sec": 30
+    "file": "cinema_series/final/1_Loyalty_Test.mp4",
+    "title_idea": "She Tested Her Husband's Loyalty 3 Times",
+    "sec": 30.1
    },
    {
     "n": 2,
-    "title": "The Diary",
-    "file": "cinema_series/diary/the_diary.mp4",
+    "file": "cinema_series/final/2_The_Diary.mp4",
+    "title_idea": "He Found His Wife's Secret Diary",
     "sec": 26.7
    },
    {
     "n": 3,
-    "title": "Fake Death",
-    "file": "cinema_series/fake_death/fake_death.mp4",
-    "sec": 30.0,
-    "note": "same funeral theme as Ep12, keep them days apart"
+    "file": "cinema_series/final/3_Fake_Death.mp4",
+    "title_idea": "He Faked His Death for $1,000,000",
+    "sec": 30.0
    },
    {
     "n": 4,
-    "title": "The Lottery Ticket",
-    "file": "cinema_series/lottery_ticket/lottery_ticket.mp4",
-    "sec": 27.6,
-    "note": "clues planted for a rewatch: his thumb covers the date, the ticket sticks out of her purse, the cake seen from behind; next films use kit.py"
+    "file": "cinema_series/final/4_Lottery_Ticket.mp4",
+    "title_idea": "He Won $10 Million, Then Divorced Her",
+    "sec": 27.6
+   },
+   {
+    "n": 5,
+    "file": "cinema_series/final/5_Three_AM.mp4",
+    "title_idea": "She Left the Bed Every Night at 3 AM",
+    "sec": 23.6
+   },
+   {
+    "n": 6,
+    "file": "cinema_series/final/6_Mother_in_Law.mp4",
+    "title_idea": "He Paid a Man to Marry His Mother-in-Law",
+    "sec": 22.7
+   },
+   {
+    "n": 7,
+    "file": "cinema_series/final/7_Husband_For_Sale.mp4",
+    "title_idea": "She Sold Her Husband for $1",
+    "sec": 25.3
    }
   ],
   "style": "Mike rebuilt from the user drawing, Linda same line style; female narrator af_heart; centred word captions, no speech boxes; 20-30 s; twist plus topper; question on the last frame",
   "checks": "captions must not carry over a cut or cover a face; view frames of every shot; transcribe the final mix; a shot continued after a camera move must keep its own clock (Mike jumped twice in a test render)",
-  "edit_rules": "24 Dec, user on Fake Death: edit was weak, coffin looked like it stood upright, motion not lifelike. Always: about one picture change per 0.6-0.8 s with close-ups, inserts and reactions cut on words; whip/zoom moves with sound; captions land word by word; objects obey gravity (a coffin lies on a table); natural motion layer (breath, eye darts, uneven blinks, weight, overshoot and settle); keep the character design unchanged"
+  "edit_rules": "24 Dec, user on Fake Death: edit was weak, coffin looked like it stood upright, motion not lifelike. Always: about one picture change per 0.6-0.8 s with close-ups, inserts and reactions cut on words; whip/zoom moves with sound; captions land word by word; objects obey gravity (a coffin lies on a table); natural motion layer (breath, eye darts, uneven blinks, weight, overshoot and settle); keep the character design unchanged",
+  "brand": "User, 24 Dec: build a fan base through our own editing, comedy, voice effects and colour. Every film: kit.grade look, vfx.py voice rooms, live word captions, natural motion, twist plus topper, question on the last frame, Biscuit the dog hidden somewhere"
  }
 }
