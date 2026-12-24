@@ -3,6 +3,7 @@ from sets import *
 TL=json.load(open('/home/claude/toonml/loyal/tl.json')); D=TL['D']; ENV=TL['env']
 SETS={}
 def st(n):
+    if n=='home': ROOMSET()
     if n not in SETS: SETS[n]=surf(globals()[n]) if n not in('far','mid','near') else layer(n)
     return SETS[n]
 CUTS=[0,2.55,3.88,5.88,8.58,9.28,9.98,10.72,11.86,14.66,16.08,18.5,19.98,21.40,22.56]
@@ -22,6 +23,7 @@ def chunks():
         else: m.append(c)
     return m
 CH=chunks(); KEY={'model','husband.','flirted.','married!','proud,','dollars,','ALWAYS','angel!','followed','Mike.','half.','hundred','Five','No.'}
+CAPY=[1205]
 def captions(c,t):
     cur=None
     for i,ch in enumerate(CH):
@@ -33,7 +35,7 @@ def captions(c,t):
         f.setSize(sz); ws=[f.measureText(w) for w in words]; sp=sz*.3; tot=sum(ws)+sp*(len(ws)-1)
         if tot<=940: break
         sz-=4
-    k=lerp(.72,1,bk(cl(a/.15),2.4)) if cur is not CH[0] else 1; c.save(); c.translate(540,1205); c.scale(k,k); x=-tot/2
+    k=lerp(.72,1,bk(cl(a/.15),2.4)) if cur is not CH[0] else 1; c.save(); c.translate(540,CAPY[0]); c.scale(k,k); x=-tot/2
     for w,ww,(raw,s,e) in zip(words,ws,cur): text(c,w,x+ww/2,sz*.35,sz,'#ffe14a' if raw in KEY else '#ffffff','#050505',sz*.25,sh=sz*.07); x+=ww+sp
     c.restore()
 # ---- props
@@ -171,7 +173,7 @@ def frame2(c,t):
     elif i==12:
         k=bk(seg(a,.0,.22),2)
         def f(c):
-            mp=P(robe=1,eye=lerp(.05,.05,k),px=.4,smirk=1,mouth='smirk',brow=30*k,armL=(420,1000),armR=(700,760),bendR=1,handR=lambda c:(S(c,quad((0,0),(0,-30),(0,-52)),9),(lambda q:(F(c,q,'#ffe9a0'),S(c,q,8)))(cub([(-30,-130),(-26,-80),(-14,-54),(0,-54),(14,-54),(26,-80),(30,-130),(10,-126),(-10,-126),(-30,-130)],True))),handL='fist'); mp['hy']=4*math.sin(a*6); mp['hr']=lerp(-10,3,k); W_(c,'m',mp,t,560,True,1500,.80)
+            mp=P(robe=1,watch=1,eye=lerp(.05,.05,k),px=.4,smirk=1,mouth='smirk',brow=30*k,armL=(420,1000),armR=(700,760),bendR=1,handR=lambda c:(S(c,quad((0,0),(0,-30),(0,-52)),9),(lambda q:(F(c,q,'#ffe9a0'),S(c,q,8)))(cub([(-30,-130),(-26,-80),(-14,-54),(0,-54),(14,-54),(26,-80),(30,-130),(10,-126),(-10,-126),(-30,-130)],True))),handL='fist'); mp['hy']=4*math.sin(a*6); mp['hr']=lerp(-10,3,k); W_(c,'m',mp,t,560,True,1500,.80)
         scene(c,'lair',545,975,lerp(1.75,1.5,eo(a/.4))+.06*a,lerp(4,-2,eo(a/.5)),f,t,dof=True); c.drawPaint(skia.Paint(Shader=rad((540+300*math.sin(t*3),400),900,[('#ff4fa3',.28),('#ff4fa3',0)]),BlendMode=skia.BlendMode.kScreen)); 
         if a<.08: c.drawPaint(pt('#ffffff',.8*(1-a/.08)))
     elif i==13:
