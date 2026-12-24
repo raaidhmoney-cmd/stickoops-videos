@@ -1181,7 +1181,8 @@
   "A slow or non-relatable first 3 s (Ep2/Ep3 lost ~27% in the first 3 s; Ep4's mid-argument relatable opening lost only 10%).",
   "Posting without a viewer test (22 Dec): before every post run pre_post_viewer_test (would I skip / watch / share / like?). Generic title-style hook text ('THE JOB INTERVIEW') instead of a curiosity hook.",
   "Using a reel younger than 24 h as evidence (Ep4 skip 10.1% at 1.5 h became 31.3% at 2 days) - wait at least 2 days before writing a finding.",
-  "Ep10-style first frame: a character cut by the frame edge plus a generic title label as hook text (IG skip 40.7%, worst so far) and three face close-ups in a row in seconds 3-6 (FB loses 43% 3-6 s)."
+  "Ep10-style first frame: a character cut by the frame edge plus a generic title label as hook text (IG skip 40.7%, worst so far) and three face close-ups in a row in seconds 3-6 (FB loses 43% 3-6 s).",
+  "Never run bulk YouTube search.list on the shared API quota: on 24 Dec 15:00 8 searches ended with quotaExceeded, which can block uploads of every channel until 13:30 next day. Max 1-2 searches, only after uploads are done."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
@@ -1221,5 +1222,13 @@
   "web_evidence": "blog-level only: 500 viral faceless Shorts all use on-screen text, hook = text+visual+sound together, short beats padded (easyviral 2026); Oddbods non-dialogue (Google blog: 3B views in ~18 months, kids content, so transfer to adult dark comedy unproven); silent caption scripts make text the carrier; no head-to-head data silent vs talking exists.",
   "decision_proposed": "first 7 Shorts silent/gesture + on-screen text + sound effects; compare IG skip_3s, avg watch, FB 3-6 s retention against Ep3 (26.5%, 86%) and Ep10 (40.7%); then decide on talking. Ideas still a proposal until the user approves. YouTube-wide live search not run (shared Composio quota needed for other uploads).",
   "rules_for_ideas": "first frame both characters whole + curiosity text line (not a title label); new visual event in seconds 3-6; comment prompt on screen in the last second; end card <= 0.8 s."
+ },
+ "market_research_24dec": {
+  "virlo_shorts_10827": "Oct 13-31 2026, views vs same-size channels: <15s 1.08x, 15-30s 1.00, 30-60s 0.96, 60-90s 0.95, 90s-3min 1.04. Hooks: shock 1.05, POV 1.04, relatable 1.02, story tease 1.02, question 0.98, bold claim 0.97. Animation 0.99x. No-face 1.01. 12-15 UTC 1.05x. Correlation only, small gaps.",
+  "virlo_reels": "comparison hooks best (19.0% high score), POV 18.2, shock 16.7, relatable 15.3, bold claim 11.7; skits 1.69x similar Reels.",
+  "top50_shorts_couple_skits": "overprotective partner prank 730M 38s; jealous husband 452M 11s; couple apology 375M 12s (live action, not animation). Median length top 50: 22s.",
+  "silent_warning": "CoupleMix3D (15s no-dialogue 3D husband/wife) shows low views on visible videos: silence alone does not win.",
+  "missing": "shares, saves and retention of other channels are not public. 388 video ids found by API search but no stats: quota ran out.",
+  "correction": "easyviral \"500 viral Shorts\" is by its own words not a formal dataset; do not cite as evidence."
  }
 }
