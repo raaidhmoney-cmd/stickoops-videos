@@ -429,10 +429,20 @@
    ],
    "ig_caption": "She recorded his snoring at 3 AM... the snoring talked back 💀\n\nWho snores louder in your house? 1) me 2) my partner. Comment 1 or 2 👇\nSend this to the one who snores.\n\n▶️ Full series on YouTube: @stickoops-0o0-x\n\nFollow @stickoops_0o0 for a new dark twist every day\n#couplecomedy #marriedlife #relationshiphumor #darkhumor #animationmeme",
    "fb_description": "She recorded his snoring at 3 AM... the snoring talked back 💀\n\nWho snores louder in your house? 1) me 2) my partner. Comment 1 or 2 👇\nSend this to the one who snores.\n\n▶️ Full series on YouTube: @stickoops-0o0-x\n\nFollow for a new dark twist every day\n#couplecomedy #marriedlife #relationshiphumor #darkhumor #animationmeme",
-   "youtube": "pending",
-   "instagram": "pending",
-   "facebook": "pending",
-   "notes": "Mike & Linda #3. Hook 'WAIT FOR THE RECORDING'. 12.9 s. Voice-memo insert; Mike's whisper 'She's asleep. Come over.'; payoff 'Then explain the doorbell' + phone DING-DONG (callback to Ep4)."
+   "youtube": "quotaExceeded at 06:31 Colombo on 24 Dec; retry scheduled 13:35 Colombo (trig_01Dhyt46R4MdjU5mPuYjvXCV)",
+   "instagram": "https://www.instagram.com/reel/DhT-e5kAM3M/",
+   "facebook": "https://www.facebook.com/reel/1149106327997936/",
+   "notes": "Mike & Linda #3. Hook 'WAIT FOR THE RECORDING'. 12.9 s. Voice-memo insert; Mike's whisper 'She's asleep. Come over.'; payoff 'Then explain the doorbell' + phone DING-DONG (callback to Ep4).",
+   "facebook_story": "posted 24 Dec (post_id 1173285062282965)",
+   "posted_at": "2026-12-24T01:02Z (IG, FB)",
+   "viewer_test": {
+    "skip": "hook WAIT FOR THE RECORDING is a promise-type hook, first frame shows both characters full-body with a phone showing a voice memo (ok); caption not over faces",
+    "watch": "yes: DING DONG twist in the last 3 s, both faces readable, audio mean -17.5 dB, peak -0.6 dB",
+    "share": "send to the one who snores / says I am fine",
+    "like": "end text asks to send to the one who says I am fine; end card present",
+    "weakest": "same sofa and same Mike & Linda as Ep4/Ep7 (soft fail, user chose to keep)",
+    "result": "soft fail only, posted"
+   }
   },
   {
    "ep": 7,
