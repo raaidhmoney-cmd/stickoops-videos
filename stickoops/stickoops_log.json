@@ -1215,5 +1215,11 @@
   "not_done": "No comments exist on the page, so no replies (and replies must be Reels, never plain text). 21 posts / 14 stories not forced: filler would be spam. Daily Reels = 7 a week.",
   "idea": "Optional: add one photo story of the day's cover to each daily posting task.",
   "stories": "Tested 23 Dec 00:15: FACEBOOK_UPLOAD_PHOTOS_BATCH (published false, photo_urls) -> FACEBOOK_PUBLISH_PAGE_PHOTO_STORY works (ep04 cover story post_id 1491887716441015). Added as an EXTRA step to the 5 daily posting tasks (23-27 Dec)."
+ },
+ "silent_vs_talking_24dec": {
+  "own_data": "All 5 posted Mike & Linda videos so far are TALKING, so our own data cannot compare silent vs talking. YouTube: 0-1 views per video (Data API viewCount 0 on all 5, Analytics 1 view on Ep2 and Ep3). IG best = Ep3 (6,267 views, 26.5% skip, 86% watched). FB Ep10 loses 43% between 3 and 6 s.",
+  "web_evidence": "blog-level only: 500 viral faceless Shorts all use on-screen text, hook = text+visual+sound together, short beats padded (easyviral 2026); Oddbods non-dialogue (Google blog: 3B views in ~18 months, kids content, so transfer to adult dark comedy unproven); silent caption scripts make text the carrier; no head-to-head data silent vs talking exists.",
+  "decision_proposed": "first 7 Shorts silent/gesture + on-screen text + sound effects; compare IG skip_3s, avg watch, FB 3-6 s retention against Ep3 (26.5%, 86%) and Ep10 (40.7%); then decide on talking. Ideas still a proposal until the user approves. YouTube-wide live search not run (shared Composio quota needed for other uploads).",
+  "rules_for_ideas": "first frame both characters whole + curiosity text line (not a title label); new visual event in seconds 3-6; comment prompt on screen in the last second; end card <= 0.8 s."
  }
 }
