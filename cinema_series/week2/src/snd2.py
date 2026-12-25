@@ -93,7 +93,7 @@ class Mix:
             elif tr=='flash': s.S('impact-deep-firm',t,.6)
     def finish(s):
         nm=s.name; m=s.music(); m/=max(1e-6,np.abs(m).max()); v=np.load(f'/home/claude/toonml/{nm}/voice.npy'); v=np.pad(v,(0,max(0,s.N-len(v))))[:s.N]
-        V=np.fft.rfft(v); w=np.fft.rfftfreq(s.N,1/SR); V*=1/(1+(80/np.maximum(w,1))**4); V*=1+.45*np.exp(-((w-3200)/1500)**2)+.25*np.exp(-((w-7500)/2500)**2); v=np.fft.irfft(V,s.N); v/=np.abs(v).max(); v=np.tanh(1.7*v)/np.tanh(1.7)
+        V=np.fft.rfft(v); w=np.fft.rfftfreq(s.N,1/SR); V*=1/(1+(80/np.maximum(w,1))**4); NV=__import__('os').path.exists(f'/home/claude/toonml/{nm}/newvo'); V*=1+(.18 if NV else .45)*np.exp(-((w-3200)/1500)**2)+(.12 if NV else .25)*np.exp(-((w-7500)/2500)**2); v=np.fft.irfft(V,s.N); v/=np.abs(v).max(); v=v if NV else np.tanh(1.7*v)/np.tanh(1.7)
         e=np.convolve(np.abs(v),np.ones(4800)/4800,'same'); e=np.clip(e/.10,0,1); import vfx; vs=vfx.treat(v,SR,nm)
         # one small room for the effects
         k=rng.normal(0,1,(int(SR*.35),2))*np.exp(-np.arange(int(SR*.35))/SR*17)[:,None]*.010
