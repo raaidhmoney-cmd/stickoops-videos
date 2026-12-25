@@ -232,4 +232,5 @@ w_=lambda f,*k,**q:(lambda c,t,a,d:f(c,t,a,d,*k,**q))
 film('trip',EDL_,dict(s0=lambda c,t,a,d:(scene_(c,t,a,d),title(c,a+.3,"HE'D RATHER DIE",'THAN TAKE 2 TRIPS',270,118,118)),s1=scene_,w1=w_(follow,1.35,1.55),w2=w_(follow,1.30,1.45,-20),w3=w_(follow,1.55,1.95,10),fing=fingers,boot=boot,arm=armcam,fin=fin),{'two','trips.','father','died.','alive.','me.','hand,','weak,','Margaret!','purple.','back!','One','trip.','milk?','Still.','One.','Trip.','stretch?','friend!'},
  shk=dict(s1=lambda t,a:sum(imp(t,q,7,14) for q in LOAD)+(3 if 5.6<t<6.3 else 0)+imp(t,18.0,14,9)+imp(t,19.34,34)+imp(t,27.2,26,7),w1=lambda t,a:0,arm=lambda t,a:0),fast=[(24.6,26.7,9),(18.5,18.8,4)],capend={'alive.':4.75,'me.':5.66},wp=o_)
 if 'TRIPSET' not in globals(): Lo.SETS['bldg_']=surf(bldg,3100,3750,1.3,700,1500)
+KT.CAPY[:]=[(10.2,11.46,.775),(13.05,14.5,.775),(20.3,21.6,.765),(27.6,29.3,.775)]      # these lines covered a mouth at 70%
 if __name__=='__main__': KT.main()

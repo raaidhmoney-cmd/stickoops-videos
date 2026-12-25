@@ -1432,7 +1432,8 @@
   "Never run bulk YouTube search.list on the shared API quota: on 24 Dec 15:00 8 searches ended with quotaExceeded, which can block uploads of every channel until 13:30 next day. Max 1-2 searches, only after uploads are done.",
   "Extra text on the video (25 Dec 01:29, user): no hook titles, sound words, labels, stickers or end questions. Only the spoken caption: plain white, small, 1-3 words, at 70% of the height, like a clean true-story channel. Text that belongs to the scene (phone chat, newspaper, DAY counter) is fine.",
   "25 Dec: the owner said the voice-overs were not good (flat pitch, and the tanh drive in snd2 distorted them). From now on voices come from Qwen3-TTS VoiceDesign (local, Apache-2.0) with a written acting direction per line, 5+ takes, then Mike, Linda and Grandma are pulled onto one fixed reference voice (Chatterbox VC, src/voices2/ref) so they sound like the same person in every film. Pipeline: src/voices2 cast.py -> gen.py -> put.py FILM C rank -> vc.py -> put.py FILM C. Mike = low gravelly baritone, Linda = smoky sassy alto. No tanh drive on voices.",
-  "25 Dec: a video file was damaged because two ffmpeg runs wrote to the same file name. Always encode to a new temporary name, rename when finished, and run a full decode check (ffmpeg -v error -i FILE -f null -) before sending or posting."
+  "25 Dec: a video file was damaged because two ffmpeg runs wrote to the same file name. Always encode to a new temporary name, rename when finished, and run a full decode check (ffmpeg -v error -i FILE -f null -) before sending or posting.",
+  "25 Dec frame check of all waiting films: (1) the day/night time-lapse in It's Soaking flashed the whole screen 6-12 times a second (unsafe for photosensitive viewers, limit 3); (2) camera shake ran at 15 Hz and flipped every frame, now 8 Hz in kit.py; (3) the TV frame vanished for 1-4 frames in zooms, now drawn last; (4) captions covered mouths in 3 films, KT.CAPY moves only those lines (0.63-0.78). Before every post run src/framecheck.py, src/flashcheck.py and a full decode test."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
@@ -1619,5 +1620,52 @@
   "titles": "emoji, hashtags in title, caps, questions, length: no clear effect; When/POV start +6.5 pts (CI -0.3 to 14.9); description over 200 characters +4.5 (0.8 to 8.4)",
   "decision": "17:31 Colombo = 7:01 AM ET for ep13-19 on all three, then compare with the 06:31 week; also after the 13:30 quota reset",
   "viewer_check_fixes": "curiosity text on frame 1 in all but ep17 (DAY 1), end card shortened, spider visible from frame 1, lion visible with arrow, court opens wide, chat gets an early close-up, wardrobe ends with a question"
+ },
+ "channel_diagnosis_25dec": {
+  "youtube": "6 Shorts, public, processed, not made for kids, no age or region limit, 0 views each (15-25 Dec). longUploadsStatus = eligible, which means the channel is NOT phone verified (youtube.com/verify, only the owner can do it, one number = 2 channels a year). In a 27,710-Short dataset only 0.31% of matured Shorts had 0 views, so this is a channel or distribution problem, not one weak video. YouTube confirmed a Shorts 0-view fault on 20-21 Dec and marked it fixed on 21 Dec; many creators still report it; our 15 and 16 Dec uploads had 0 before it, so it does not explain everything. Channel title still Stijiiijj.",
+  "next_test": "After phone verification compare the next upload after 24 h. If still 0, ask the owner to upload one Short by hand in the YouTube app and compare (all API uploads so far have 0).",
+  "instagram_25dec_1420": {
+   "ep7": {
+    "views": 1412,
+    "skip": 45.2,
+    "avg_s": 6.4,
+    "age_h": 7.8
+   },
+   "ep6": {
+    "views": 1584,
+    "skip": 36.9,
+    "avg_s": 8.8
+   },
+   "ep10": {
+    "views": 1600,
+    "skip": 40.8,
+    "avg_s": 9.1
+   },
+   "ep4": {
+    "views": 1741,
+    "skip": 31.3,
+    "avg_s": 10.7
+   },
+   "ep3": {
+    "views": 6284,
+    "skip": 26.6,
+    "avg_s": 16.4
+   },
+   "ep2": {
+    "views": 2054,
+    "skip": 28.2,
+    "avg_s": 15.2
+   },
+   "followers": 4
+  },
+  "reading": "Skip rate got worse with the older batch (27-28% to 37-45%). Ep11 and Ep12 are the same old style (label, yellow words, half-closed eyes, face close-ups, end card): viewer test = likely skip. The owner decides whether they go out."
+ },
+ "niche_25dec": {
+  "question": "is my niche a winning niche",
+  "answer": "yes for views, crowded, average money",
+  "returbe": "85,140 English Shorts, channels 1K-1M subs: animation format highest median 237,800; comedy niche 62,800; share over 1M views 0.6% for 1K-10K channels",
+  "veedio": "4,567 trending Shorts, 254 niches, 11-24 Dec 2026: relationship stories rank 3 (8 videos only), stick figure animation rank 63 (148,099 views/day)",
+  "trendreport": "comedy: growth +1.8% a month (fastest of 34), competition 80/100, RPM 1.5-5 dollars; finance 5.5-25",
+  "decision": "stay; narrow to married-life story + dark twist"
  }
 }

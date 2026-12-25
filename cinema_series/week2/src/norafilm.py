@@ -105,4 +105,5 @@ EDL_=[
 def room0(c,t,a,d): room5(c,t,a,d); title(c,a+.3,'THE WITNESS IS','A SMART SPEAKER',250,112,122)
 film('nora',EDL_,dict(r0=room0,r=room5,fin=fin),{'crime?','deserves','it?','Objection!','truck!','snoring.','Not','guilty!','Hey!','shovel?','Honor.','dismissed!'},shk=dict(r=lambda t,a:26*loud(t)*.6+imp(t,24.02,26)+imp(t,24.31,20)+imp(t,24.6,16)+imp(t,8.3,12)),capend={'snoring.':13.0},wp=None)
 Lo.SETS['court_']=surf(court,4960,2900,1.2,2060,300)
+KT.CAPY[:]=[(0,1.12,.765)]      # the opening covered the lawyer's mouth
 if __name__=='__main__': KT.main()

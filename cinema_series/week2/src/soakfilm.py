@@ -76,6 +76,7 @@ def goo(c,x,y,s,t,p):
     gface(c,x+6*s*p.get('px',0),y-H*.70,.98*s,t,p); pan(c,x+4*s,y-H*1.0+6*s,.74*s,-9+3*math.sin(t*2.3)+p.get('hat',0)); [garm(c,(x+sx*w*.36,y-H*.42),b,bn,26*s) for sx,b,bn,f in arms if f]; c.restore()
 def growth(t): return key(t,[(0,0),(2.95,0),(4.35,.30),(6.95,.32),(8.0,.62),(11.0,.66),(12.3,.94),(12.33,1.0)])
 def dayn(t): return key(t,[(0,1.32),(2.95,1.36),(4.35,9.30,lin_),(6.95,9.40),(8.0,27.30,lin_),(11.05,27.40),(12.35,40.28,lin_),(20.9,40.5),(40,40.6)])
+def skyn(t): return key(t,[(0,1.32),(2.95,1.36),(4.35,3.30,lin_),(6.95,3.40),(8.0,5.30,lin_),(11.05,5.40),(12.35,7.28,lin_),(20.9,7.5),(40,7.6)])   # day/night light: under 2 changes a second (safe for photosensitive viewers)
 def sink(c,t):
     G=growth(t); x,y=SK; w=lerp(0,1,cl(G/.3)); 
     if G>.97: return
@@ -100,13 +101,13 @@ def MP(t): return act(t,[(0,dict(eye=.42,px=.35,py=.55,brow=0,armL=(560,900),ben
 def LP_(t): return act(t,[(0,dict(eye=.55,px=.8,brow=4,armR=(700,840),handR='point',bendR=-1,armL=(330,930),bendL=1)),(1.8,dict(eye=.4,brow=0)),(4.4,dict(eye=.8,brow=-4,brow_a=24,px=.8,armL=(300,900),armR=(730,770),hr=-4)),(6.0,dict(eye=.5,mouth='lips')),(7.72,dict(eye=1,brow=46,brow_a=0,px=.75,py=.1,mouth='open',armR=(560,700),armL=(470,700),handR='open',handL='open',over=1,hr=-8,lean=-6)),(8.4,dict(py=.1)),(10.0,dict(px=.8))],dict(LB,x=250,y=1700,sc=.84,th='yellow'))
 def kitchen_(c,t,a,d,f,dof=False,cam_=None):
     if cam_: KT.OV[0]=cam_
-    c.save(); q=KT.OV[0] or (540,960,1,0); cam(c,*q); sky(c,t,dayn(t)); im,b,r=Lo.st('kit2_'); c.drawImageRect(b if dof else im,r,LQ); f(c); c.restore()
+    c.save(); q=KT.OV[0] or (540,960,1,0); cam(c,*q); sky(c,t,skyn(t)); im,b,r=Lo.st('kit2_'); c.drawImageRect(b if dof else im,r,LQ); f(c); c.restore()
 def nag(c,t,a,d): kitchen_(c,t,a,d,lambda c:(sink(c,t),chr_(c,'linda',t,LP_(t))))
 def couch(c,t,a,d): kitchen_(c,t,a,d,lambda c:mdesk(c,t,MP(t)),dof=True)
 def lapse(c,t,a,d):
     def f(c):
         u=seg(t,11.90,12.32); c.save(); c.translate(760*u,-520*math.sin(math.pi*min(1,u*1.05))); u>0 and (c.translate(*SK),c.rotate(40*u),c.translate(-SK[0],-SK[1])); sink(c,t); c.restore(); u>0 and [c.drawCircle(SK[0]+q*46,SK[1]-10+4*math.sin(q),13+q%3*5,pt('#8fdc45')) for q in range(-2,int(8*u))]
-    kitchen_(c,t,a,d,f); u=dayn(t)%1; nt=cl(.5-math.sin(math.pi*2*u)*1.4); c.drawPaint(skia.Paint(Color=col('#1a1a6a',.34*nt),BlendMode=skia.BlendMode.kMultiply)); c.drawPaint(pt('#12124a',.22*nt)); daycard(c,t,y=560)
+    kitchen_(c,t,a,d,f); u=skyn(t)%1; nt=cl(.5-math.sin(math.pi*2*u)*.9); c.drawPaint(skia.Paint(Color=col('#1a1a6a',.30*nt),BlendMode=skia.BlendMode.kMultiply)); c.drawPaint(pt('#12124a',.16*nt)); daycard(c,t,y=560)
 def daycard(c,t,y=520,s=200):
     n=int(dayn(t)); k=1+.10*math.exp(-9*(dayn(t)%1)); c.save(); c.resetMatrix(); c.translate(540,y); c.scale(k,k); text(c,'DAY %d'%n,0,60,s,'#ffffff',LN,s*.24,sh=12); c.restore()
 def dayin(c,t,t0,y=420):

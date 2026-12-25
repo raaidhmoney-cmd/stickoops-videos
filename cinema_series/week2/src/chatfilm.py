@@ -150,4 +150,5 @@ EDL_=[
 def split0(c,t,a,d):
     split(c,t,a,d); a<1.55 and title(c,a+.3,"HE'S IN THE",'WRONG CHAT',620,130,170)
 film('chat',EDL_,dict(sp0=split0,sp=split,cz=chatz,so=solo,ma=mash,fin=fin),{'cooking','crime','scene.','Dave.','not','told','Linda.','Delete!','all','ready.','hungry!','are.','family!'},shk=dict(so=lambda t,a:imp(t,HD+.45,22)+imp(t,A_[7],16),sp=lambda t,a:imp(t,TS_,10)+imp(t,RM,26)+imp(t,ADD,16),cz=lambda t,a:imp(t,PH,18)),capend={'ready.':0})
+KT.CAPY[:]=[(KT.ET[i]-.04,KT.ET[i+1]-.04,.628) for i,e in enumerate(KT.EDL) if e[1] in ('sp','sp0','fin')]      # above his head, not on it
 if __name__=='__main__': KT.main()

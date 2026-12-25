@@ -32,13 +32,13 @@ def lit2(c,fn,p,t,x,y,sc,flip,**k):
         if q in p and not dead: p[q]=(p[q][0]+3.0*nz(t*.9,sd+6),p[q][1]-3.2*math.sin(2*math.pi*t*.34+ph-.35))
     _lit(c,fn,p,t,x,y,sc,flip,**k)
 lit=lit2
-OV=[None]; EDL=[]; ET=[]; INS={}; SHK={}; FASTW=[]; KEY=set(); CHK=[]; CAPEND={}; TLD={}
+OV=[None]; EDL=[]; ET=[]; INS={}; SHK={}; FASTW=[]; KEY=set(); CHK=[]; CAPEND={}; TLD={}; CAPY=[]; OVER=[None]
 def scene(c,setn,fn,t,dof=False,pre=None,bgz=None,cam_=None):
     """one camera for set and cast; bgz scales only the background (dolly zoom)"""
     cx,cy,z,rot=cam_ or OV[0] or (540,960,1,0); im,b,r=Lo.st(setn); c.save(); cam(c,cx,cy,z*(bgz or 1),rot,.84); c.drawImageRect(b if dof else im,r,LQ); c.restore(); pre and pre(c); c.save(); cam(c,cx,cy,z,rot); fn(c); c.restore()
 def V(x,y,z,r=0,sy=680): return (x,y+(960-sy)/z,z,r)
 def setup(tl,edl,ins,key,shk={},fast=(),capend={}):
-    TLD.update(tl); EDL[:]=edl; ET[:]=[e[0] for e in edl]+[tl['D']]; INS.clear(); INS.update(ins); KEY.clear(); KEY.update(key); SHK.clear(); CAPEND.clear(); SHK.update(shk); FASTW[:]=fast; CAPEND.update(capend); Lo.TL=tl; CHK[:]=Lo.chunks()
+    TLD.update(tl); EDL[:]=edl; ET[:]=[e[0] for e in edl]+[tl['D']]; INS.clear(); INS.update(ins); KEY.clear(); KEY.update(key); SHK.clear(); CAPEND.clear(); CAPY.clear(); OVER[0]=None; SHK.update(shk); FASTW[:]=fast; CAPEND.update(capend); Lo.TL=tl; CHK[:]=Lo.chunks()
 TAU=[None]
 def env_(t,who):
     t=TAU[0] if TAU[0] is not None else t
@@ -56,7 +56,7 @@ def curcam(e,a,d):
     q=[lerp(x,y,k) for x,y in zip(A,B)]; q[0]+=2.2*math.sin(a*5.1+e[0]); q[1]+=2.0*math.sin(a*6.3+2*e[0])
     s_=SHK.get(e[1],lambda t,a:0)(e[0]+a,a)
     if e[4]=='c' and a<.4: s_+=9*max(0,1-a/.35)**2
-    q[0]+=s_*math.sin(a*97); q[1]+=s_*math.cos(a*83); return tuple(q)
+    q[0]+=.8*s_*math.sin(a*51); q[1]+=.8*s_*math.cos(a*44); return tuple(q)
 def raw(t):
     i=max(k for k in range(len(EDL)) if t>=ET[k]-1e-6); e=EDL[i]; a=t-ET[i]; d=ET[i+1]-ET[i]; s=skia.Surface(W,H); c=s.getCanvas(); c.clear(skia.ColorBLACK); OV[0]=curcam(e,a,d); j=i
     while j and EDL[j-1][1]==e[1]: j-=1
@@ -91,7 +91,7 @@ def cap3(c,t):
     for i,ch in enumerate(CHK):
         s0=ch[0][1]-.04 if (i or ch[0][1]>.15) else -1; nx=CHK[i+1][0][1]-.05 if i+1<len(CHK) else 1e9; end=min(nx,ch[-1][2]+.22,CAPEND.get(ch[-1][0],1e9))
         if not(s0<=t<end): continue
-        w=' '.join(q[0] for q in ch); f=skia.Font(TF,86); sz=(86 if H>W else 78)*min(1,900/f.measureText(w)); k=lerp(.90,1,ez(cl((t-s0)/.07))); c.save(); c.translate(W/2,H*(.70 if H>W else .875)); c.scale(k,k); text(c,w,0,sz*.35,sz,'#ffffff','#000000',sz*.17,sh=sz*.05); c.restore(); return
+        w=' '.join(q[0] for q in ch); f=skia.Font(TF,86); sz=(86 if H>W else 78)*min(1,900/f.measureText(w)); k=lerp(.90,1,ez(cl((t-s0)/.07))); c.save(); c.translate(W/2,H*next((y for t0,t1,y in CAPY if t0<=ch[0][1]<t1),.70 if H>W else .875)); c.scale(k,k); text(c,w,0,sz*.35,sz,'#ffffff','#000000',sz*.17,sh=sz*.05); c.restore(); return
 def cap2(c,t):
     if CLEAN: return cap3(c,t)
     for i,ch in enumerate(CHK):
@@ -123,7 +123,7 @@ def grade(f,t=0):
 def frame(t):
     f=grade(post(t),t); lid=t>=ET[-2]
     if lid and not CLEAN: return f
-    rgba=np.dstack([f,np.full((H,W,1),255,np.uint8)]).copy(); s=skia.Surface(W,H); c=s.getCanvas(); c.drawImage(skia.Image.fromarray(rgba,colorType=skia.kRGBA_8888_ColorType),0,0); cap2(c,t)
+    rgba=np.dstack([f,np.full((H,W,1),255,np.uint8)]).copy(); s=skia.Surface(W,H); c=s.getCanvas(); c.drawImage(skia.Image.fromarray(rgba,colorType=skia.kRGBA_8888_ColorType),0,0); OVER[0] and OVER[0](c,t); cap2(c,t)
     return s.toarray(colorType=skia.kRGB_888x_ColorType)[:,:,:3].copy()
 def run(a,b,out):
     p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',out],stdin=subprocess.PIPE)

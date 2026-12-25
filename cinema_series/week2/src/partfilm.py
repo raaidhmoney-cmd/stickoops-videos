@@ -120,4 +120,7 @@ EDL_=[
 (P_['end'],'fin',R(540,960,.92,0,960),R(540,960,.98,0,960),'s','flash',1500)]
 film('part',EDL_,dict(h=s_host,w=s_wife,p=s_product,ho=s_home,fin=fin),{'husband','work?','day!','Big','Wardrobe!','coats!','shoes!','Steve!','Hi!','home!','that?','wardrobe.','wait!','more!','many','free','lawyer!','me!'},shk=dict(p=lambda t,a:imp(t,PT['in']+.22,34),ho=lambda t,a:imp(t,PT['rattle']+.02,18)+imp(t,PT['open2'],14)+imp(t,PT['more'],24)+imp(t,PT['law'],22)))
 Lo.SETS['studio7_']=surf(studio7,2300,2700,1.1,600,300); Lo.SETS['home7_']=surf(home7,2500,2800,1.15,600,300)
+def _glass(c,t):
+    q=skia.Path(); q.addRect(skia.Rect.MakeWH(1080,1920)); q.addRoundRect(skia.Rect.MakeXYWH(14,14,1052,1892),90,90); q.setFillType(skia.PathFillType.kEvenOdd); c.drawPath(q,pt('#0a0610'))
+KT.OVER[0]=_glass      # 25 Dec frame check: the glass edge vanished for 1-4 frames in every zoom
 if __name__=='__main__': KT.main()
