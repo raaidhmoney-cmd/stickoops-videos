@@ -120,3 +120,22 @@ part=[
 ('host',"Order now, and get a FREE divorce lawyer!","Very fast energetic sales pitch."),
 ('lawyer',"Call me!","Quick, smooth, charming, wink."),
 ]
+S['narrw']="Male, American, sixty-five, deep gravelly war documentary narrator, slow, grave and dramatic, close to the microphone. Perfectly serious."
+war=[
+('narrw',"Every marriage has one war.","Low, ominous, solemn opening line of a war film."),
+('mike',"Honey? Are you stealing the blanket?","Freezing, half asleep, whispering with a shiver, slightly hurt."),
+('linda',"I'm asleep.","Sleepy fake innocent, sweet, obviously lying."),
+('linda',"Your feet are FREEZING!","Shocked shriek, then outraged, fast."),
+('mike',"I'm asleep.","Smug, copying her, sing-song sleepy, very pleased with himself."),
+('mike',"What is that SMELL?","Horrified, choking, trying not to breathe, voice cracking."),
+('linda',"Good night.","Sweet, victorious, evil little smile in the voice. Quick."),
+('narrw',"By four A.M., it got serious.","Grave, heavy, dramatic pause after the time."),
+('linda',"That was my grandmother's.","Quiet, heartbroken, stunned."),
+('mike',"We could... cuddle?","Shy, hopeful, shivering, voice small."),
+('linda',"Fine.","Reluctant, defeated sigh, a tiny bit pleased."),
+('linda',"There's another blanket in the closet.","Casual, flat, matter of fact, as if it is nothing."),
+('mike',"Since WHEN?","Stunned, betrayed, voice rising."),
+('linda',"Since the wedding.","Sweet, calm, completely shameless."),
+('mike',"Finally... warm.","Deep blissful relieved sigh, melting, nearly crying with happiness."),
+('linda',"Those are MINE.","Cold, quick, final."),
+]

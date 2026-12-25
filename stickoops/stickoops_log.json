@@ -1431,7 +1431,8 @@
   "Ep10-style first frame: a character cut by the frame edge plus a generic title label as hook text (IG skip 40.7%, worst so far) and three face close-ups in a row in seconds 3-6 (FB loses 43% 3-6 s).",
   "Never run bulk YouTube search.list on the shared API quota: on 24 Dec 15:00 8 searches ended with quotaExceeded, which can block uploads of every channel until 13:30 next day. Max 1-2 searches, only after uploads are done.",
   "Extra text on the video (25 Dec 01:29, user): no hook titles, sound words, labels, stickers or end questions. Only the spoken caption: plain white, small, 1-3 words, at 70% of the height, like a clean true-story channel. Text that belongs to the scene (phone chat, newspaper, DAY counter) is fine.",
-  "25 Dec: the owner said the voice-overs were not good (flat pitch, and the tanh drive in snd2 distorted them). From now on voices come from Qwen3-TTS VoiceDesign (local, Apache-2.0) with a written acting direction per line, 5+ takes, then Mike, Linda and Grandma are pulled onto one fixed reference voice (Chatterbox VC, src/voices2/ref) so they sound like the same person in every film. Pipeline: src/voices2 cast.py -> gen.py -> put.py FILM C rank -> vc.py -> put.py FILM C. Mike = low gravelly baritone, Linda = smoky sassy alto. No tanh drive on voices."
+  "25 Dec: the owner said the voice-overs were not good (flat pitch, and the tanh drive in snd2 distorted them). From now on voices come from Qwen3-TTS VoiceDesign (local, Apache-2.0) with a written acting direction per line, 5+ takes, then Mike, Linda and Grandma are pulled onto one fixed reference voice (Chatterbox VC, src/voices2/ref) so they sound like the same person in every film. Pipeline: src/voices2 cast.py -> gen.py -> put.py FILM C rank -> vc.py -> put.py FILM C. Mike = low gravelly baritone, Linda = smoky sassy alto. No tanh drive on voices.",
+  "25 Dec: a video file was damaged because two ffmpeg runs wrote to the same file name. Always encode to a new temporary name, rename when finished, and run a full decode check (ffmpeg -v error -i FILE -f null -) before sending or posting."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
@@ -1544,24 +1545,26 @@
   "edit_rules": "24 Dec, user on Fake Death: edit was weak, coffin looked like it stood upright, motion not lifelike. Always: about one picture change per 0.6-0.8 s with close-ups, inserts and reactions cut on words; whip/zoom moves with sound; captions land word by word; objects obey gravity (a coffin lies on a table); natural motion layer (breath, eye darts, uneven blinks, weight, overshoot and settle); keep the character design unchanged",
   "brand": "User, 24 Dec: build a fan base through our own editing, comedy, voice effects and colour. Every film: kit.grade look, vfx.py voice rooms, live word captions, natural motion, twist plus topper, question on the last frame, Biscuit the dog hidden somewhere",
   "one_minute_film": {
-   "file": "cinema_series/final/8_Blanket_War_1min.mp4",
+   "file": "cinema_series/final/8_Blanket_War_9x16.mp4",
    "title_idea": "Every marriage has one war: the blanket",
-   "seconds": 60,
-   "status": "DRAFT - not posted, waiting for the owner",
-   "made": "2026-12-24",
+   "seconds": 68.7,
+   "status": "DRAFT - not posted, no date, waiting for the owner",
+   "made": "2026-12-25 (second cut; first cut 2026-12-24)",
    "analysis": [
     "Our first 7 films cut every 0.45-0.74 s on average: too fast to read the acting",
     "A narrator told the story instead of the characters acting it",
     "Answer: one bed, 2-5 s shots, held reactions, 3 short narrator lines, a real cloth simulation as the signature look"
    ],
    "checks": [
-    "1800 frames 1080x1920",
-    "all words verified by speech-to-text",
-    "contact sheets viewed"
+    "2062 frames each, 1080x1920 and 1920x1080, 0 decode errors, no black frames",
+    "-14.4 LUFS, peak -1.7 dBFS",
+    "all 16 lines correct in speech-to-text",
+    "contact sheets of both versions viewed"
    ],
    "rule": "Use this pace and acting style for the next films",
    "wide_file": "cinema_series/final/8_Blanket_War_16x9.mp4",
-   "wide": "1920x1080, asked by the owner 24 Dec 19:05; recomposed (own cameras, room, floor falls), not a crop. Render with WIDE=1. DRAFT, not posted"
+   "wide": "1920x1080, own cameras, not a crop. Captions at 87% of the height so they do not cover faces (vertical: 70%). Render with src/war2/mkwar.sh. DRAFT, not posted",
+   "second_cut": "Asked by the owner 25 Dec 06:09. New voices (cast C + war-documentary narrator), dressed colourful bedroom, dog and goldfish watching, wedding flashback, closet avalanche of blankets, new ending: the dog walks off with the plaid blanket as a cape. Only the white caption, no other text."
   },
   "week2": {
    "status": "APPROVED by the owner 25 Dec 00:59. Queue ep13-19, one a day 28 Dec - 3 Jan at 17:31 Colombo (7 AM New York)",
