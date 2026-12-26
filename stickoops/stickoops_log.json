@@ -1408,6 +1408,70 @@
    ],
    "one_fix_next_videos": "First frame must show both characters whole and a curiosity line (not a title label); put a new visual event (cut, prop, reaction, new character) in seconds 3-6 instead of three face close-ups in a row.",
    "fix_applied": "none to queued videos (no live edits)."
+  },
+  {
+   "date": "2026-12-26 07:30",
+   "instagram": {
+    "followers": 4,
+    "ep7": {
+     "age": "~1 day",
+     "views": 1418,
+     "skip_3s": 45.2,
+     "avg_watch_s": 6.4,
+     "len_s": 9.6,
+     "likes": 2,
+     "shares": 0,
+     "saves": 0
+    },
+    "ep6": {
+     "age": "2 days",
+     "views": 1585,
+     "skip_3s": 37.0,
+     "avg_watch_s": 8.7,
+     "len_s": 12.5,
+     "likes": 10
+    },
+    "ep10": {
+     "age": "3 days",
+     "views": 1600,
+     "skip_3s": 40.8,
+     "avg_watch_s": 9.1,
+     "likes": 16
+    },
+    "ep4": {
+     "views": 1741,
+     "skip_3s": 31.3,
+     "avg_watch_s": 10.7,
+     "likes": 18
+    },
+    "ep3": {
+     "views": 6285,
+     "skip_3s": 26.6,
+     "avg_watch_s": 16.3,
+     "likes": 63
+    }
+   },
+   "facebook": {
+    "views": {
+     "ep11_1h": 24,
+     "ep7": 258,
+     "ep6": 363,
+     "ep10": 175,
+     "ep4": 319,
+     "ep3": 150
+    },
+    "ep7_retention": "100% to 3 s, 96% 4 s, 87% 5-6 s, 74% 7 s, 62% 9 s; avg 4.3 s",
+    "ep6_retention": "100% to 3 s, 89% 5 s, 80% 7 s, 71% 10 s, 63% 12 s; avg 6.4 s",
+    "method": "FACEBOOK_GET_GRAPH_OBJECT object_id=video id, fields video_insights.metric(post_video_retention_graph,post_video_avg_time_watched,blue_reels_play_count)"
+   },
+   "youtube": "Analytics: 2 rows, 0 views each, 2 subs on one video (data lags). Data API quota exceeded until 13:30. Ep11 upload retry 13:35.",
+   "trend": "search returned nothing reliable for this week",
+   "findings": [
+    "3-s skip rose from 26.6% (Ep3) to 45.2% (Ep7).",
+    "Ep7 FB: biggest drop 6-7 s (87% to 74%), where the shot leaves the lawyer gag for a still face close-up.",
+    "No comments on any reel."
+   ],
+   "one_fix_next_videos": "Start on a big action in frame 1 and end on a moving/visual punchline, not a still face close-up."
   }
  ],
  "analysis_spec": {
@@ -1435,7 +1499,8 @@
   "Extra text on the video (25 Dec 01:29, user): no hook titles, sound words, labels, stickers or end questions. Only the spoken caption: plain white, small, 1-3 words, at 70% of the height, like a clean true-story channel. Text that belongs to the scene (phone chat, newspaper, DAY counter) is fine.",
   "25 Dec: the owner said the voice-overs were not good (flat pitch, and the tanh drive in snd2 distorted them). From now on voices come from Qwen3-TTS VoiceDesign (local, Apache-2.0) with a written acting direction per line, 5+ takes, then Mike, Linda and Grandma are pulled onto one fixed reference voice (Chatterbox VC, src/voices2/ref) so they sound like the same person in every film. Pipeline: src/voices2 cast.py -> gen.py -> put.py FILM C rank -> vc.py -> put.py FILM C. Mike = low gravelly baritone, Linda = smoky sassy alto. No tanh drive on voices.",
   "25 Dec: a video file was damaged because two ffmpeg runs wrote to the same file name. Always encode to a new temporary name, rename when finished, and run a full decode check (ffmpeg -v error -i FILE -f null -) before sending or posting.",
-  "25 Dec frame check of all waiting films: (1) the day/night time-lapse in It's Soaking flashed the whole screen 6-12 times a second (unsafe for photosensitive viewers, limit 3); (2) camera shake ran at 15 Hz and flipped every frame, now 8 Hz in kit.py; (3) the TV frame vanished for 1-4 frames in zooms, now drawn last; (4) captions covered mouths in 3 films, KT.CAPY moves only those lines (0.63-0.78). Before every post run src/framecheck.py, src/flashcheck.py and a full decode test."
+  "25 Dec frame check of all waiting films: (1) the day/night time-lapse in It's Soaking flashed the whole screen 6-12 times a second (unsafe for photosensitive viewers, limit 3); (2) camera shake ran at 15 Hz and flipped every frame, now 8 Hz in kit.py; (3) the TV frame vanished for 1-4 frames in zooms, now drawn last; (4) captions covered mouths in 3 films, KT.CAPY moves only those lines (0.63-0.78). Before every post run src/framecheck.py, src/flashcheck.py and a full decode test.",
+  "26 Dec (one video, watch for repeats): after the main gag, do not hold a still face close-up for the last line (Ep7 FB lost 87% -> 74% at 6-7 s)."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
