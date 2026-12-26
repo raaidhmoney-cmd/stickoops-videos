@@ -1790,5 +1790,29 @@
   ],
   "next": "propose 12-18 s test Short in this format; wait for owner to say start"
  },
- "research_26dec_topics": {"status": "proposal, waiting for approval; nothing made", "length_s": "12-18", "from": "3 Jan at earliest", "shorts": ["5 minutes getting ready (he becomes a skeleton)", "We need to talk (he confesses everything; it was pizza toppings)", "One TV remote war", "AC war: igloo vs desert", "Man flu: writes his will for one sneeze", "Who is My Love? (the pizza shop)", "New Year diet: both hide the same pizza"], "long_2min": "The Last Slice: a fight over one pizza slice escalates", "test_first": "5 minutes getting ready", "note": "Where should we eat and I'm fine dropped: already posted as ep4 and ep5"}
+ "research_26dec_topics": {
+  "status": "proposal, waiting for approval; nothing made",
+  "length_s": "12-18",
+  "from": "3 Jan at earliest",
+  "shorts": [
+   "5 minutes getting ready (he becomes a skeleton)",
+   "We need to talk (he confesses everything; it was pizza toppings)",
+   "One TV remote war",
+   "AC war: igloo vs desert",
+   "Man flu: writes his will for one sneeze",
+   "Who is My Love? (the pizza shop)",
+   "New Year diet: both hide the same pizza"
+  ],
+  "long_2min": "The Last Slice: a fight over one pizza slice escalates",
+  "test_first": "5 minutes getting ready",
+  "note": "Where should we eat and I'm fine dropped: already posted as ep4 and ep5"
+ },
+ "test_five_minutes_26dec": {
+  "file": "test/five_minutes.mp4",
+  "instagram": "https://www.instagram.com/reel/DhakY0oBnZD/",
+  "ig_media_id": "18103311341445911",
+  "posted": "2026-12-26T14:29:11Z",
+  "platforms": "Instagram only (owner approved)",
+  "compare_at_next_analysis": "reels_skip_rate, ig_reels_avg_watch_time, views, shares vs earlier reels (skip 27-45%)"
+ }
 }
