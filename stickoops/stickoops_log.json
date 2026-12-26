@@ -1736,5 +1736,58 @@
   "veedio": "4,567 trending Shorts, 254 niches, 11-24 Dec 2026: relationship stories rank 3 (8 videos only), stick figure animation rank 63 (148,099 views/day)",
   "trendreport": "comedy: growth +1.8% a month (fastest of 34), competition 80/100, RPM 1.5-5 dollars; finance 5.5-25",
   "decision": "stay; narrow to married-life story + dark twist"
+ },
+ "viral_study_26dec": {
+  "method": "2 YouTube searches (published since 1 Sep 2026, by views) + channel last-50 stats + 7 thumbnails; videos themselves not watched",
+  "examples": [
+   [
+    "GX-u8wqvmUk",
+    "Punchline Pending",
+    16466356,
+    "1:44",
+    "side-taking dilemma, 9118 comments",
+    "channel median 36826"
+   ],
+   [
+    "dZYVWBZjxEY",
+    "Mufflet family",
+    13014273,
+    "16s",
+    "one visual mistake",
+    "median 20308"
+   ],
+   [
+    "ZXl03UMt0X4",
+    "Backbench Animations",
+    8502932,
+    "12s",
+    "one dark twist, headline",
+    "median 392184"
+   ],
+   [
+    "mqeDfQ9U4S0",
+    "Nutshell Animations",
+    9373902,
+    "23s",
+    "relatable wordplay, headline",
+    "median 2525176"
+   ],
+   [
+    "ZxbL7TgtDIs",
+    "The Thick Necks",
+    11103166,
+    "30s",
+    "mystery object",
+    "median 86480"
+   ]
+  ],
+  "takeaways": [
+   "one situation everyone knows, understood from frame 1 without sound",
+   "12-30 s, one joke, not a multi-beat story",
+   "viewer can take a side or says 'that is me'",
+   "several use one short headline naming the situation",
+   "even big channels miss most of the time; volume plus a few hits"
+  ],
+  "next": "propose 12-18 s test Short in this format; wait for owner to say start"
  }
 }
