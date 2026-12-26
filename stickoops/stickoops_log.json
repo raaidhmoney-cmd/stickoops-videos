@@ -652,8 +652,8 @@
   {
    "ep": 12,
    "title": "The Funeral",
-   "date": "2026-12-27",
-   "publish_utc": "2026-12-27T01:00:00Z",
+   "date": "held",
+   "publish_utc": null,
    "file": "ep12/stickoops_ep12.mp4",
    "file_ig": "ep12/stickoops_ep12.mp4",
    "cover": "ep12/cover.jpg",
@@ -676,16 +676,16 @@
    ],
    "ig_caption": "His last wish: keep his secret. His widow had other plans 💀⚰️\n\nWhich row would you sit in? 1) row 3 2) row 5. Comment 1 or 2 👇\nSend this to someone with a secret.\n\n▶️ Full series on YouTube: @stickoops-0o0-x\n\nFollow @stickoops_0o0 for a new dark twist every day\n#darkhumor #darkcomedy #adultcartoon #animationmeme #plottwist",
    "fb_description": "His last wish: keep his secret. His widow had other plans 💀⚰️\n\nWhich row would you sit in? 1) row 3 2) row 5. Comment 1 or 2 👇\nSend this to someone with a secret.\n\n▶️ Full series on YouTube: @stickoops-0o0-x\n\nFollow for a new dark twist every day\n#darkhumor #darkcomedy #adultcartoon #animationmeme #plottwist",
-   "youtube": "pending",
-   "instagram": "pending",
-   "facebook": "pending",
-   "notes": "NEW STYLE: funeral chapel, Director + Widow, whip pans reveal his families in row 3 and row 5. 14.8 s."
+   "youtube": "held",
+   "instagram": "held",
+   "facebook": "held",
+   "notes": "NEW STYLE: funeral chapel, Director + Widow, whip pans reveal his families in row 3 and row 5. 14.8 s. | 26 Dec: held (old style, weak opening). Do not post."
   },
   {
    "ep": 13,
    "title": "Safari Photo",
-   "date": "2026-12-28",
-   "publish_utc": "2026-12-28T12:01:00Z",
+   "date": "2026-12-27",
+   "publish_utc": "2026-12-27T12:01:00Z",
    "file": "cinema_series/week2/5_Safari_Photo.mp4",
    "file_ig": "cinema_series/week2/5_Safari_Photo.mp4",
    "cover": "cinema_series/week2/covers/5_Safari_Photo.jpg",
@@ -888,8 +888,8 @@
   {
    "ep": 19,
    "title": "One Trip",
-   "date": "2027-01-03",
-   "publish_utc": "2027-01-03T12:01:00Z",
+   "date": "2026-12-28",
+   "publish_utc": "2026-12-28T12:01:00Z",
    "file": "cinema_series/week2/1_One_Trip.mp4",
    "file_ig": "cinema_series/week2/1_One_Trip.mp4",
    "cover": "cinema_series/week2/covers/1_One_Trip.jpg",
@@ -1472,7 +1472,8 @@
     "No comments on any reel."
    ],
    "one_fix_next_videos": "Start on a big action in frame 1 and end on a moving/visual punchline, not a still face close-up."
-  }
+  },
+  "2026-12-26 10:35: added cold opens to the 7 queued new-style Shorts, trimmed 3 tails, removed a flashing section in One Trip (was in the original too) and the Spider dark iris. Ep12 held. New order: 27 Dec Safari, 28 Dec One Trip."
  ],
  "analysis_spec": {
   "daily_0730": "For every posted StickOops video: YouTube Data views/likes/comments, YouTube Analytics views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained,shares (lags 2-3 days), retention curve (elapsedVideoTimeRatio x audienceWatchRatio,relativeRetentionPerformance) for videos >=2 days old to find the exact SECOND viewers drop and what is on screen/said there; Instagram insights (plays, reach, avg watch time, saves, shares); Facebook reel insights (plays, avg watch, 3-s views). For each video: where people skip, why (slow line, first frame, hook text, caption over face, music, colour, font, joke too late, end card), hook verdict (first frame + first line + hook title vs who stayed past 3 s). Trends: winning dark-comedy/adult-animation/relationship-humour Shorts this week, their title formulas, hooks, lengths, hashtags, sounds. Why no views/stuck/no subs (impressions, post time, channel name). Save a dated entry in daily_reports, push, send ONE short Tamil message with numbers, skip second + reason, trend, and ONE fix for his next videos. Never invent numbers.",
@@ -1500,7 +1501,8 @@
   "25 Dec: the owner said the voice-overs were not good (flat pitch, and the tanh drive in snd2 distorted them). From now on voices come from Qwen3-TTS VoiceDesign (local, Apache-2.0) with a written acting direction per line, 5+ takes, then Mike, Linda and Grandma are pulled onto one fixed reference voice (Chatterbox VC, src/voices2/ref) so they sound like the same person in every film. Pipeline: src/voices2 cast.py -> gen.py -> put.py FILM C rank -> vc.py -> put.py FILM C. Mike = low gravelly baritone, Linda = smoky sassy alto. No tanh drive on voices.",
   "25 Dec: a video file was damaged because two ffmpeg runs wrote to the same file name. Always encode to a new temporary name, rename when finished, and run a full decode check (ffmpeg -v error -i FILE -f null -) before sending or posting.",
   "25 Dec frame check of all waiting films: (1) the day/night time-lapse in It's Soaking flashed the whole screen 6-12 times a second (unsafe for photosensitive viewers, limit 3); (2) camera shake ran at 15 Hz and flipped every frame, now 8 Hz in kit.py; (3) the TV frame vanished for 1-4 frames in zooms, now drawn last; (4) captions covered mouths in 3 films, KT.CAPY moves only those lines (0.63-0.78). Before every post run src/framecheck.py, src/flashcheck.py and a full decode test.",
-  "26 Dec (one video, watch for repeats): after the main gag, do not hold a still face close-up for the last line (Ep7 FB lost 87% -> 74% at 6-7 s)."
+  "26 Dec (one video, watch for repeats): after the main gag, do not hold a still face close-up for the last line (Ep7 FB lost 87% -> 74% at 6-7 s).",
+  "26 Dec: every Short must open on its most striking moment (cold open ~1 s, src/hook.py), never on a still setup, a day card or an iris transition. After building, run flashcheck AND look at the frames (a tmix filter once turned frames green)."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
