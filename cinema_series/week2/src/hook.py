@@ -2,7 +2,7 @@ import subprocess,sys,json
 S='/home/claude/toonml/week2/'
 # name: (teaser start, teaser end, story end or None)
 P={'1_One_Trip':(13.05,14.05,None),'2_Its_Soaking':(12.05,12.95,None),'3_The_Spider':(22.38,23.35,29.2),
-'4_Not_Guilty':(18.90,20.30,None),'5_Safari_Photo':(20.18,21.45,None),'6_Wrong_Chat':(14.25,16.0,26.2),
+'4_Not_Guilty':(18.967,20.30,None),'5_Safari_Photo':(20.18,21.45,None),'6_Wrong_Chat':(14.25,16.0,26.2),
 '7_The_Big_Wardrobe':(15.55,16.25,22.4)}
 T=0.2
 PRE={'1_One_Trip':"split=3[x][y][z];[x]trim=end=24,setpts=PTS-STARTPTS[p1];[y]trim=start=24:end=27.4,setpts=PTS-STARTPTS,format=gbrp,tmix=frames=7,format=yuv420p[p2];[z]trim=start=27.4,setpts=PTS-STARTPTS[p3];[p1][p2][p3]concat=n=3:v=1,fps=30,",
