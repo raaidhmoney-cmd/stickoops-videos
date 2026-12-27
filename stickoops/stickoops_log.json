@@ -1823,5 +1823,34 @@
   "posted": "2026-12-26T14:29:11Z",
   "platforms": "Instagram only (owner approved)",
   "compare_at_next_analysis": "reels_skip_rate, ig_reels_avg_watch_time, views, shares vs earlier reels (skip 27-45%)"
+ },
+ "weekly_report_dec27": {
+  "made": "27 Dec 2026 22:45 Colombo",
+  "scope": "posts published 21-27 Dec, lifetime numbers read at report time",
+  "instagram": {
+   "views": 16237,
+   "likes": 141,
+   "comments": 4,
+   "shares": 2,
+   "followers_total": 4,
+   "best": "Ep3 cheating twist 6290 views, skip 26.6%, avg 16.3 s",
+   "worst": "Ep7 Christmas 1418 views, skip 45.2%, avg 6.4 s",
+   "ep13_at_about_5h": "545 views, skip 27.6% (too young to judge)"
+  },
+  "facebook": {
+   "views": 4156,
+   "followers_total": 13,
+   "best": "Ep11 psychiatrist 2806",
+   "worst": "Ep3 150"
+  },
+  "youtube": "Analytics returned one day only (21 Dec): 0 views, 1 sub, 2 likes. Data API quota exhausted.",
+  "plan_28dec_1jan": [
+   "28 One Trip",
+   "29 Not Guilty",
+   "30 Wrong Chat",
+   "31 The Big Wardrobe",
+   "1 Its Soaking"
+  ],
+  "next": "Only Ep3 clearly beat the median (about 1600): next new episodes should be caught-red-handed couple twists. New renders need the owner's yes."
  }
 }
