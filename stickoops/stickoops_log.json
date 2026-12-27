@@ -709,11 +709,20 @@
    ],
    "ig_caption": "When a lion takes better photos than your husband 🦁📸\n\nPhoto 1: his thumb. Photo 2: no head. Photo 3: the lion took it... and she is not coming home.\n\"Honey, there's a lion.\" \"Tell him to WAIT!\"\n\nWho takes your photos, and how bad are they? 👇\nSend this to the person who always cuts off your head.\n\nFollow @stickoops_0o0 for a new one every day.\n#husbandandwife #funnyanimation #safari #darkhumor #animationmeme",
    "fb_description": "When a lion takes better photos than your husband 🦁📸\n\nPhoto 1: his thumb. Photo 2: no head. Photo 3: the lion took it... and she is not coming home.\n\"Honey, there's a lion.\" \"Tell him to WAIT!\"\n\nWho takes your photos, and how bad are they? 👇\nSend this to the person who always cuts off your head.\n\nFollow for a new one every day.\n#husbandandwife #funnyanimation #safari",
-   "youtube": "pending",
-   "instagram": "pending",
-   "facebook": "pending",
+   "youtube": "not posted: quotaExceeded 27 Dec; retry scheduled 28 Dec 13:35 Colombo",
+   "instagram": "https://www.instagram.com/reel/Dhc5FEWxVgt/",
+   "facebook": "https://www.facebook.com/reel/1519446223618814/",
    "notes": "Story film made 24 Dec, own format (see cinema_series.week2).",
-   "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels"
+   "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels",
+   "facebook_story": "published 27 Dec, post_id 1186662740490800",
+   "viewer_test": {
+    "skip": "ok; cold open mid-action but first frame is motion-blurred",
+    "watch": "ok after moving caption off Linda's eye",
+    "difference": "same couple (Mike and Linda), new place (safari)",
+    "share": "bad-photographer husband is relatable; end line 'And get the feet!'",
+    "weakest": "blurred first frame",
+    "checks": "decode ok, framecheck clean, flashcheck ok, -14 LUFS; audio not listened to"
+   }
   },
   {
    "ep": 14,
