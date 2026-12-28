@@ -1482,7 +1482,48 @@
    ],
    "one_fix_next_videos": "Start on a big action in frame 1 and end on a moving/visual punchline, not a still face close-up."
   },
-  "2026-12-26 10:35: added cold opens to the 7 queued new-style Shorts, trimmed 3 tails, removed a flashing section in One Trip (was in the original too) and the Spider dark iris. Ep12 held. New order: 27 Dec Safari, 28 Dec One Trip."
+  "2026-12-26 10:35: added cold opens to the 7 queued new-style Shorts, trimmed 3 tails, removed a flashing section in One Trip (was in the original too) and the Spider dark iris. Ep12 held. New order: 27 Dec Safari, 28 Dec One Trip.",
+  {
+   "date": "2026-12-28 07:30",
+   "instagram": {
+    "followers": 4,
+    "ep13": {
+     "views": 761,
+     "reach": 583,
+     "skip_3s": 30.1,
+     "avg_watch_s": 14.1,
+     "len_s": 30.8,
+     "likes": 6
+    },
+    "test_5min": {
+     "views": 1334,
+     "skip_3s": 34.7,
+     "avg_watch_s": 7.7
+    },
+    "ep11": {
+     "views": 1723,
+     "skip_3s": 38.1,
+     "avg_watch_s": 9.2,
+     "comments": 4
+    }
+   },
+   "facebook": {
+    "followers": 13,
+    "ep13": {
+     "plays": 189,
+     "avg_watch_s": 4.1,
+     "retention": "100% to 3 s, 80% 4 s, 64% 5 s, 47% 6 s, 39% 7 s, 27% 9 s, 15% 16 s"
+    },
+    "ep11": {
+     "plays": 1975,
+     "avg_watch_s": 8.8
+    }
+   },
+   "youtube": "Analytics: 0 views (lags). Ep13 upload retry 28 Dec 13:35.",
+   "findings": [
+    "Ep13 FB loses most viewers 3-7 s: thumb photo, then the same camera-screen framing with Linda centred for the thumb lines (likely cause, small sample)."
+   ]
+  }
  ],
  "analysis_spec": {
   "daily_0730": "For every posted StickOops video: YouTube Data views/likes/comments, YouTube Analytics views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained,shares (lags 2-3 days), retention curve (elapsedVideoTimeRatio x audienceWatchRatio,relativeRetentionPerformance) for videos >=2 days old to find the exact SECOND viewers drop and what is on screen/said there; Instagram insights (plays, reach, avg watch time, saves, shares); Facebook reel insights (plays, avg watch, 3-s views). For each video: where people skip, why (slow line, first frame, hook text, caption over face, music, colour, font, joke too late, end card), hook verdict (first frame + first line + hook title vs who stayed past 3 s). Trends: winning dark-comedy/adult-animation/relationship-humour Shorts this week, their title formulas, hooks, lengths, hashtags, sounds. Why no views/stuck/no subs (impressions, post time, channel name). Save a dated entry in daily_reports, push, send ONE short Tamil message with numbers, skip second + reason, trend, and ONE fix for his next videos. Never invent numbers.",
@@ -1511,7 +1552,8 @@
   "25 Dec: a video file was damaged because two ffmpeg runs wrote to the same file name. Always encode to a new temporary name, rename when finished, and run a full decode check (ffmpeg -v error -i FILE -f null -) before sending or posting.",
   "25 Dec frame check of all waiting films: (1) the day/night time-lapse in It's Soaking flashed the whole screen 6-12 times a second (unsafe for photosensitive viewers, limit 3); (2) camera shake ran at 15 Hz and flipped every frame, now 8 Hz in kit.py; (3) the TV frame vanished for 1-4 frames in zooms, now drawn last; (4) captions covered mouths in 3 films, KT.CAPY moves only those lines (0.63-0.78). Before every post run src/framecheck.py, src/flashcheck.py and a full decode test.",
   "26 Dec (one video, watch for repeats): after the main gag, do not hold a still face close-up for the last line (Ep7 FB lost 87% -> 74% at 6-7 s).",
-  "26 Dec: every Short must open on its most striking moment (cold open ~1 s, src/hook.py), never on a still setup, a day card or an iris transition. After building, run flashcheck AND look at the frames (a tmix filter once turned frames green)."
+  "26 Dec: every Short must open on its most striking moment (cold open ~1 s, src/hook.py), never on a still setup, a day card or an iris transition. After building, run flashcheck AND look at the frames (a tmix filter once turned frames green).",
+  "28 Dec (likely, small sample): after the first gag do not keep the same framing for the reply lines; change shot size or action within 2 s (Ep13 FB 100% at 3 s -> 39% at 7 s)."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
