@@ -1554,7 +1554,10 @@
   "26 Dec (one video, watch for repeats): after the main gag, do not hold a still face close-up for the last line (Ep7 FB lost 87% -> 74% at 6-7 s).",
   "26 Dec: every Short must open on its most striking moment (cold open ~1 s, src/hook.py), never on a still setup, a day card or an iris transition. After building, run flashcheck AND look at the frames (a tmix filter once turned frames green).",
   "28 Dec (likely, small sample): after the first gag do not keep the same framing for the reply lines; change shot size or action within 2 s (Ep13 FB 100% at 3 s -> 39% at 7 s).",
-  "28 Dec (test, result unknown until analysis): queued videos 29 Dec-2 Jan and One Trip tightened: silent stretches >1.2 s played at 1.6x, rest at 1.08x, One Trip punch-in on 'trips.'. Compare 3 s hold, avg watch and skip against earlier videos on 30 Dec and 1 Jan. Do not apply this pass twice."
+  "28 Dec (test, result unknown until analysis): queued videos 29 Dec-2 Jan and One Trip tightened: silent stretches >1.2 s played at 1.6x, rest at 1.08x, One Trip punch-in on 'trips.'. Compare 3 s hold, avg watch and skip against earlier videos on 30 Dec and 1 Jan. Do not apply this pass twice.",
+  "28 Dec owner: figures only getting bigger (camera push-in) is not animation. Characters must move body, arms, head and face and react; keep camera zoom small (src/boost.py).",
+  "28 Dec owner target: viewed (not swiped) above 70%, strong first 3 s, watch time. Check these in every analysis.",
+  "28 Dec: queued videos 29 Dec-2 Jan and One Trip re-rendered with boost.py acting + silent stretches faster (result unknown until analysis)."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
