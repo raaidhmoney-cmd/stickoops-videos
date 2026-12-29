@@ -752,11 +752,12 @@
    ],
    "ig_caption": "Her smart speaker is the only witness, and it remembers everything 💀⚖️\n\nHe snores like a truck. She asked her smart speaker one question on Monday, and a worse one on Tuesday.\nWait for who ordered the shovel.\n\nWhat is the worst thing yours has heard? 👇\nSend this to someone who snores.\n\nFollow @stickoops_0o0 for a new one every day.\n#husbandandwife #funnyanimation #snoring #darkhumor #animationmeme",
    "fb_description": "Her smart speaker is the only witness, and it remembers everything 💀⚖️\n\nHe snores like a truck. She asked her smart speaker one question on Monday, and a worse one on Tuesday.\nWait for who ordered the shovel.\n\nWhat is the worst thing yours has heard? 👇\nSend this to someone who snores.\n\nFollow for a new one every day.\n#husbandandwife #funnyanimation #snoring",
-   "youtube": "pending",
-   "instagram": "pending",
-   "facebook": "pending",
+   "youtube": "pending: quotaExceeded 29 Dec 17:31; retry 30 Dec 13:35 as unlisted",
+   "instagram": "https://www.instagram.com/reel/DhiCHRxNc4k/",
+   "facebook": "https://www.facebook.com/reel/1238977848454253/",
    "notes": "Story film made 24 Dec, own format (see cinema_series.week2).",
-   "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels"
+   "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels",
+   "viewer_test": "soft fail: frame 1 is close-up mid-line, speaker caption over chest; weakest: opening is a courtroom line with no context, old boost-style acting"
   },
   {
    "ep": 15,
