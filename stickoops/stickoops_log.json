@@ -796,8 +796,8 @@
   {
    "ep": 16,
    "title": "The Big Wardrobe",
-   "date": "2026-12-31",
-   "publish_utc": "2026-12-31T12:01:00Z",
+   "date": "2026-12-30",
+   "publish_utc": "2026-12-30T12:02:53Z",
    "file": "cinema_series/week2/7_The_Big_Wardrobe.mp4",
    "file_ig": "cinema_series/week2/7_The_Big_Wardrobe.mp4",
    "cover": "cinema_series/week2/covers/7_The_Big_Wardrobe.jpg",
@@ -821,11 +821,18 @@
    ],
    "ig_caption": "When your wife's new wardrobe comes with Steve 🚪💀\n\nThe Big Wardrobe. Fits coats! Fits shoes! Fits Steve! Order now and get a free divorce lawyer.\n\"Who is that?\" \"He came with the wardrobe.\"\n\nHow many people did you count in there? 👇\nSend this to someone who works late.\n\nFollow @stickoops_0o0 for a new one every day.\n#husbandandwife #funnyanimation #parody #darkhumor #animationmeme",
    "fb_description": "When your wife's new wardrobe comes with Steve 🚪💀\n\nThe Big Wardrobe. Fits coats! Fits shoes! Fits Steve! Order now and get a free divorce lawyer.\n\"Who is that?\" \"He came with the wardrobe.\"\n\nHow many people did you count in there? 👇\nSend this to someone who works late.\n\nFollow for a new one every day.\n#husbandandwife #funnyanimation #parody",
-   "youtube": "pending",
-   "instagram": "pending",
-   "facebook": "pending",
+   "youtube": "pending: quotaExceeded 30 Dec 17:31; retry 31 Dec 13:35, unlisted until owner picks a day",
+   "instagram": "https://www.instagram.com/reel/DhkmySxOYQb/",
+   "facebook": "https://www.facebook.com/reel/1037422402220829/",
    "notes": "Story film made 24 Dec, own format (see cinema_series.week2).",
-   "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels"
+   "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels",
+   "viewer_test": {
+    "skip": "pass (teaser 'There's more!')",
+    "watch": "pass after 4-9 s fix",
+    "share": "ok",
+    "like": "end has no open question",
+    "weakest": "ad-style set-up in seconds 1-4"
+   }
   },
   {
    "ep": 17,
