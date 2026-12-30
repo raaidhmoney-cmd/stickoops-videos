@@ -1526,6 +1526,63 @@
    "findings": [
     "Ep13 FB loses most viewers 3-7 s: thumb photo, then the same camera-screen framing with Linda centred for the thumb lines (likely cause, small sample)."
    ]
+  },
+  {
+   "date": "2026-12-30 07:30",
+   "period": "28-30 Dec",
+   "instagram": {
+    "29 Not Guilty": {
+     "views": 542,
+     "reach": 366,
+     "skip_3s": 31.3,
+     "avg_watch_s": 13.7,
+     "len_s": 24.6,
+     "likes": 1
+    },
+    "28 One Trip": {
+     "views": 1594,
+     "skip_3s": 29.0,
+     "avg_watch_s": 17.1,
+     "likes": 10
+    },
+    "27 Safari": {
+     "views": 1094,
+     "skip_3s": 30.3,
+     "avg_watch_s": 14.6,
+     "likes": 8
+    }
+   },
+   "facebook": {
+    "29 Not Guilty": {
+     "plays": 259,
+     "avg_watch_s": 9.5,
+     "ret": "100% 3s, 84% 4s, 69% 5s, 53% 7s",
+     "followers": 0
+    },
+    "28 One Trip": {
+     "plays": 7218,
+     "avg_watch_s": 10.6,
+     "ret": "72% 7s, 54% 20s",
+     "followers": 7
+    },
+    "27 Safari": {
+     "plays": 204,
+     "avg_watch_s": 4.3,
+     "ret": "40% 7s"
+    },
+    "26 Five Minutes": {
+     "plays": 2808,
+     "avg_watch_s": 8.8,
+     "ret": "81% 7s",
+     "followers": 7
+    }
+   },
+   "youtube": "Analytics shows 0 views (latest day row 25 Dec, lags); 1 subscriber on 21 Dec row. Data API quota exhausted until 13:30.",
+   "findings": [
+    "Not Guilty: 3-4.5 s is a smart-speaker-only shot with no face, matching the FB drop 100-69% (likely cause, small sample).",
+    "IG 3 s skip fell from 37-45% (talky, 23-25 Dec) to 29-31% (27-29 Dec); watch time up."
+   ],
+   "trend": "Third-party aggregator (virlo.ai, 19 Dec, unverified): betrayal/revenge couple skits, AI fruit serials."
   }
  ],
  "analysis_spec": {
@@ -1563,7 +1620,8 @@
   "28 Dec: queued videos 29 Dec-2 Jan and One Trip re-rendered with boost.py acting + silent stretches faster (result unknown until analysis).",
   "29 Dec owner: videos have no feeling. Generic procedural motion (src/boost.py) is not acting. For new films: write emotion per line, key the face and body by hand, test with sound off, show a 10 s sample first.",
   "29 Dec (another creator's claim, unverified, adopted for new films): frame 1 shows the problem already happening, never a calm setup; first line is about the viewer's everyday feeling, no unknown names; every sentence gets its own moving shot, cut pure explanation; no end comment prompt inside the video; one lane: relatable everyday couple/home mistakes.",
-  "30 Dec frame check (likely cause, small sample): after the hook do not hold the same framing for seconds 3-7 (FB at 7 s: Safari 40%, Not Guilty 53%, One Trip 72%). No text-heavy chat screens: Ep15 Wrong Chat HELD. New order: 30 Dec Ep16, 31 Dec Ep17, 1 Jan Ep18."
+  "30 Dec frame check (likely cause, small sample): after the hook do not hold the same framing for seconds 3-7 (FB at 7 s: Safari 40%, Not Guilty 53%, One Trip 72%). No text-heavy chat screens: Ep15 Wrong Chat HELD. New order: 30 Dec Ep16, 31 Dec Ep17, 1 Jan Ep18.",
+  "30 Dec analysis (likely cause): no object-only or faceless shot longer than 0.7 s in seconds 3-7 (Not Guilty speaker shot: FB 100% to 69% between 3 and 5 s)."
  ],
  "pre_post_viewer_test": {
   "added": "2026-12-22 22:10 Colombo (user: before posting, watch as a viewer: would you skip, watch, share, like?)",
