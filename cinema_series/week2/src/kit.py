@@ -75,9 +75,11 @@ def post(t):
     f=None; n=min(range(1,len(EDL)),key=lambda k:abs(ET[k]-t)); u=t-ET[n]; tr=EDL[n][5]
     e=max(k for k in range(len(EDL)) if t>=ET[k]-1e-6)
     n_=5 if EDL[e][4] in 'ce' and t-ET[e]<.17 else max([q[2] for q in FASTW if q[0]<=t<q[1]] or [1])
-    if n_>1: nx=ET[e+1]-.002; ac=sum(raw(min(t+q/n_/FPS*.5,nx)).astype(np.uint16) for q in range(n_)); f=(ac//n_).astype(np.uint8)
+    if n_>1 and not SHARP: nx=ET[e+1]-.002; ac=sum(raw(min(t+q/n_/FPS*.5,nx)).astype(np.uint16) for q in range(n_)); f=(ac//n_).astype(np.uint8)
     else: f=raw(t)
-    if tr in TR and abs(u)<WD:
+    if SHARP:      # owner, 31 Dec: no blur anywhere -> clean cuts, one crisp punch-in
+        if tr in ('zoom','flash') and 0<=u<.10: f=cv2.warpAffine(f,cv2.getRotationMatrix2D((W/2,H*.40),0,1+.05*(1-u/.10)),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+    elif tr in TR and abs(u)<WD:
         x,y=TR[tr]; k=1-abs(u)/WD; o=k**2.2*.62; sg=-1 if u<0 else 1; f=slide(f,sg*x*o*W,sg*y*o*H,30+230*k**1.4)
     elif tr=='zoom' and abs(u)<.10:
         k=1-abs(u)/.10; f=zoomb(f,1+(.55 if u<0 else .30)*k**2,.22*k)
@@ -85,6 +87,7 @@ def post(t):
     elif tr=='flash' and -.001<=u<.14:
         k=1-u/.14; f=zoomb(f,1+.35*k**2,.20*k); f=np.clip(f.astype(np.float32)+np.float32([255,236,170])*(.50*k**1.6),0,255).astype(np.uint8)
     return f
+SHARP=os.environ.get('SHARP','1')=='1'
 CLEAN=os.environ.get('CLEAN','1')=='1'
 def cap3(c,t):
     """owner, 25 Dec: plain white captions at 70% of the height, only what is said"""
