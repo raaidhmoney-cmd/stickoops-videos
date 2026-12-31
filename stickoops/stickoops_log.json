@@ -837,8 +837,8 @@
     {
       "ep": 17,
       "title": "Its Soaking",
-      "date": "2027-01-01",
-      "publish_utc": "2027-01-01T12:01:00Z",
+      "date": "2026-12-31",
+      "publish_utc": "2026-12-31T08:37:00Z",
       "file": "cinema_series/week2/2_Its_Soaking.mp4",
       "file_ig": "cinema_series/week2/2_Its_Soaking.mp4",
       "cover": "cinema_series/week2/covers/2_Its_Soaking.jpg",
@@ -862,11 +862,12 @@
       ],
       "ig_caption": "\"It's soaking.\" That was 40 days ago. Now the pan has a job 🍳💀\n\nDay 1: a dirty pan. Day 9: it grew hair. Day 27: it blinked. Day 40: it calls him Dad.\n\"That's MOLD!\" \"He's mold with a job.\"\n\nBe honest: how long is yours soaking right now? 👇\nSend this to the one who never washes the pan.\n\nFollow @stickoops_0o0 for a new one every day.\n#husbandandwife #funnyanimation #dirtydishes #darkhumor #animationmeme",
       "fb_description": "\"It's soaking.\" That was 40 days ago. Now the pan has a job 🍳💀\n\nDay 1: a dirty pan. Day 9: it grew hair. Day 27: it blinked. Day 40: it calls him Dad.\n\"That's MOLD!\" \"He's mold with a job.\"\n\nBe honest: how long is yours soaking right now? 👇\nSend this to the one who never washes the pan.\n\nFollow for a new one every day.\n#husbandandwife #funnyanimation #dirtydishes",
-      "youtube": "pending",
-      "instagram": "pending",
-      "facebook": "pending",
+      "youtube": "https://youtube.com/shorts/JS3H4Pmf4cc",
+      "instagram": "https://www.instagram.com/reel/Dhmz7Fzh1w8/",
+      "facebook": "https://www.facebook.com/reel/1491046379865032/",
       "notes": "Story film made 24 Dec, own format (see cinema_series.week2).",
-      "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels"
+      "title_note": "25 Dec: picked from 6 options, scored with title.py and against 206 funny-animation channels",
+      "viewer_test": "Posted early at 14:05 Colombo on owner request. Skip: DAY 40 with a pan creature at breakfast, pass. Watch: pass. Share/comment: pass. Weakest point: frame 1 newspaper hides the creature for the first 0.5 s."
     },
     {
       "ep": 18,
